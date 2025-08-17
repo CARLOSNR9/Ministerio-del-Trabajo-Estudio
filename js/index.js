@@ -18,7 +18,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Llamar a la función para cada tema que tenga historial
     mostrarHistorial('historial_bases_de_datos', 'historial-bases-de-datos');
-
-    // Puedes agregar más llamadas para otros temas en el futuro
-    // mostrarHistorial('historial_otro_tema', 'historial-otro-tema');
+    mostrarHistorial('historial_conceptos_de_software', 'historial-conceptos-de-software');
 });
