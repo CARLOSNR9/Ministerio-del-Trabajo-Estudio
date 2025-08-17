@@ -1,0 +1,10 @@
+Ministerio del Trabajo/
+├── css/
+│   └── style.css
+├── data/
+│   └── preguntas-bd.json  <-- Nuevo archivo
+├── js/
+│   └── simulacro-bd.js  <-- Nuevo archivo
+├── bases-de-datos.html  <-- Nuevo archivo
+└── simulacro-bd.html  <-- Nuevo archivo
+└── index.html
