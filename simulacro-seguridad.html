@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulacro - Seguridad de la Información</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1><a href="index.html">Simulacro - Seguridad de la Información</a></h1>
+        <p>Responde 20 preguntas aleatorias.</p>
+    </header>
+
+    <main>
+        <section id="simulacro-container">
+            <div id="pregunta-actual">
+                <h3 id="numero-pregunta"></h3>
+                <p id="texto-pregunta"></p>
+                <div id="opciones-respuesta"></div>
+                <div id="retroalimentacion" style="display: none;">
+                    <p id="mensaje-retro"></p>
+                    <p id="explicacion"></p>
+                    <button id="siguiente-pregunta" class="btn">Siguiente</button>
+                </div>
+            </div>
+            <div id="resultados" style="display: none;">
+                <h2>Resultados</h2>
+                <p id="puntaje-final"></p>
+                <p id="mensaje-aprobacion"></p>
+                <button id="reiniciar-simulacro" class="btn">Reiniciar Simulacro</button>
+                <a href="index.html" class="btn">Regresar al Menú Principal</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/simulacro-seguridad.js"></script>
+</body>
+</html>

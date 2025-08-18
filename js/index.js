@@ -21,4 +21,6 @@ document.addEventListener('DOMContentLoaded', () => {
     mostrarHistorial('historial_conceptos_de_software', 'historial-conceptos-de-software');
     mostrarHistorial('historial_derecho_constitucional', 'historial-derecho-constitucional');
     mostrarHistorial('historial_estructura_del_estado', 'historial-estructura-del-estado');
+    mostrarHistorial('historial_planes_proyectos', 'historial-planes-proyectos');
+    mostrarHistorial('historial_seguridad', 'historial-seguridad');
 });
