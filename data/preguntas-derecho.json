@@ -1090,6 +1090,307 @@
     ],
     "respuestaCorrecta": "C",
     "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+
+  {
+    "pregunta": "Un director de talento humano de una entidad pública recibe una solicitud de un exfuncionario para rectificar datos personales en su hoja de vida que, según él, son incorrectos. El director, con la intención de evitar un proceso engorroso, decide ignorar la solicitud. ¿Cuál de los siguientes principios de la función administrativa está vulnerando directamente el director con su acción?",
+    "opciones": [
+      "A. El principio de publicidad, ya que el director no está divulgando la información requerida.",
+      "B. El principio de celeridad, al no dar una respuesta oportuna y completa a la solicitud presentada.",
+      "C. El principio de economía, debido a que su decisión podría generar gastos judiciales a la entidad."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad exige a la administración pública actuar con prontitud y diligencia para dar respuesta a las solicitudes ciudadanas, evitando dilaciones injustificadas."
+  },
+  {
+    "pregunta": "En una entidad del orden nacional, el jefe de control interno detecta irregularidades graves en un contrato que podría afectar el patrimonio público. Sin embargo, decide no reportarlas a los organismos de control para evitar un escándalo mediático que afecte la imagen de la institución. ¿Qué principio de la función administrativa está incumpliendo directamente el jefe de control interno?",
+    "opciones": [
+      "A. El principio de moralidad, al no actuar con probidad y transparencia en el ejercicio de sus funciones.",
+      "B. El principio de imparcialidad, al favorecer los intereses de la entidad por encima del bien común.",
+      "C. El principio de publicidad, al ocultar información que debería ser de conocimiento público."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de moralidad exige que la actuación de los servidores públicos sea honesta y se ajuste a los postulados de ética, evitando la omisión de sus deberes para favorecer intereses particulares o institucionales."
+  },
+  {
+    "pregunta": "Un ciudadano solicita, mediante derecho de petición, la copia de un estudio técnico de una obra pública en su barrio. El funcionario encargado de responder, considera que la información es confidencial y no puede ser entregada. No obstante, no existe una norma que clasifique dicha información como reservada. ¿Cuál es el deber del funcionario de acuerdo con la Ley 1437 de 2011 y la Ley 1712 de 2014?",
+    "opciones": [
+      "A. Entregar la información solicitada, dado que la ley prima el principio de máxima publicidad en estos casos.",
+      "B. Negar la entrega de la información y sustentar su decisión en una norma que la clasifique como confidencial.",
+      "C. Exigir al ciudadano una justificación detallada para el uso de la información solicitada antes de entregarla."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La Ley 1712 de 2014 consagra el principio de máxima publicidad y establece que toda información en posesión, custodia o control de un sujeto obligado es pública, salvo excepciones legales."
+  },
+  {
+    "pregunta": "El director de una dependencia del Ministerio del Trabajo solicita al jefe de la oficina de talento humano que no considere a un aspirante para un cargo de carrera, a pesar de que este obtuvo el mejor puntaje en el concurso de méritos, porque tiene afinidad con otro aspirante. ¿Cuál de los siguientes principios de la carrera administrativa está siendo vulnerado por la solicitud del director?",
+    "opciones": [
+      "A. El principio de transparencia, al intentar favorecer a un aspirante por encima de otro sin justificación objetiva.",
+      "B. El principio de mérito, al intentar desconocer el puntaje obtenido por el aspirante con el fin de favorecer a otro.",
+      "C. El principio de imparcialidad, al pretender que la selección se base en criterios personales y no en los resultados del concurso."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad en la carrera administrativa exige que el ingreso y la provisión de empleos se realicen de manera objetiva, sin sesgos o preferencias personales."
+  },
+  {
+    "pregunta": "Una entidad pública de orden nacional decide no publicar los resultados finales de un concurso de méritos para un cargo directivo, argumentando que la alta gerencia de la entidad no está de acuerdo con los resultados obtenidos. ¿Qué principio de la función pública se vulnera con la decisión de la entidad?",
+    "opciones": [
+      "A. El principio de publicidad, al no hacer públicos los resultados de un proceso que debe ser transparente para la ciudadanía.",
+      "B. El principio de moralidad, al actuar de manera deshonesta al no respetar los resultados de un proceso objetivo de selección.",
+      "C. El principio de eficacia, al no nombrar a la persona idónea para el cargo, lo que afectará el buen funcionamiento de la entidad."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de publicidad exige que los actos y decisiones de la administración sean conocidos por los ciudadanos, especialmente aquellos que afectan sus derechos e intereses, como en el caso de un concurso de méritos."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una acción de tutela contra una entidad pública por la vulneración de su derecho fundamental al debido proceso. El juez de tutela falla a favor del ciudadano y ordena a la entidad que actúe en consecuencia. La entidad, a pesar de la orden judicial, se niega a cumplir el fallo. ¿Qué se podría deducir de la conducta de la entidad?",
+    "opciones": [
+      "A. Que está vulnerando la supremacía de la Constitución, ya que la acción de tutela es un mecanismo para proteger derechos constitucionales.",
+      "B. Que está afectando el principio de legalidad, al no cumplir una orden que emana de una autoridad judicial competente.",
+      "C. Que está desconociendo la autonomía de la rama judicial, al no acatar una decisión proferida por un juez de la República."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La autonomía de la rama judicial implica que sus decisiones deben ser acatadas por las demás ramas del poder público, garantizando la independencia del poder judicial y el cumplimiento de sus funciones de administrar justicia."
+  },
+  {
+    "pregunta": "Un funcionario del Ministerio del Trabajo recibe una solicitud de habeas data de un ciudadano para conocer qué información personal tiene la entidad sobre él en sus bases de datos. El funcionario no responde la petición en el término establecido por la ley. ¿Qué derecho fundamental está vulnerando el funcionario con su omisión?",
+    "opciones": [
+      "A. El derecho al buen nombre, porque al no responder puede generar un perjuicio a la imagen del ciudadano.",
+      "B. El derecho al debido proceso, ya que no se le está dando el trámite adecuado a la solicitud del ciudadano.",
+      "C. El derecho a la intimidad, porque al no responder no se garantiza la privacidad de sus datos personales."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La falta de respuesta a un derecho de petición en el término legal vulnera el derecho al debido proceso administrativo, que garantiza al ciudadano una actuación administrativa que se desarrolle sin dilaciones injustificadas."
+  },
+  {
+    "pregunta": "Una entidad pública convoca a una licitación para un contrato de servicios, pero restringe la participación a un grupo selecto de empresas sin justificación objetiva. ¿Qué principio de la función administrativa está siendo vulnerado por la entidad?",
+    "opciones": [
+      "A. El principio de imparcialidad, al favorecer a ciertas empresas sin razón justificada en detrimento de otras.",
+      "B. El principio de moralidad, al no actuar con probidad y transparencia en el proceso contractual.",
+      "C. El principio de igualdad, al no dar a todos los posibles oferentes las mismas oportunidades de participar."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de igualdad exige que la administración pública brinde a todos los ciudadanos las mismas oportunidades, sin discriminación, en la participación de procesos contractuales."
+  },
+  {
+    "pregunta": "Un jefe de oficina del Ministerio del Trabajo le ordena a un subordinado que altere un informe técnico para favorecer los intereses de un contratista de la entidad. El servidor público, consciente de que esta acción es ilegal, decide desobedecer la orden. ¿Qué principio de la función pública está primando en la decisión del servidor público?",
+    "opciones": [
+      "A. El principio de legalidad, al negarse a realizar un acto que va en contra de la ley y las normas vigentes.",
+      "B. El principio de economía, al evitar que la entidad incurra en gastos innecesarios por un informe fraudulento.",
+      "C. El principio de moralidad, al actuar de manera honesta y con probidad en el ejercicio de sus funciones."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de legalidad exige que los servidores públicos actúen únicamente de acuerdo con lo que la ley les permite, evitando cualquier conducta que la contravenga."
+  },
+  {
+    "pregunta": "Un ciudadano solicita a una entidad pública información que, según un manual interno, es considerada reservada, aunque no está clasificada así en la Ley 1712 de 2014. El funcionario se niega a entregar la información, argumentando que debe acatar la norma interna. ¿Cómo debe proceder el funcionario según el Marco Constitucional?",
+    "opciones": [
+      "A. Entregar la información, ya que la ley de transparencia prima sobre un manual interno que no tiene fuerza legal para clasificar la información como reservada.",
+      "B. Remitir el caso a la Procuraduría General de la Nación para que esta decida si la información debe ser entregada al ciudadano.",
+      "C. Negar la información al ciudadano, ya que debe obedecer las normas internas de la entidad a la que pertenece."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La Ley de Transparencia es de orden superior a un manual interno, por lo tanto, la información debe ser entregada si no está clasificada como reservada en la ley."
+  },
+  {
+    "pregunta": "En un proceso de selección para un cargo de carrera administrativa en una entidad pública, el comité evaluador decide incluir un criterio de selección que no fue anunciado en la convocatoria original. ¿Qué principio de la carrera administrativa está siendo vulnerado directamente?",
+    "opciones": [
+      "A. El principio de transparencia, al cambiar las reglas del juego de forma unilateral y sin previo aviso.",
+      "B. El principio de publicidad, al no publicar en el aviso de convocatoria las reglas completas del proceso de selección.",
+      "C. El principio de imparcialidad, al generar una ventaja indebida a ciertos aspirantes que conocían el criterio adicional."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de transparencia exige que las reglas de los procesos de selección sean claras, públicas y no puedan ser modificadas de manera unilateral para beneficiar a terceros."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una tutela ante un juez, solicitando la protección de su derecho a la salud, que ha sido vulnerado por una EPS. El juez falla a favor del ciudadano y ordena a la EPS que le brinde el servicio requerido. La EPS, por razones administrativas, se niega a cumplir el fallo. ¿A qué se atiene la EPS?",
+    "opciones": [
+      "A. A una investigación por parte de la Contraloría, por una posible malversación de fondos públicos en su funcionamiento.",
+      "B. A un incidente de desacato, que puede dar lugar a sanciones de tipo económico e incluso de privación de la libertad.",
+      "C. A una sanción por parte de la Superintendencia Nacional de Salud, por no cumplir con el principio de eficacia."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El desacato es una figura jurídica que busca el cumplimiento de las órdenes judiciales de tutela, y su incumplimiento puede acarrear sanciones de tipo económico e incluso de privación de la libertad."
+  },
+  {
+    "pregunta": "Un funcionario del Ministerio del Trabajo que pertenece a la carrera administrativa es desvinculado de la entidad por un error que no cometió, sin que se le permita defenderse en un proceso disciplinario. ¿Qué derecho fundamental fue vulnerado por la entidad?",
+    "opciones": [
+      "A. El derecho al trabajo, ya que la desvinculación se realizó de manera injusta.",
+      "B. El derecho a la seguridad social, porque se le privó de los beneficios a los que tenía derecho por su empleo.",
+      "C. El derecho al debido proceso, ya que la entidad no le brindó la oportunidad de defenderse adecuadamente."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El debido proceso es un derecho fundamental que garantiza a toda persona ser juzgada conforme a las leyes preexistentes al acto que se le imputa, con la plena garantía de defensa."
+  },
+  {
+    "pregunta": "Una entidad pública se niega a entregar información a un ciudadano que la solicita, argumentando que el solicitante no es un profesional de la información. ¿Cuál de los siguientes principios de la Ley 1712 de 2014 es vulnerado con esta actuación?",
+    "opciones": [
+      "A. El principio de gratuidad, ya que se le está imponiendo una condición económica para la entrega de información.",
+      "B. El principio de facilitación, porque la entidad debería facilitar la entrega de la información a cualquier persona sin importar su perfil.",
+      "C. El principio de no discriminación, al negar el acceso a la información basándose en el perfil profesional del solicitante."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de no discriminación exige que toda persona pueda acceder a la información sin que se le exijan requisitos o calidades especiales."
+  },
+  {
+    "pregunta": "Un funcionario público usa información confidencial de la entidad para beneficiar a un familiar en un negocio particular. ¿Cuál de los siguientes principios de la función administrativa está vulnerando con su actuación?",
+    "opciones": [
+      "A. El principio de moralidad, al actuar de manera deshonesta para obtener un beneficio personal o familiar.",
+      "B. El principio de eficacia, porque su actuación podría generar un perjuicio económico a la entidad.",
+      "C. El principio de imparcialidad, al favorecer los intereses de un familiar sobre el interés público."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen de manera objetiva y equitativa, sin favorecer a terceros."
+  },
+  {
+    "pregunta": "Un empleado provisional del Ministerio del Trabajo es desvinculado sin justificación, a pesar de que la entidad tiene vacantes disponibles. ¿Qué vulneración se puede inferir del caso?",
+    "opciones": [
+      "A. La vulneración al derecho al trabajo, ya que la entidad no tiene la facultad para desvincular a los provisionales.",
+      "B. La vulneración al debido proceso, porque la entidad debe justificar la desvinculación de los provisionales.",
+      "C. La vulneración al principio de moralidad, porque la entidad está actuando de mala fe al desvincular al provisional."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Corte Constitucional ha establecido que la desvinculación de un provisional debe ser motivada, esto es, justificada, por el principio de buena fe y debido proceso."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una petición a la rama judicial para solicitar información sobre un proceso penal en el que no es parte. El funcionario encargado se niega a entregarla, argumentando que la información es reservada. ¿Qué se puede inferir de la actuación del funcionario?",
+    "opciones": [
+      "A. Que está actuando de acuerdo con la ley, ya que la información de los procesos judiciales es reservada y solo se puede entregar a las partes.",
+      "B. Que está vulnerando el derecho de petición del ciudadano, ya que debe entregar toda la información que le sea solicitada.",
+      "C. Que está incumpliendo el principio de publicidad, ya que el ciudadano tiene derecho a conocer la información del proceso penal."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La Ley 1712 de 2014 establece que la información judicial tiene una reserva legal que solo puede ser levantada por orden judicial o si el solicitante es parte del proceso."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo decide que un proceso administrativo se adelante de forma verbal para que sea más rápido, sin que exista una norma que lo faculte para hacerlo. ¿Qué principio de la función administrativa está siendo vulnerado?",
+    "opciones": [
+      "A. El principio de eficacia, porque su decisión podría generar un resultado adverso para el ciudadano.",
+      "B. El principio de celeridad, al buscar una solución más rápida que la establecida en la ley.",
+      "C. El principio de legalidad, al desconocer la ley que regula el procedimiento administrativo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de legalidad exige que las actuaciones de los servidores públicos se ajusten a las normas preestablecidas, sin que puedan tomar decisiones de forma discrecional."
+  },
+  {
+    "pregunta": "Un jefe de oficina del Ministerio del Trabajo, con el fin de agilizar los trámites, decide que los ciudadanos solo podrán radicar peticiones los días lunes y miércoles. ¿Qué principio de la función administrativa está siendo vulnerado con esta decisión?",
+    "opciones": [
+      "A. El principio de igualdad, al no permitir que todos los ciudadanos radiquen sus peticiones en cualquier día hábil de la semana.",
+      "B. El principio de imparcialidad, al favorecer a unos ciudadanos sobre otros sin justificación objetiva.",
+      "C. El principio de economía, al generar un mayor gasto de recursos para la atención de los ciudadanos."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de igualdad exige que la administración pública brinde a todos los ciudadanos las mismas oportunidades de acceso a los servicios y trámites."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una tutela ante un juez, solicitando la protección de su derecho a la intimidad, que ha sido vulnerado por una entidad pública. El juez niega la tutela, argumentando que el derecho a la intimidad no es un derecho fundamental. ¿Cuál es la conclusión que se puede extraer del caso?",
+    "opciones": [
+      "A. La decisión del juez es correcta, ya que la acción de tutela es un mecanismo para proteger los derechos fundamentales, y la intimidad no es uno de ellos.",
+      "B. La decisión del juez es incorrecta, ya que el derecho a la intimidad es un derecho fundamental que puede ser protegido a través de la acción de tutela.",
+      "C. La decisión del juez es incorrecta, ya que la acción de tutela es un mecanismo para proteger todos los derechos, no solo los fundamentales."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El derecho a la intimidad, consagrado en el artículo 15 de la Constitución Política, es considerado un derecho fundamental que puede ser protegido a través de la acción de tutela."
+  },
+  {
+    "pregunta": "En un proceso de selección para un cargo de carrera administrativa en el Ministerio del Trabajo, el director de la oficina de talento humano le pide a los aspirantes que presenten un examen psicológico que no estaba en la convocatoria. ¿Qué principio de la carrera administrativa está siendo vulnerado por el director?",
+    "opciones": [
+      "A. El principio de publicidad, al no haber informado en la convocatoria sobre el examen psicológico adicional.",
+      "B. El principio de transparencia, al modificar las reglas de juego del proceso de selección de manera unilateral.",
+      "C. El principio de mérito, ya que el examen psicológico no mide las competencias de los aspirantes."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de publicidad en la carrera administrativa exige que las reglas de juego de los procesos de selección sean publicadas y conocidas por todos los aspirantes antes del inicio del proceso."
+  },
+  {
+    "pregunta": "Un ciudadano solicita a una entidad pública información sobre su hoja de vida, argumentando que necesita actualizarla para un proceso de selección. El funcionario encargado se niega a entregarla, argumentando que la información es confidencial. ¿Qué se puede inferir de la actuación del funcionario?",
+    "opciones": [
+      "A. Que la información personal del ciudadano es confidencial y solo puede ser entregada con una orden judicial.",
+      "B. Que el funcionario está actuando de manera incorrecta, ya que la información de la hoja de vida es pública para su titular.",
+      "C. Que el funcionario está en lo correcto, ya que el habeas data solo se aplica a bases de datos de carácter comercial."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El derecho de habeas data otorga a toda persona la facultad de conocer, actualizar y rectificar su información personal en bases de datos de carácter público o privado."
+  },
+  {
+    "pregunta": "Un jefe de oficina del Ministerio del Trabajo le pide a un subordinado que altere las fechas de un proceso administrativo para favorecer a un particular. El servidor público, a pesar de que la orden es ilegal, decide obedecerla. ¿Qué principio de la función administrativa se vulnera con la acción del servidor público?",
+    "opciones": [
+      "A. El principio de imparcialidad, ya que el servidor público está favoreciendo los intereses de un particular sobre el interés público.",
+      "B. El principio de eficacia, porque la alteración de las fechas podría generar un resultado adverso para el ciudadano.",
+      "C. El principio de moralidad, al actuar de manera deshonesta y con falta de probidad."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen de forma objetiva, sin beneficiar a terceros de manera indebida."
+  },
+  {
+    "pregunta": "Un ciudadano solicita, mediante un derecho de petición, la copia de un contrato estatal. El funcionario encargado de responder, se niega a entregarla argumentando que el contrato es de alta complejidad. ¿Qué se puede inferir de la actuación del funcionario?",
+    "opciones": [
+      "A. Que el funcionario tiene la potestad de decidir si la información es muy compleja para ser entregada.",
+      "B. Que el funcionario está actuando de forma incorrecta, ya que no puede negar la información por su complejidad.",
+      "C. Que el funcionario está actuando de forma correcta, ya que la complejidad de la información justifica su no entrega."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley 1712 de 2014 consagra el principio de máxima publicidad, lo que implica que la administración no puede negar la información por su complejidad."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo se niega a atender a un ciudadano que presenta una petición porque no la presenta en el formato establecido por la entidad. ¿Qué principio de la función administrativa está siendo vulnerado?",
+    "opciones": [
+      "A. El principio de celeridad, al dilatar la atención de la petición del ciudadano.",
+      "B. El principio de imparcialidad, al imponerle un obstáculo para acceder al servicio.",
+      "C. El principio de eficacia, al generar una ineficiencia en el proceso de atención al ciudadano."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de eficacia busca que la administración pública logre sus objetivos de la mejor manera, por lo que imponer un requisito formal sin justificación es una barrera."
+  },
+  {
+    "pregunta": "Una entidad pública convoca a una licitación, pero se demora más de lo previsto en la ley para la adjudicación del contrato. ¿Qué principio de la función administrativa está siendo vulnerado por la entidad?",
+    "opciones": [
+      "A. El principio de economía, al generar costos adicionales por la dilación en el proceso.",
+      "B. El principio de eficacia, al no lograr el objetivo de la contratación en el tiempo previsto.",
+      "C. El principio de celeridad, al no actuar con la prontitud y diligencia exigida por la ley."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de celeridad exige que los trámites administrativos se adelanten con prontitud y sin dilaciones injustificadas, evitando demoras en la ejecución de los procesos."
+  },
+  {
+    "pregunta": "Un ciudadano presenta un derecho de petición a la Procuraduría General de la Nación solicitando información sobre un proceso disciplinario en el que no es parte. El funcionario encargado se niega a entregarla, argumentando que la información es confidencial. ¿Qué se puede inferir de la actuación del funcionario?",
+    "opciones": [
+      "A. El funcionario está actuando de forma incorrecta, ya que toda la información que posee la Procuraduría es pública y puede ser entregada a cualquier persona.",
+      "B. El funcionario está actuando de forma correcta, ya que la información de los procesos disciplinarios es reservada y solo se puede entregar a las partes.",
+      "C. El funcionario está actuando de forma incorrecta, ya que el ciudadano tiene derecho a conocer toda la información de la Procuraduría por el principio de publicidad."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley 1712 de 2014 establece que la información de los procesos disciplinarios es de carácter reservado y solo puede ser entregada a las partes o sus apoderados."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo usa los recursos de la entidad para fines personales, como imprimir documentos o hacer llamadas no relacionadas con su trabajo. ¿Qué principio de la función administrativa está siendo vulnerado?",
+    "opciones": [
+      "A. El principio de economía, al hacer un uso inadecuado de los recursos de la entidad.",
+      "B. El principio de moralidad, al actuar de manera deshonesta y con falta de probidad en el uso de los recursos.",
+      "C. El principio de eficacia, al no lograr un resultado óptimo en su trabajo por el uso inadecuado de los recursos."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de economía exige que la administración pública utilice los recursos de la entidad de manera eficiente, evitando gastos innecesarios o un uso indebido de los mismos."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una queja formal ante una entidad pública por la demora en la atención de su caso. El funcionario encargado se niega a recibirla, argumentando que la entidad no tiene un sistema de quejas. ¿Qué se puede inferir de la actuación del funcionario?",
+    "opciones": [
+      "A. Que el funcionario está actuando de forma incorrecta, ya que la Ley 1437 de 2011 establece que la administración tiene el deber de recibir las quejas.",
+      "B. Que el funcionario está actuando de forma correcta, ya que la entidad puede establecer las reglas de juego para la atención de quejas.",
+      "C. Que el funcionario está actuando de forma correcta, ya que las quejas deben ser presentadas en el formato establecido por la entidad."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La Ley 1437 de 2011 establece que la administración tiene el deber de recibir las quejas y reclamos de los ciudadanos, por lo que el funcionario no puede negarse a recibirlas."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo recibe una notificación de una decisión judicial que debe ser cumplida en un plazo de 10 días, pero decide esperar hasta el último día para cumplirla. ¿Qué principio de la función administrativa está siendo vulnerado con esta actuación?",
+    "opciones": [
+      "A. El principio de celeridad, al no actuar con la prontitud que exige la situación para evitar un desacato judicial.",
+      "B. El principio de eficacia, al no dar cumplimiento oportuno a una orden judicial, lo que podría generar un perjuicio a la entidad.",
+      "C. El principio de economía, al generar costos adicionales por la posible sanción de la entidad por el incumplimiento."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de celeridad exige que los servidores públicos actúen con prontitud para evitar dilaciones injustificadas en la ejecución de sus funciones."
   }
   
 ]

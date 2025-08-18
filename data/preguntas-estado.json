@@ -1,1238 +1,663 @@
 [
-  {
-    "pregunta": "¿Qué rama del poder público en Colombia es responsable de crear, reformar y derogar las leyes?",
-    "opciones": [
-      "A. Rama Legislativa",
-      "B. Rama Ejecutiva",
-      "C. Rama Judicial"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La Rama Legislativa, conformada por el Congreso de la República, es la encargada de la función legislativa, es decir, de hacer las leyes."
-  },
-  {
-    "pregunta": "¿A qué rama del poder público pertenece el Ministerio del Trabajo?",
-    "opciones": [
-      "A. Rama Ejecutiva",
-      "B. Rama Judicial",
-      "C. Rama Legislativa"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El Ministerio del Trabajo forma parte de la Rama Ejecutiva, liderada por el Presidente de la República, y se encarga de ejecutar y hacer cumplir las leyes."
-  },
-  {
-    "pregunta": "Como profesional en la Subdirección Administrativa y Financiera, la administración del Data Center contribuye directamente a la misión del Ministerio al:",
-    "opciones": [
-      "A. Aumentar el presupuesto del Ministerio.",
-      "B. Garantizar la continuidad de los servicios básicos.",
-      "C. Ejercer control político sobre el gobierno."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El soporte a la infraestructura tecnológica y la administración del Data Center son cruciales para asegurar que los servicios del Ministerio estén siempre disponibles, lo que es fundamental para el cumplimiento de las funciones misionales."
-  },
-  {
-    "pregunta": "¿Qué documento legal establece los requisitos, las funciones y las competencias que debe tener para desempeñar su cargo de Profesional Especializado?",
-    "opciones": [
-      "A. Ley 909 de 2004",
-      "B. Constitución Política de 1991",
-      "C. Manual Específico de Funciones y de Competencias Laborales (MEFCL)"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El MEFCL es el documento que define de forma detallada las funciones, requisitos y competencias para cada empleo en la entidad, incluyendo el de Profesional Especializado."
-  },
-  {
-    "pregunta": "Un profesional de la Subdirección Administrativa y Financiera debe gestionar un contrato de servicios informáticos. Esta acción, si se realiza de manera eficiente, se alinea con el principio de:",
-    "opciones": [
-      "A. Economía",
-      "B. Moralidad",
-      "C. Imparcialidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de economía en la función administrativa implica que la gestión de los recursos del Estado debe hacerse de manera eficiente y con el menor costo posible, lo que es relevante en la gestión de contratos."
-  },
-  {
-    "pregunta": "Un ciudadano solicita una cita en el Ministerio del Trabajo para resolver una duda. ¿A qué rama del poder público se dirige esta solicitud?",
-    "opciones": [
-      "A. A la rama Ejecutiva.",
-      "B. A la rama Judicial.",
-      "C. A la rama Legislativa."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El Ministerio del Trabajo hace parte de la rama Ejecutiva, cuya función es ejecutar las leyes y administrar el Estado."
-  },
-  {
-    "pregunta": "En el marco de sus funciones, un profesional del Ministerio está encargado de la gestión de un contrato. ¿Qué dependencia de la entidad es responsable de este proceso?",
-    "opciones": [
-      "A. La Subdirección Jurídica.",
-      "B. La Subdirección Administrativa y Financiera.",
-      "C. La Oficina de Planeación."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El empleo se ubica en la Subdirección Administrativa y Financiera, responsable de la gestión administrativa y de contratación."
-  },
-  {
-    "pregunta": "El Congreso de la República está discutiendo una nueva ley para regular el empleo en el sector público. ¿A qué rama del poder público pertenece el Congreso?",
-    "opciones": [
-      "A. A la rama Ejecutiva.",
-      "B. A la rama Judicial.",
-      "C. A la rama Legislativa."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El Congreso de la República pertenece a la rama Legislativa, encargada de crear y modificar las leyes de Colombia."
-  },
-  {
-    "pregunta": "Un profesional debe organizar los archivos de una base de datos para facilitar el acceso a la información. ¿Qué principio de la función pública está aplicando?",
-    "opciones": [
-      "A. El principio de Publicidad.",
-      "B. El principio de Moralidad.",
-      "C. El principio de Eficacia."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de eficacia se centra en la capacidad de la administración para lograr los objetivos de manera efectiva y oportuna."
-  },
-  {
-    "pregunta": "Un ciudadano presenta una queja formal sobre un trámite. Para responder a la queja, ¿qué debe tener en cuenta el profesional del Ministerio?",
-    "opciones": [
-      "A. El derecho de petición del ciudadano.",
-      "B. La acción de tutela.",
-      "C. El principio de imparcialidad."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El ciudadano tiene el derecho de petición, que le permite presentar solicitudes y quejas a las autoridades."
-  },
-  {
-    "pregunta": "El Ministerio del Trabajo ha implementado un nuevo sistema para gestionar la información de los ciudadanos. ¿Qué objetivo se busca con esta implementación?",
-    "opciones": [
-      "A. Aumentar el presupuesto.",
-      "B. Mejorar la calidad de los servicios.",
-      "C. Generar ingresos para la entidad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La implementación de nuevos sistemas de información busca mejorar la calidad de los servicios y la eficiencia de la gestión pública."
-  },
-  {
-    "pregunta": "Un aspirante se postula a un cargo de carrera administrativa en el Ministerio del Trabajo. ¿Qué entidad es la responsable de la convocatoria?",
-    "opciones": [
-      "A. El Ministerio del Trabajo.",
-      "B. La Comisión Nacional del Servicio Civil (CNSC).",
-      "C. El Departamento Administrativo de la Función Pública."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La CNSC es la entidad encargada de organizar los concursos de méritos para las entidades del sistema general."
-  },
-  {
-    "pregunta": "El profesional debe actuar de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función pública está cumpliendo?",
-    "opciones": [
-      "A. El principio de Legalidad.",
-      "B. El principio de Moralidad.",
-      "C. El principio de Celeridad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', un profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente. ¿Qué principio está cumpliendo?",
-    "opciones": [
-      "A. El principio de Publicidad.",
-      "B. El principio de Imparcialidad.",
-      "C. El principio de Economía."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de economía exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un familiar.",
-      "B. Los intereses del partido político.",
-      "C. Los intereses generales y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad."
-  },
-  {
-    "pregunta": "El Ministerio del Trabajo tiene la función de formular políticas. ¿A qué rama del poder público se relaciona esta función?",
-    "opciones": [
-      "A. A la rama Ejecutiva.",
-      "B. A la rama Judicial.",
-      "C. A la rama Legislativa."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El Ministerio del Trabajo es parte de la rama Ejecutiva, cuya función es ejecutar las leyes y gobernar, lo que incluye la formulación de políticas."
-  },
-  {
-    "pregunta": "El profesional debe realizar una interventoría a un contrato. ¿Qué principio de la función pública está aplicando?",
-    "opciones": [
-      "A. El principio de Eficacia.",
-      "B. El principio de Imparcialidad.",
-      "C. El principio de Legalidad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de legalidad establece que las actuaciones de la administración pública deben estar basadas en lo que la ley y el reglamento permiten o exigen."
-  },
-  {
-    "pregunta": "Un ciudadano solicita rectificar sus datos personales. ¿Qué derecho constitucional está ejerciendo?",
-    "opciones": [
-      "A. El derecho de petición.",
-      "B. El derecho de información.",
-      "C. El derecho al habeas data."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El derecho al habeas data da a las personas la facultad de conocer, actualizar y rectificar la información que se haya recogido sobre ellas."
-  },
-  {
-    "pregunta": "El Ministerio del Trabajo debe responder a las solicitudes de los ciudadanos de manera rápida. ¿Qué principio de la función pública se está aplicando?",
-    "opciones": [
-      "A. El principio de Moralidad.",
-      "B. El principio de Eficacia.",
-      "C. El principio de Celeridad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "Un profesional debe cumplir con lo establecido en un contrato. ¿A qué rama del poder público se debe regir?",
-    "opciones": [
-      "A. A la rama Ejecutiva.",
-      "B. A la rama Judicial.",
-      "C. A la rama Legislativa."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El profesional, como servidor del Ministerio del Trabajo, hace parte de la rama Ejecutiva, cuya función es ejecutar las leyes y los contratos que la entidad celebra."
-  },
-  {
-    "pregunta": "El profesional debe garantizar la transparencia en sus actuaciones. ¿Qué principio de la función pública está aplicando?",
-    "opciones": [
-      "A. El principio de Publicidad.",
-      "B. El principio de Imparcialidad.",
-      "C. El principio de Eficacia."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de publicidad busca la transparencia en la gestión pública, asegurando que las actuaciones de la administración sean conocidas por los ciudadanos."
-  },
-  {
-    "pregunta": "Un servidor del Ministerio del Trabajo es removido del cargo por un motivo no reglamentado. ¿Qué principio de la función pública se está vulnerando?",
-    "opciones": [
-      "A. El principio de Imparcialidad.",
-      "B. El principio de Legalidad.",
-      "C. El principio de Publicidad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de legalidad establece que las actuaciones de la administración deben estar basadas en lo que la ley permite o exige."
-  },
-  {
-    "pregunta": "La Corte Constitucional está analizando una ley laboral. ¿A qué rama del poder público pertenece la Corte Constitucional?",
-    "opciones": [
-      "A. A la rama Ejecutiva.",
-      "B. A la rama Judicial.",
-      "C. A la rama Legislativa."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La Corte Constitucional es parte de la rama Judicial, que administra la justicia y vela por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Un profesional debe usar un software para gestionar los trámites de los ciudadanos. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Moralidad.",
-      "B. El principio de Celeridad.",
-      "C. El principio de Eficacia."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de eficacia se centra en la capacidad de la administración para lograr los objetivos de manera efectiva y oportuna, lo que se logra con el uso de herramientas tecnológicas."
-  },
-  {
-    "pregunta": "Un ciudadano solicita información del Ministerio sobre el empleo. ¿Qué entidad es la encargada de organizar los concursos de méritos?",
-    "opciones": [
-      "A. El Ministerio del Trabajo.",
-      "B. La Comisión Nacional del Servicio Civil (CNSC).",
-      "C. La Presidencia de la República."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La CNSC es la entidad encargada de organizar y vigilar los concursos de méritos para el ingreso a la carrera administrativa."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre el número de empleados de la Subdirección Administrativa y Financiera. Para cumplir con el principio de 'Publicidad' y la 'Ley de Transparencia', ¿qué acción es la más apropiada?",
-    "opciones": [
-      "A. Negarse a entregar la información, argumentando que la información de los empleados es confidencial y no puede ser revelada.",
-      "B. Entregar la información solicitada sin ningún análisis, ya que la 'Ley de Transparencia' obliga a entregar toda la información.",
-      "C. Remitir la solicitud a la Oficina de Recursos Humanos para que la respuesta sea entregada por la dependencia competente y con los datos correctos."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "Aunque la información es pública, el profesional debe remitir la solicitud a la dependencia competente para que la respuesta sea precisa y completa. Esta acción demuestra 'Aporte Técnico-Profesional' y 'Gestión de Procedimientos' al seguir el conducto regular de la entidad."
-  },
-  {
-    "pregunta": "En el marco de la 'Supervisión e Interventoría de Contratos', el profesional debe verificar que un proveedor cumpla con el manual de funciones de la entidad. ¿Qué dependencia de la rama Ejecutiva es la encargada de aprobar y mantener el 'Manual de Funciones' de las entidades públicas?",
-    "opciones": [
-      "A. El Departamento Administrativo de la Función Pública.",
-      "B. La Comisión Nacional del Servicio Civil (CNSC).",
-      "C. El Ministerio del Trabajo."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El Departamento Administrativo de la Función Pública es la entidad del Gobierno Nacional que se encarga de aprobar y mantener el 'Manual Específico de Funciones y de Competencias Laborales' de las entidades públicas, lo que es un hallazgo crítico en una interventoría."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es designado para un cargo de 'libre nombramiento y remoción'. Un funcionario de carrera argumenta que esta designación viola el 'principio de mérito' en el servicio público. ¿Qué principio de la Constitución Política prevalece sobre el 'principio de mérito' en este caso?",
-    "opciones": [
-      "A. El principio de Legalidad.",
-      "B. El principio de Publicidad.",
-      "C. El principio de Imparcialidad."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El 'principio de Legalidad' establece que las actuaciones de la administración pública deben estar basadas en lo que la ley permite. Si la ley permite la designación de un cargo de 'libre nombramiento y remoción', esta designación es legal y no viola el 'principio de mérito', ya que el cargo no es de carrera."
-  },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración del Data Center del Ministerio, identifica una vulnerabilidad crítica en el sistema que podría comprometer la información de las bases de datos misionales. Informa inmediatamente a su superior, quien le indica que no proceda con la solución de inmediato, ya que no hay presupuesto asignado para una actualización urgente. El profesional conoce la importancia de la información para la misión del Ministerio y los principios de seguridad de la función administrativa. ¿Cuál es la acción más adecuada en este contexto?",
+      "opciones": [
+        "A. Notificar formalmente la situación a las áreas misionales y a la Oficina de Control Interno para que evalúen el riesgo y apoyen la asignación de recursos.",
+        "B. Proceder con la solución de la vulnerabilidad utilizando recursos técnicos no autorizados para resolver el problema sin la aprobación del supervisor.",
+        "C. Acatar la orden del supervisor y documentar la situación, absteniéndose de tomar cualquier acción hasta que se asignen los recursos necesarios para la actualización."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más adecuada es notificar a las instancias superiores y a Control Interno. Esto demuestra un compromiso con la integridad de la organización y el uso responsable de la información, alineándose con el principio de seguridad de la función administrativa, sin violar la cadena de mando."
+    },
+    {
+      "pregunta": "Como interventor de contratos de servicios informáticos en la Subdirección Administrativa y Financiera, usted recibe una solicitud del contratista para modificar los términos de un contrato con el fin de incluir un servicio adicional no previsto. El supervisor le indica verbalmente que apruebe la modificación con una adenda rápida, argumentando que agilizará el proceso y no afectará el presupuesto. Sin embargo, usted sabe que la Ley 909 de 2004 establece procedimientos rigurosos para la modificación de contratos. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Aceptar la indicación del supervisor y preparar la adenda del contrato para agilizar el servicio, confiando en que se ha seguido el procedimiento de contratación.",
+        "B. Rechazar la solicitud de forma verbal y solicitar al supervisor que se ciña a los términos contractuales y a la normatividad vigente de la contratación pública.",
+        "C. Documentar la solicitud del contratista y del supervisor y solicitar formalmente una justificación técnica y jurídica para la modificación del contrato, acatando la ley."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de documentar la situación y requerir la justificación técnica y jurídica, lo que demuestra un conocimiento del marco legal (Ley 909 de 2004) y un compromiso con la rigurosidad en los procedimientos administrativos, salvaguardando el patrimonio público."
+    },
+    {
+      "pregunta": "Un profesional de la Subdirección Administrativa y Financiera, encargado de la administración de bases de datos, recibe una solicitud del área misional para compartir información confidencial de trabajadores. La solicitud no especifica el propósito ni el alcance de la información requerida, y no se encuentra debidamente firmada por el director del área. El profesional debe tomar una decisión que demuestre 'Integridad' y 'Responsabilidad' en el manejo de datos. ¿Cuál es la acción que más se ajusta a estos principios?",
+      "opciones": [
+        "A. Suministrar la información confidencial de manera parcial, solicitando al área misional que formalice la petición posteriormente con los requisitos de ley.",
+        "B. Negarse a suministrar la información y exigir que se cumpla con el procedimiento de solicitud establecido, validando que el propósito esté alineado a la misión del Ministerio.",
+        "C. Remitir la información completa a las áreas misionales para facilitar el cumplimiento de sus funciones, dado que se trata de información necesaria para la operación."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "Negarse a suministrar la información sin la debida formalidad y validación es la acción que mejor demuestra 'Integridad' y 'Responsabilidad' en el manejo de información confidencial. Esto protege los derechos de los ciudadanos y asegura que los datos se utilicen solo para fines misionales autorizados."
+    },
+    {
+      "pregunta": "Usted, como Profesional Especializado en la Subdirección Administrativa y Financiera, es el encargado de la interventoría de un contrato de consultoría tecnológica. Durante la revisión de los entregables, el contratista le informa que no ha podido completar una de las fases debido a un error de cálculo inicial en el cronograma. El contratista le ofrece una compensación económica personal para que usted certifique el cumplimiento total de la fase. ¿Qué acción demuestra un 'Compromiso con la Organización' y 'Transparencia'?",
+      "opciones": [
+        "A. Aceptar la compensación económica y certificar el cumplimiento de la fase para evitar retrasos en el proyecto y no perjudicar al contratista.",
+        "B. Rechazar la oferta del contratista y notificar a la Oficina de Control Interno sobre el intento de soborno, informando además al supervisor del contrato.",
+        "C. Rechazar la oferta del contratista y darle una segunda oportunidad para que complete la fase en un nuevo cronograma, sin notificar al supervisor del contrato."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "Rechazar el intento de soborno y notificar a las instancias de control es la única acción que demuestra 'Compromiso con la Organización' y 'Transparencia'. Esto garantiza la probidad de la gestión pública y el cumplimiento del principio de probidad en la administración pública."
+    },
+    {
+      "pregunta": "En su rol como responsable del soporte a la infraestructura tecnológica del Ministerio, se presenta una falla en el sistema que afecta la operación del área de Inspección y Vigilancia. El equipo de soporte técnico sugiere una solución temporal que podría resolver el problema de manera rápida, pero que no garantiza la estabilidad a largo plazo del sistema. ¿Qué acción se alinea más con el principio de 'Economía' y 'Celeridad' de la función administrativa?",
+      "opciones": [
+        "A. Implementar la solución temporal para restaurar el servicio inmediatamente y luego documentar un plan para una solución definitiva que garantice la estabilidad del sistema.",
+        "B. Rechazar la solución temporal y esperar a que se apruebe un presupuesto para una solución definitiva y estable, dejando inoperativo el sistema del área misional.",
+        "C. Implementar la solución temporal sin documentar la situación, ya que el objetivo primordial es restaurar el servicio lo más pronto posible para el área misional."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "Implementar una solución temporal y planificar una solución definitiva demuestra un equilibrio entre 'Celeridad' (restaurar el servicio) y 'Economía' (evitar costos futuros por fallas recurrentes), garantizando que los servicios del Ministerio no se vean interrumpidos por largos periodos."
+    },
+    {
+      "pregunta": "Como administrador de las bases de datos en el Ministerio del Trabajo, usted descubre que un empleado de otra área ha accedido a información sensible sin la debida autorización y ha descargado varios archivos. Aunque el Manual Específico de Funciones no describe este tipo de situaciones de manera detallada, la Constitución Política de 1991 consagra la protección de los datos personales. ¿Cuál es la acción más apropiada?",
+      "opciones": [
+        "A. Notificar al supervisor del empleado involucrado para que se tomen medidas disciplinarias, a la luz de los principios de la Constitución Política y de la función pública.",
+        "B. Ignorar la situación ya que no está explícitamente mencionada en su Manual de Funciones, esperando que el supervisor del otro empleado resuelva el problema.",
+        "C. Restringir inmediatamente el acceso al empleado sin notificar a nadie, para evitar que continúe accediendo a información sensible de manera no autorizada."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más apropiada es la de notificar formalmente a la autoridad competente. Esto demuestra 'Responsabilidad' y 'Legalidad' al seguir el procedimiento para la resolución de conflictos y violaciones a los principios constitucionales de protección de datos, sin extralimitarse en sus funciones."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, debe gestionar la contratación de un servicio de mantenimiento de equipos de cómputo. Un posible proveedor, amigo personal suyo, le ofrece un precio significativamente más bajo que la competencia. Sin embargo, su empresa no cumple con todos los requisitos técnicos mínimos establecidos en los pliegos de condiciones. ¿Cuál es la acción que más se ajusta al principio de 'Transparencia' y 'Moralidad' de la función administrativa?",
+      "opciones": [
+        "A. Otorgar el contrato a la empresa de su amigo, ya que el precio más bajo le generaría un ahorro significativo al Ministerio del Trabajo y cumple con el principio de economía.",
+        "B. Descalificar a la empresa de su amigo y adjudicar el contrato a un proveedor que cumpla con todos los requisitos técnicos y legales, aun si el precio es más alto.",
+        "C. Negociar con su amigo para que cumpla con los requisitos técnicos mínimos, sin descalificarlo inmediatamente, para poder adjudicar el contrato a la empresa."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más ajustada a los principios de 'Transparencia' y 'Moralidad' es descalificar al proveedor que no cumple con los requisitos técnicos. Esto asegura que la contratación se realice en estricto cumplimiento de los pliegos y la ley, sin considerar relaciones personales, salvaguardando el interés general y la probidad."
+    },
+    {
+      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos para una investigación académica personal. La base de datos es administrada por su dependencia, la Subdirección Administrativa y Financiera. El Manual Específico de Funciones establece que el acceso a las bases de datos solo se debe permitir con una solicitud formal y una justificación misional. ¿Qué acción demuestra un 'Compromiso con la Organización' y 'Legalidad'?",
+      "opciones": [
+        "A. Suministrar el acceso a la base de datos de manera informal para apoyar la iniciativa académica del funcionario, ya que el conocimiento es esencial para el desarrollo.",
+        "B. Negarse a suministrar el acceso y explicar al funcionario que debe seguir los procedimientos establecidos en el Manual de Funciones, dado que el propósito no es misional.",
+        "C. Suministrar el acceso a una base de datos no crítica para apoyar la iniciativa del funcionario, garantizando que los datos sensibles no sean expuestos al público."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción de negarse a suministrar el acceso y requerir el cumplimiento del procedimiento es la que más se ajusta a la 'Legalidad' y 'Compromiso con la Organización'. Esto refuerza el control interno y el uso de los recursos públicos para fines que están alineados con la misión del Ministerio del Trabajo."
+    },
+    {
+      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que el contratista no está cumpliendo con los estándares de calidad especificados en el contrato para un servicio de soporte informático. La entrega final del servicio está a punto de vencer, y el contratista argumenta que no hay tiempo para corregir los errores. ¿Cuál es la acción más apropiada según los principios de la función administrativa?",
+      "opciones": [
+        "A. Firmar el acta de recibo del servicio con observaciones sobre las deficiencias, con el fin de evitar un conflicto con el contratista y cumplir con el plazo de entrega.",
+        "B. Rechazar el servicio y notificar al supervisor del contrato sobre el incumplimiento, solicitando la apertura de un proceso sancionatorio conforme a la normativa contractual.",
+        "C. Concederle al contratista una extensión en el plazo de entrega para que pueda corregir las deficiencias, sin aplicar penalidades, para asegurar la calidad final."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el servicio y notificar el incumplimiento para iniciar el proceso sancionatorio. Esto demuestra 'Responsabilidad' y 'Legalidad' al aplicar los términos del contrato para garantizar la calidad de los bienes y servicios contratados con recursos públicos."
+    },
+    {
+      "pregunta": "Un Profesional Especializado que apoya la gestión de las bases de datos del Ministerio, identifica que varios registros de una base de datos misional presentan inconsistencias que podrían afectar la toma de decisiones. El área misional a cargo de la base de datos indica que no tiene tiempo para realizar la corrección y pide al profesional que lo haga. ¿Cuál es la acción más apropiada?",
+      "opciones": [
+        "A. Asumir la tarea de corrección de datos para evitar que el proceso misional se detenga, aun cuando no es una función propia de la Subdirección Administrativa.",
+        "B. Explicar al área misional que la corrección de datos es una función misional y que su rol es solo de soporte técnico y de administración de la base de datos.",
+        "C. Documentar las inconsistencias encontradas y solicitar formalmente al área misional que realice la corrección de los registros, siguiendo el Manual de Funciones."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es documentar y solicitar formalmente la corrección a la unidad misional. Esto demuestra un conocimiento de las funciones y responsabilidades de cada área según el Manual de Funciones, contribuyendo a la 'Eficiencia' y 'Responsabilidad' de la gestión pública."
+    },
+    {
+      "pregunta": "Como encargado de la interventoría de un contrato de consultoría, usted recibe el informe final y nota que el contratista ha utilizado un software sin licencia, lo que constituye una infracción a la propiedad intelectual. El contratista argumenta que el software es esencial para el entregable y que el costo de la licencia no estaba previsto en el contrato. ¿Cuál es la acción que más se ajusta a los principios de 'Legalidad' y 'Transparencia'?",
+      "opciones": [
+        "A. Aceptar el informe final para evitar un conflicto, ya que el uso del software no afecta la calidad del entregable, y los resultados son beneficiosos para la entidad.",
+        "B. Requerir al contratista que adquiera la licencia del software o que rehaga el trabajo utilizando un software con licencia, de acuerdo con la Ley y las buenas prácticas.",
+        "C. Notificar a su supervisor sobre la situación y proponer una modificación del contrato para cubrir el costo de la licencia, ya que el servicio es necesario para el Ministerio."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es requerir al contratista que subsane la irregularidad. Esto demuestra un compromiso con la 'Legalidad' y la 'Transparencia' al no permitir una infracción a la propiedad intelectual, lo que podría generar pasivos para la entidad."
+    },
+    {
+      "pregunta": "Durante la administración del Data Center del Ministerio del Trabajo, usted descubre que se ha utilizado un servidor para fines no misionales, como minería de criptomonedas. La actividad no afecta el rendimiento de los servicios, pero consume recursos de energía eléctrica y hardware de manera no autorizada. ¿Cuál es la acción que más se ajusta a los principios de 'Moralidad' y 'Economía'?",
+      "opciones": [
+        "A. Bloquear el proceso no misional en el servidor y documentar la situación internamente para que no vuelva a ocurrir, sin notificar a las autoridades competentes.",
+        "B. Ignorar la situación ya que el rendimiento de los servicios misionales no se ve afectado, evitando la generación de un conflicto con otros funcionarios.",
+        "C. Detener la actividad no autorizada, notificar al superior y a las autoridades pertinentes sobre el uso indebido de los recursos públicos, para que se investigue el hecho."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es detener la actividad y notificar a las autoridades. Esto demuestra 'Moralidad' y 'Economía' al proteger los recursos públicos de un uso indebido, garantizando que el patrimonio del Estado se destine a las funciones misionales del Ministerio."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud verbal de su supervisor para que certifique un avance del 80% en un contrato de consultoría, aun cuando usted solo ha verificado un avance del 60%. El supervisor argumenta que es necesario para liberar un pago crucial para el contratista y para el proyecto. ¿Cuál es la acción que más se alinea con la 'Legalidad' y 'Responsabilidad' de la función pública?",
+      "opciones": [
+        "A. Aceptar la solicitud del supervisor y certificar el 80% de avance para no entorpecer la gestión, documentando la situación para evitar futuras reclamaciones por la diferencia.",
+        "B. Certificar el avance real del 60% y notificar al supervisor que no puede certificar el 80%, porque iría en contra de la veracidad y los principios de la función pública.",
+        "C. Certificar el 80% y notificar al supervisor que el contratista debe entregar el restante 20% antes de la fecha de cierre, lo que agiliza el cumplimiento."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de certificar el avance real. Esto demuestra 'Legalidad' y 'Responsabilidad' al no certificar información falsa o inexacta, lo que podría constituir una falta grave y vulnera los principios de la función administrativa."
+    },
+    {
+      "pregunta": "En su rol como interventor de contratos de servicios informáticos, un contratista le presenta un informe con errores de formato y contenido, pero con datos que considera correctos. El contratista le pide que usted mismo corrija el informe antes de subirlo al sistema, argumentando que no tiene tiempo para hacerlo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Corregir el informe, ya que la Subdirección Administrativa y Financiera se encarga de que los documentos cumplan con los formatos y la calidad requerida.",
+        "B. Rechazar el informe y devolverlo al contratista para que realice las correcciones pertinentes, según lo establecido en el contrato y en la ley.",
+        "C. Subir el informe al sistema tal como está, sin corregirlo, para no generar un conflicto con el contratista y cumplir con el cronograma del contrato."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es rechazar el informe y pedirle al contratista que lo corrija, lo que demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al asegurar que los entregables cumplen con los estándares de calidad y la normatividad."
+    },
+    {
+      "pregunta": "Un funcionario del área misional de Inclusión Laboral solicita un acceso privilegiado a las bases de datos del Ministerio para realizar consultas masivas. El funcionario argumenta que los procedimientos de acceso actuales son lentos y dificultan el cumplimiento de sus funciones misionales. ¿Qué acción demuestra 'Responsabilidad' y 'Eficiencia'?",
+      "opciones": [
+        "A. Conceder el acceso privilegiado al funcionario para agilizar sus funciones misionales, ya que la misión del Ministerio es la prioridad y la razón de ser de la entidad.",
+        "B. Negarse a conceder el acceso y proponer al funcionario una mesa de trabajo para analizar la posibilidad de un nuevo procedimiento que mejore la 'Eficiencia' sin afectar la seguridad de los datos.",
+        "C. Remitir al funcionario a las instancias superiores para que soliciten un acceso privilegiado formal, ya que el profesional no tiene la autoridad para conceder ese tipo de acceso."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a dar el acceso privilegiado y proponer una solución alternativa. Esto demuestra un equilibrio entre 'Responsabilidad' (proteger los datos) y 'Eficiencia' (mejorar los procedimientos), alineándose con la misión del Ministerio."
+    },
+    {
+      "pregunta": "Como gestor de las bases de datos del Ministerio, usted recibe una queja de un funcionario del área misional sobre un error en la información que está utilizando para generar un informe. Al revisar la base de datos, usted descubre que el error no es de la base de datos, sino de un procedimiento incorrecto en la extracción de datos por parte del funcionario. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Informar al funcionario que el error es suyo y no de la base de datos, sin ofrecer una solución, ya que es responsabilidad del funcionario el manejo de los datos.",
+        "B. Ignorar la situación, ya que el error no es responsabilidad de su área y no afecta la misión del Ministerio, y no desea generar un conflicto entre áreas.",
+        "C. Explicar al funcionario la causa del error en el procedimiento y ofrecerle capacitación sobre la forma correcta de extraer los datos, demostrando un compromiso con el buen funcionamiento."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de explicar el error y ofrecer capacitación. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al no limitarse a su función, sino que busca la mejora continua de la gestión."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, se entera de que un servidor del Data Center ha sido comprometido con malware. El servidor es crítico para la operación misional del Ministerio, pero el mantenimiento preventivo no se ha realizado debido a la falta de presupuesto. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Desconectar el servidor de la red para evitar la propagación del malware, aun cuando esto afecte la operación misional, y documentar la situación para justificar su decisión.",
+        "B. Notificar a las autoridades superiores y a la Oficina de Control Interno sobre el ataque y la falta de mantenimiento, sugiriendo un plan de contingencia que se alinee a la 'Moralidad'.",
+        "C. Intentar solucionar el problema de manera independiente para evitar el colapso del servicio, sin notificar a nadie, lo que podría agravar la situación."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "Notificar a las autoridades superiores y a Control Interno es la acción más adecuada. Esto demuestra un compromiso con la 'Moralidad' al evidenciar una falla en la gestión de recursos, y un 'Aporte Técnico-Profesional' al sugerir un plan de contingencia para resolver la situación."
+    },
+    {
+      "pregunta": "Un proveedor de servicios informáticos le ofrece un servicio de almacenamiento en la nube a un costo mucho más bajo que el de la competencia, pero le informa que el servicio no cumple con las regulaciones de seguridad de datos de la Ley 909 de 2004. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
+      "opciones": [
+        "A. Contratar el servicio, ya que el precio más bajo es una oportunidad para ahorrar recursos públicos, y las regulaciones de seguridad de datos pueden ser subsanadas con el tiempo.",
+        "B. Descartar la oferta del proveedor y buscar uno que cumpla con todas las regulaciones de seguridad de datos, aun si el costo es más alto, como lo estipula la ley.",
+        "C. Negociar con el proveedor para que ajuste el servicio y cumpla con las regulaciones de seguridad de datos, con el objetivo de poder adjudicarle el contrato y ahorrar costos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de descartar la oferta. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al asegurar que la contratación se realice en estricto cumplimiento de la normativa, garantizando la seguridad de los datos y el buen uso de los recursos."
+    },
+    {
+      "pregunta": "En su rol como administrador del Data Center, un funcionario de la Rama Judicial solicita acceso a las bases de datos del Ministerio del Trabajo para un proceso judicial. El funcionario le informa que no tiene una orden judicial formal, pero que la información es vital para la resolución del caso. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Suministrar el acceso a la base de datos, ya que la Rama Judicial es parte de la estructura del Estado, y la colaboración entre las ramas es un principio de la función pública.",
+        "B. Negarse a suministrar el acceso y explicar al funcionario que solo puede hacerlo con una orden judicial formal, como lo establece la Constitución Política.",
+        "C. Suministrar acceso a una parte de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Judicial, sin exponer la información sensible."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es negarse a suministrar el acceso sin la orden judicial formal. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Constitución Política y las leyes que protegen la información sensible y el debido proceso."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha utilizado personal no calificado para la ejecución de una parte del contrato. El contratista argumenta que el personal calificado era demasiado costoso. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Moralidad'?",
+      "opciones": [
+        "A. Certificar el cumplimiento del contrato, ya que el entregable final cumple con los requisitos, y el personal utilizado no es un factor determinante para el pago del contrato.",
+        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, sugiriendo la aplicación de las sanciones establecidas por ley.",
+        "C. Certificar el cumplimiento del contrato, pero con observaciones sobre la falta de personal calificado, para que se tenga en cuenta en futuros contratos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es rechazar el informe y notificar el incumplimiento. Esto demuestra un 'Aporte Técnico-Profesional' y 'Moralidad' al no permitir que un contratista incumpla con los términos del contrato, lo que podría afectar la calidad del servicio y el uso de los recursos públicos."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración de las bases de datos del Ministerio, recibe una solicitud del área de Comunicaciones para realizar una copia de seguridad de una base de datos para una campaña informativa. El profesional se da cuenta de que la base de datos contiene información sensible y que no está debidamente cifrada. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Realizar la copia de seguridad y entregarla al área de Comunicaciones, ya que es una solicitud de un área misional y su rol es apoyarla en sus actividades.",
+        "B. Negarse a realizar la copia de seguridad, argumentando que la información no está cifrada y que la Subdirección Administrativa y Financiera no cuenta con los recursos para cifrarla.",
+        "C. Realizar la copia de seguridad y notificar al supervisor sobre la falta de cifrado de la información, recomendando un plan de acción para que la base de datos sea cifrada."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de realizar la copia de seguridad, pero notificar sobre la falta de cifrado. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al identificar un riesgo y proponer una solución para garantizar la seguridad de la información, sin dejar de apoyar la misión del Ministerio."
+    },
+    {
+      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted detecta que un proveedor ha facturado por un servicio que no ha sido prestado. Al notificar al supervisor, este le indica que se debe aceptar la factura para no generar un conflicto con el contratista. ¿Qué acción se alinea más con la 'Legalidad' y 'Moralidad' de la función administrativa?",
+      "opciones": [
+        "A. Aceptar la factura para no generar un conflicto, ya que el valor de la factura es mínimo y no afecta el presupuesto general del Ministerio del Trabajo.",
+        "B. Rechazar la factura y notificar a la Oficina de Control Interno sobre la situación, argumentando que el pago por un servicio no prestado es una falta grave.",
+        "C. Pagar la factura, pero con una glosa en la que se detalle que el servicio no fue prestado, lo que permite un control posterior y un posible reembolso."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar la factura y notificar a Control Interno. Esto demuestra un compromiso con la 'Legalidad' y 'Moralidad' al no permitir el pago de un servicio que no fue prestado, lo que podría constituir un peculado."
+    },
+    {
+      "pregunta": "Un Profesional Especializado en la Subdirección Administrativa y Financiera descubre que un servidor clave para el soporte de la infraestructura tecnológica del Ministerio está operando con un sistema operativo obsoleto, a pesar de que hay un contrato vigente para la actualización de software. El proveedor argumenta que la actualización fue rechazada por el director del área. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Notificar a las instancias superiores sobre la situación y documentar la falta de actualización del sistema operativo, sugiriendo un plan de acción para resolver el problema.",
+        "B. Aceptar la decisión del director del área de no actualizar el sistema operativo, ya que él es el superior jerárquico y su decisión es la que prevalece en la entidad.",
+        "C. Actualizar el sistema operativo sin la aprobación del director del área, ya que es su responsabilidad como Profesional Especializado mantener la infraestructura actualizada y segura."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más apropiada es la de notificar y documentar la situación. Esto demuestra un 'Aporte Técnico-Profesional' al identificar un riesgo y una 'Responsabilidad' al notificar a las instancias superiores, sin extralimitarse en sus funciones."
+    },
+    {
+      "pregunta": "En su rol como administrador del Data Center, usted recibe una queja de un funcionario sobre una falla en el sistema que ha afectado la carga de datos de las bases de datos misionales. Al revisar la situación, usted descubre que el funcionario ha modificado el código de un programa para automatizar la carga de datos, sin tener la debida autorización. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Restaurar la configuración original del sistema, sin notificar al funcionario, para evitar que el problema se agrave, y no generar un conflicto entre áreas.",
+        "B. Informar al superior y a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, argumentando que la modificación no autorizada es una falta grave.",
+        "C. Asesorar al funcionario sobre la forma correcta de automatizar el proceso de carga de datos, lo que demuestra un apoyo técnico al área misional."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de informar a las autoridades sobre el uso indebido. Esto demuestra un 'Aporte Técnico-Profesional' al identificar la causa del problema y una 'Responsabilidad' al notificar el hecho para que se tomen las medidas disciplinarias correspondientes."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, detecta que un contrato de arrendamiento de equipos de cómputo no ha sido pagado a tiempo debido a un error administrativo. El proveedor amenaza con suspender el servicio. La suspensión del servicio afectaría la operación misional del Ministerio. ¿Qué acción se alinea más con los principios de 'Eficiencia' y 'Celeridad'?",
+      "opciones": [
+        "A. Notificar al área de Pagos y a su superior sobre la situación, argumentando que se debe pagar la factura de inmediato para evitar la suspensión del servicio y no afectar la misión.",
+        "B. Realizar el pago por su cuenta para evitar la suspensión del servicio, y luego solicitar el reembolso al Ministerio del Trabajo para evitar un daño a la misión de la entidad.",
+        "C. Esperar a que el área de Pagos resuelva el problema, aun cuando esto afecte la operación misional, ya que el pago no es una función de la Subdirección Administrativa."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más apropiada es la de notificar y exigir el pago inmediato. Esto demuestra un compromiso con la 'Eficiencia' y 'Celeridad' al evitar que un error administrativo afecte la misión del Ministerio, garantizando la continuidad del servicio."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted recibe una solicitud de un contratista para que se le pague una suma adicional por trabajos no previstos en el contrato. El contratista argumenta que los trabajos son necesarios para la correcta ejecución del servicio y que su supervisor le dio una autorización verbal. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Aceptar la solicitud del contratista y autorizar el pago, ya que el supervisor le dio una autorización verbal y los trabajos son necesarios para el correcto funcionamiento.",
+        "B. Rechazar la solicitud del contratista, argumentando que la autorización verbal no es válida para la modificación de un contrato, y que se requiere una justificación formal.",
+        "C. Negociar con el contratista para que realice los trabajos sin un pago adicional, ya que la Subdirección Administrativa y Financiera busca la 'Economía' en la gestión de los recursos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de rechazar la solicitud. Esto demuestra 'Legalidad' y 'Responsabilidad' al no permitir el pago de trabajos no previstos sin la debida formalidad, lo que podría constituir un peculado."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área de Recursos Humanos para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
+        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
+        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
+    },
+    {
+      "pregunta": "Como administrador del Data Center, usted detecta que un funcionario del Ministerio del Trabajo ha instalado un software ilegal en un servidor para fines personales. El funcionario argumenta que el software no afecta el rendimiento del servidor. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Legalidad'?",
+      "opciones": [
+        "A. Dejar el software ilegal en el servidor, ya que el rendimiento no se ve afectado y el funcionario lo necesita para su trabajo personal, lo que no afecta la misión del Ministerio.",
+        "B. Eliminar el software ilegal y notificar al superior sobre la situación, argumentando que el uso de software sin licencia es una falta grave a la 'Moralidad' de la función pública.",
+        "C. Eliminar el software ilegal y notificar a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, lo que podría generar un daño a la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
+    },
+    {
+      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha entregado un producto con un defecto que podría afectar la seguridad de los datos. El contratista argumenta que el defecto es menor. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el defecto es menor y no afecta la calidad del servicio, lo que no genera un conflicto.",
+        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, exigiendo la corrección del defecto para garantizar la seguridad de los datos.",
+        "C. Aceptar el informe final con observaciones sobre el defecto, lo que permite un control posterior y un posible reembolso por los daños generados por el defecto."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe y exigir la corrección del defecto. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no permitir que un defecto menor ponga en riesgo la seguridad de los datos sensibles."
+    },
+    {
+      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
+      "opciones": [
+        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
+        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
+        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
+    },
+    {
+      "pregunta": "En su rol como administrador del Data Center del Ministerio del Trabajo, usted recibe una solicitud de la Rama Legislativa para una copia de una base de datos misional. La solicitud no está firmada por la autoridad competente de la Rama Legislativa, y usted sabe que la Ley 909 de 2004 establece que la información de las entidades debe ser protegida. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Suministrar la copia de la base de datos a la Rama Legislativa para evitar un conflicto entre las ramas del poder público, aun cuando la solicitud no esté debidamente formalizada.",
+        "B. Negarse a suministrar la copia de la base de datos y solicitar que la petición sea formalizada por la autoridad competente, lo que demuestra un compromiso con la 'Legalidad'.",
+        "C. Suministrar una copia parcial de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Legislativa sin exponer la información sensible."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a suministrar la información y exigir la formalidad. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Ley 909 de 2004 y proteger la información del Ministerio, lo que garantiza la probidad de la gestión pública."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted recibe una queja de un funcionario sobre un problema técnico en un software que ha sido instalado recientemente. El software está a cargo de un contratista que, al ser contactado, argumenta que el problema es del usuario. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Aceptar la explicación del contratista, ya que él es el experto en el software, y la Subdirección Administrativa y Financiera no tiene la capacidad técnica para contradecirlo.",
+        "B. Realizar un análisis técnico para determinar la causa del problema y notificar al contratista sobre el problema, exigiendo la corrección del software para evitar futuros fallos.",
+        "C. Notificar a las instancias superiores sobre el problema técnico, sin realizar un análisis, para que sean ellos quienes tomen una decisión sobre la situación con el contratista."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de realizar un análisis técnico. Esto demuestra un 'Aporte Técnico-Profesional' al no aceptar la explicación del contratista sin una verificación, y un 'Compromiso con la Organización' al garantizar que los servicios contratados sean de calidad y cumplan con los requisitos."
+    },
 
-  
-  {
-    "pregunta": "Un profesional de la Subdirección Administrativa y Financiera del Ministerio del Trabajo se encuentra realizando la interventoría a un contrato de desarrollo de software. Durante la revisión, detecta que el proveedor ha subcontratado un servicio de un tercero sin la autorización previa del Ministerio, a pesar de que el contrato lo prohíbe explícitamente. El profesional debe tomar una decisión que demuestre 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'. ¿Cuál es la acción más apropiada?",
-    "opciones": [
-      "A. Ignorar la situación, ya que la subcontratación no afecta el resultado final del proyecto.",
-      "B. Notificar al proveedor y ordenar la finalización del contrato de manera unilateral, lo que previene futuros incumplimientos.",
-      "C. Documentar el hallazgo en el informe de interventoría y notificar al supervisor del contrato para que se inicie el procedimiento sancionatorio establecido en el contrato."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "Un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' se demuestran al seguir el procedimiento establecido en el contrato para un incumplimiento. La acción más apropiada es documentar el hallazgo y notificar al supervisor del contrato para que se inicie el procedimiento sancionatorio, lo que demuestra un conocimiento del 'procedimiento administrativo' y una 'Gestión de Procedimientos' rigurosa."
-  },
-  {
-    "pregunta": "En el marco de un concurso de méritos, un aspirante a un cargo de carrera es excluido del proceso de selección por un error en la 'Verificación de Requisitos Mínimos'. El aspirante interpone una acción de tutela, argumentando que la exclusión viola su 'derecho al debido proceso'. El profesional del Ministerio del Trabajo, en su rol, debe defender a la entidad. ¿Qué norma de la 'Ley 909 de 2004' le permite al profesional defender a la entidad?",
-    "opciones": [
-      "A. La norma sobre la 'carrera administrativa' y el 'principio de mérito'.",
-      "B. La norma sobre la 'etapa de verificación' de los requisitos, que establece que la exclusión de los aspirantes es un acto legal y reglamentario.",
-      "C. La norma sobre el 'derecho al debido proceso', que le da al aspirante el derecho a defenderse de la exclusión."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Ley 909 de 2004' establece que la 'etapa de verificación de requisitos mínimos' es un acto legal y reglamentario. Si la exclusión del aspirante se realizó de acuerdo con la norma, la defensa de la entidad se basa en la 'legalidad' del acto administrativo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre la 'adquisición de software'. Se le presenta una propuesta de un proveedor con el que un familiar del profesional tiene un contrato. Para cumplir con el principio de 'Moralidad' y la 'Función Administrativa', ¿qué debe hacer?",
-    "opciones": [
-      "A. Aceptar la propuesta, ya que el profesional confía en el proveedor.",
-      "B. Abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato, citando el conflicto de interés.",
-      "C. Oponerse a la propuesta para evitar que se piense que hay un conflicto de interés."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de 'Moralidad' exige que los servidores públicos actúen con honestidad y rectitud, sin conflictos de interés. La acción más apropiada es abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato. Esto demuestra 'Compromiso con la Organización' y 'Gestión de Procedimientos'."
-  },
-  {
-    "pregunta": "Un ciudadano presenta una 'acción de tutela' contra el Ministerio del Trabajo, argumentando que la entidad ha vulnerado su derecho de petición al no responder a su solicitud en el tiempo establecido por la ley. El profesional, en su rol, debe responder a la acción de tutela. ¿Qué norma del 'Código de Procedimiento Administrativo y de lo Contencioso Administrativo' (CPACA) le permite al profesional defenderse de la acción?",
-    "opciones": [
-      "A. La norma que regula la 'acción de tutela'.",
-      "B. La norma que regula el 'derecho de petición' y los plazos para responder.",
-      "C. La norma que regula los 'medios de control' de los actos administrativos."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'CPACA' establece los plazos para responder a un 'derecho de petición'. El profesional puede defenderse de la 'acción de tutela' argumentando que el Ministerio cumplió con los plazos establecidos por la ley. Esta es una defensa técnica y legal."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre el software utilizado para la gestión de trámites. El profesional, en su rol, sabe que la información es confidencial por motivos de seguridad informática, pero el ciudadano se ampara en la 'Ley de Transparencia' y el 'derecho a la información'. El profesional, para cumplir con el principio de 'Legalidad', debe tomar una decisión. ¿Cuál es el procedimiento técnico y legal más apropiado?",
-    "opciones": [
-      "A. Negarse a entregar la información, argumentando que la ley de protección de datos personales prohíbe su divulgación.",
-      "B. Remitir la solicitud a la Oficina Jurídica del Ministerio para que emita un concepto legal sobre la posibilidad de entregar la información sin comprometer la seguridad de la entidad.",
-      "C. Entregar la información solicitada al ciudadano, ya que el 'derecho a la información' prevalece sobre la seguridad de la entidad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de 'Legalidad' exige que el profesional actúe de acuerdo con la ley. En un escenario donde el 'derecho a la información' y la 'Seguridad de la Información' están en tensión, la acción más apropiada es remitir la solicitud a la Oficina Jurídica del Ministerio para que emita un concepto legal. Esto protege a la entidad de posibles litigios y demuestra un 'Aporte Técnico-Profesional' y una 'Gestión de Procedimientos' rigurosa."
-  },
-  {
-    "pregunta": "Un aspirante a un cargo de carrera en el Ministerio del Trabajo presenta un recurso de reposición contra su exclusión del proceso de selección, argumentando que el acto administrativo de exclusión no está debidamente motivado, lo que vulnera su derecho al debido proceso. El profesional, en su rol, debe revisar el caso. ¿Qué principio de la 'Función Administrativa' y norma de la 'Ley 1437 de 2011' se está vulnerando si el acto no está motivado?",
-    "opciones": [
-      "A. El principio de Publicidad y el derecho de petición.",
-      "B. El principio de Eficacia y el derecho de igualdad.",
-      "C. El principio de Legalidad y la motivación de los actos administrativos."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Legalidad' exige que los actos administrativos estén debidamente motivados, lo que es un requisito de la 'Ley 1437 de 2011' (CPACA) y garantiza el derecho al debido proceso. Un acto administrativo sin motivación no está basado en la ley y es vulnerable a una anulación judicial."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio recibe una solicitud de un ciudadano para que se elimine su registro completo de la base de datos misional. El ciudadano argumenta su 'derecho al olvido'. Sin embargo, el profesional sabe que la ley exige que el Ministerio conserve los registros por un período de tiempo específico para la 'trazabilidad' de los trámites. ¿Qué principios de la 'Función Pública' entran en conflicto, y cuál debe prevalecer?",
-    "opciones": [
-      "A. El 'derecho al olvido' y el principio de 'Publicidad'; el derecho al olvido prevalece.",
-      "B. El 'derecho al habeas data' y el principio de 'Trazabilidad' y 'Legalidad'; la trazabilidad y la legalidad prevalecen.",
-      "C. El 'derecho de petición' y el principio de 'Imparcialidad'; el derecho de petición prevalece."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "En este caso, el 'derecho al habeas data' entra en conflicto con los principios de 'Trazabilidad' y 'Legalidad'. Si la ley exige que el Ministerio conserve los registros por un período de tiempo específico, el profesional debe aplicar la 'Legalidad' y la 'Trazabilidad' de los trámites, lo que prevalece sobre el 'derecho al olvido'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo está supervisando un contrato de desarrollo de software. El proveedor ha entregado el software sin la documentación técnica completa, lo que impide que el Ministerio pueda realizar un mantenimiento adecuado del sistema. El profesional, para cumplir con el principio de 'Eficacia', debe tomar una decisión. ¿Qué norma de la 'Ley 1437 de 2011' le permite al profesional exigir el cumplimiento del contrato?",
-    "opciones": [
-      "A. La norma sobre el 'derecho de petición'.",
-      "B. La norma sobre los 'actos administrativos' y el cumplimiento de las obligaciones contractuales.",
-      "C. La norma sobre los 'recursos' contra los actos administrativos."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Ley 1437 de 2011' establece que los 'actos administrativos' tienen fuerza ejecutoria y que la administración pública puede exigir su cumplimiento. El profesional puede exigir al proveedor que cumpla con el contrato, lo que se alinea con el principio de 'Eficacia' y 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "En un entorno de 'Trabajo en Equipo', el profesional debe colaborar con el área de 'auditoría interna' para evaluar el cumplimiento de las políticas de seguridad de un sistema de información. Se ha detectado una vulnerabilidad de 'inyección SQL' en el código. ¿Qué principio de la 'Función Pública' se está vulnerando si la vulnerabilidad no se corrige de manera oportuna?",
-    "opciones": [
-      "A. El principio de Celeridad y el derecho de petición.",
-      "B. El principio de Eficacia y el derecho a la información.",
-      "C. El principio de Legalidad y el derecho al habeas data."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'inyección SQL' es una vulnerabilidad que puede exponer datos personales. Si la vulnerabilidad no se corrige de manera oportuna, se está vulnerando el principio de 'Legalidad' y el 'derecho al habeas data', ya que la entidad está obligada por ley a proteger la información personal."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre la 'adquisición de software'. Se le presenta una propuesta de un proveedor con el que un familiar del profesional tiene un contrato. Para cumplir con el principio de 'Moralidad' y la 'Función Administrativa', ¿qué debe hacer?",
-    "opciones": [
-      "A. Aceptar la propuesta, ya que el profesional confía en el proveedor.",
-      "B. Abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato, citando el conflicto de interés.",
-      "C. Oponerse a la propuesta para evitar que se piense que hay un conflicto de interés."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de 'Moralidad' exige que los servidores públicos actúen con honestidad y rectitud, sin conflictos de interés. La acción más apropiada es abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato. Esto demuestra 'Compromiso con la Organización' y 'Gestión de Procedimientos'."
-  },
-  {
-    "pregunta": "Un ciudadano presenta una 'acción de tutela' contra el Ministerio del Trabajo, argumentando que la entidad ha vulnerado su derecho de petición al no responder a su solicitud en el tiempo establecido por la ley. El profesional, en su rol, debe responder a la acción de tutela. ¿Qué norma del 'Código de Procedimiento Administrativo y de lo Contencioso Administrativo' (CPACA) le permite al profesional defenderse de la acción?",
-    "opciones": [
-      "A. La norma que regula la 'acción de tutela'.",
-      "B. La norma que regula el 'derecho de petición' y los plazos para responder.",
-      "C. La norma que regula los 'medios de control' de los actos administrativos."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'CPACA' establece los plazos para responder a un 'derecho de petición'. El profesional puede defenderse de la 'acción de tutela' argumentando que el Ministerio cumplió con los plazos establecidos por la ley. Esta es una defensa técnica y legal."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe un derecho de petición en el que un ciudadano solicita el 'historial de empleo' de un tercero para un proceso de contratación. El profesional, en su rol, sabe que la información es de carácter público por un período de tiempo, pero que el resto de la información es de carácter reservado. El profesional, para cumplir con el 'principio de legalidad' y la 'Orientación al Usuario', debe tomar una decisión. ¿Cuál es el procedimiento legal y administrativo más apropiado?",
-    "opciones": [
-      "A. Negarse a entregar la información, argumentando que la información de los empleados es confidencial.",
-      "B. Entregar solo la información de carácter público, y motivar la decisión de no entregar la información reservada citando la 'Ley de Transparencia' y el 'derecho a la intimidad' de terceros.",
-      "C. Entregar toda la información solicitada, ya que la 'Ley de Transparencia' prevalece sobre la 'privacidad' de los empleados."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'principio de legalidad' exige que el profesional actúe de acuerdo con la ley. La 'Ley de Transparencia' establece que la información de carácter público debe ser entregada, pero que la información reservada no. La acción más apropiada es entregar solo la información de carácter público y motivar la decisión de no entregar la reservada, lo que demuestra 'Orientación al Usuario' y 'Aporte Técnico-Profesional' al citar la ley aplicable y proteger la 'intimidad' de terceros."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que la entidad ha vulnerado su 'derecho al habeas data' al no haber respondido a su solicitud de 'rectificación de datos'. El profesional, en su rol, debe responder a la acción. ¿Qué norma de la 'Constitución Política' y qué principio de la 'Función Pública' son los más relevantes para la defensa de la entidad?",
-    "opciones": [
-      "A. El 'derecho de petición' y el principio de 'Eficacia'.",
-      "B. El 'derecho al habeas data' y el principio de 'Legalidad'.",
-      "C. El 'derecho al debido proceso' y el principio de 'Legalidad'."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'derecho al habeas data' es la base de la 'acción de tutela'. El profesional debe defender a la entidad argumentando que la 'rectificación de datos' se realizó de acuerdo con el 'principio de legalidad' y la normativa aplicable, lo que demuestra un 'Aporte Técnico-Profesional' y una 'Gestión de Procedimientos' rigurosa."
-  },
-  {
-    "pregunta": "Un aspirante a un cargo de carrera presenta un recurso de reposición contra su exclusión del concurso. Argumenta que la entidad ha violado el principio de 'Publicidad' al no haber publicado la lista de admitidos a tiempo, lo que impidió que él se preparara para la prueba. El profesional debe revisar el caso. ¿Qué norma del 'Decreto 1083 de 2015' le permite al profesional rechazar el recurso?",
-    "opciones": [
-      "A. La norma sobre los 'medios de control' de los actos administrativos.",
-      "B. La norma sobre la 'oportunidad de la publicación' de los actos administrativos, que establece que la entidad no está obligada a publicar los actos de manera inmediata.",
-      "C. La norma sobre el 'derecho al debido proceso', que le da al aspirante el derecho a defenderse de la exclusión."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La norma del 'Decreto 1083 de 2015' sobre la 'oportunidad de la publicación' de los actos administrativos establece que la entidad no está obligada a publicar los actos de manera inmediata, pero sí de manera oportuna. Si la entidad cumplió con el plazo de publicación, el recurso puede ser rechazado. Esta es una defensa técnica y legal que demuestra 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe 'supervisar e interventoría' un contrato de servicios informáticos. El contrato establece que el proveedor debe entregar el software con 'código fuente' y 'documentación técnica' completa. El proveedor ha entregado el software con 'código fuente', pero sin la documentación completa. El profesional, para cumplir con el 'principio de Legalidad', debe tomar una decisión. ¿Qué norma de la 'Ley 1437 de 2011' le permite al profesional exigir el cumplimiento del contrato?",
-    "opciones": [
-      "A. La norma sobre el 'derecho de petición'.",
-      "B. La norma sobre los 'actos administrativos' y el cumplimiento de las obligaciones contractuales.",
-      "C. La norma sobre los 'recursos' contra los actos administrativos."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Ley 1437 de 2011' (CPACA) establece que los 'actos administrativos' tienen fuerza ejecutoria y que la administración pública puede exigir su cumplimiento. El profesional puede exigir al proveedor que cumpla con el contrato, lo que se alinea con el 'principio de Legalidad' y 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "En un entorno de 'Trabajo en Equipo', el profesional debe colaborar con el área de 'auditoría interna' para evaluar el cumplimiento de las políticas de seguridad de un sistema de información. Se ha detectado una vulnerabilidad de 'inyección SQL' en el código. ¿Qué principio de la 'Función Pública' se está vulnerando si la vulnerabilidad no se corrige de manera oportuna?",
-    "opciones": [
-      "A. El principio de Celeridad y el derecho de petición.",
-      "B. El principio de Eficacia y el derecho a la información.",
-      "C. El principio de Legalidad y el derecho al habeas data."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'inyección SQL' es una vulnerabilidad que puede exponer datos personales. Si la vulnerabilidad no se corrige de manera oportuna, se está vulnerando el principio de 'Legalidad' y el 'derecho al habeas data', ya que la entidad está obligada por ley a proteger la información personal."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre la 'adquisición de software'. Se le presenta una propuesta de un proveedor con el que un familiar del profesional tiene un contrato. Para cumplir con el principio de 'Moralidad' y la 'Función Administrativa', ¿qué debe hacer?",
-    "opciones": [
-      "A. Aceptar la propuesta, ya que el profesional confía en el proveedor.",
-      "B. Abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato, citando el conflicto de interés.",
-      "C. Oponerse a la propuesta para evitar que se piense que hay un conflicto de interés."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de 'Moralidad' exige que los servidores públicos actúen con honestidad y rectitud, sin conflictos de interés. La acción más apropiada es abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato. Esto demuestra 'Compromiso con la Organización' y 'Gestión de Procedimientos'."
-  },
-  {
-    "pregunta": "Un ciudadano presenta una 'acción de tutela' contra el Ministerio del Trabajo, argumentando que la entidad ha vulnerado su derecho de petición al no responder a su solicitud en el tiempo establecido por la ley. El profesional, en su rol, debe responder a la acción de tutela. ¿Qué norma del 'Código de Procedimiento Administrativo y de lo Contencioso Administrativo' (CPACA) le permite al profesional defenderse de la acción?",
-    "opciones": [
-      "A. La norma que regula la 'acción de tutela'.",
-      "B. La norma que regula el 'derecho de petición' y los plazos para responder.",
-      "C. La norma que regula los 'medios de control' de los actos administrativos."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'CPACA' establece los plazos para responder a un 'derecho de petición'. El profesional puede defenderse de la 'acción de tutela' argumentando que el Ministerio cumplió con los plazos establecidos por la ley. Esta es una defensa técnica y legal."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  
-  {
-    "pregunta": "El Ministerio del Trabajo ha implementado un nuevo 'Sistema de Información Institucional'. Un ciudadano, amparado en la 'Ley de Transparencia', solicita el acceso al código fuente del sistema. El profesional, en su rol, sabe que la divulgación del código podría comprometer la seguridad de la entidad. ¿Qué principios de la función administrativa entran en conflicto, y cuál es la acción más apropiada para el profesional?",
-    "opciones": [
-      "A. Los principios de Publicidad y Celeridad; el profesional debe entregar el código para cumplir con la ley de transparencia.",
-      "B. Los principios de Legalidad y Eficacia; el profesional debe remitir la solicitud a la Oficina Jurídica para un concepto legal que equilibre el derecho a la información con la seguridad nacional.",
-      "C. Los principios de Moralidad e Imparcialidad; el profesional debe negarse a entregar el código para evitar posibles ataques cibernéticos a la entidad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "En este caso, existe una tensión entre el principio de Publicidad (transparencia) y el principio de Eficacia (seguridad de la entidad). Un profesional con criterio debe remitir la solicitud a la Oficina Jurídica para que, con base en la Ley de Transparencia y la normatividad de seguridad de la información, se determine la viabilidad de entregar o no la información. Esta es la acción que cumple con el principio de Legalidad al buscar un concepto legal para la toma de decisiones."
-  },
-  {
-    "pregunta": "Un aspirante a un cargo de carrera presenta una 'acción de tutela' contra la Comisión Nacional del Servicio Civil (CNSC), argumentando que su exclusión del concurso se basó en un acto administrativo que no fue notificado debidamente. El profesional del Ministerio, en su rol, debe defender a la entidad. ¿Qué norma de la 'Ley 1437 de 2011' le permite al profesional argumentar que el acto administrativo se presumía conocido?",
-    "opciones": [
-      "A. La norma sobre el 'derecho de petición', que exige que se notifiquen los actos administrativos.",
-      "B. La norma sobre la 'firmeza de los actos administrativos', que establece que un acto se presume conocido después de su publicación.",
-      "C. La norma sobre la 'presunción de legalidad' de los actos administrativos, que establece que un acto se presume válido hasta que se demuestre lo contrario."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Ley 1437 de 2011' (CPACA) establece que un acto administrativo adquiere firmeza y se presume conocido después de su publicación o notificación. El profesional, en su rol, puede argumentar que la CNSC cumplió con los procedimientos de publicación, y que el aspirante debió estar al tanto de la exclusión. Esta es una defensa técnica y legal que demuestra un conocimiento profundo del procedimiento administrativo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo detecta que un superior le está pidiendo que realice una acción que va en contra del 'principio de Moralidad'. El profesional, para cumplir con sus deberes como servidor público, debe tomar una decisión. ¿Qué norma de la 'Constitución Política' y qué principio de la 'Función Pública' son los más relevantes para la defensa del profesional?",
-    "opciones": [
-      "A. La norma sobre el 'derecho de petición' y el principio de 'Celeridad'.",
-      "B. La norma sobre la 'autonomía de la función pública' y el principio de 'Imparcialidad'.",
-      "C. La norma sobre los 'deberes de los servidores públicos' y el principio de 'Moralidad'."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Constitución Política' establece los 'deberes de los servidores públicos' de actuar de manera honesta y recta. El profesional debe ampararse en el principio de 'Moralidad' y la 'Constitución' para negarse a realizar la acción indebida. Esta es una acción que demuestra 'Compromiso con la Organización' y 'Legalidad'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una orden de un senador de la República para agilizar el trámite de una solicitud de un conocido. La solicitud no cumple con todos los requisitos. El profesional, para cumplir con los principios de la 'Función Pública', ¿qué acción es la más apropiada?",
-    "opciones": [
-      "A. Agilizar el trámite, ya que la orden proviene de una autoridad de la rama Legislativa, que es superior a la rama Ejecutiva.",
-      "B. Rechazar la solicitud, argumentando que la orden de un senador es ilegal y viola el principio de imparcialidad.",
-      "C. Tramitar la solicitud de manera imparcial, informando al senador que el trámite solo puede ser agilizado una vez que cumpla con todos los requisitos."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares. La orden de un senador no puede influir en la decisión del profesional, que debe regirse por los principios de la 'Función Pública'."
-  },
-  {
-    "pregunta": "Un profesional de la Subdirección Administrativa y Financiera del Ministerio del Trabajo se encuentra realizando la interventoría a un contrato de desarrollo de software. Durante la revisión, detecta que el proveedor ha subcontratado un servicio de un tercero sin la autorización previa del Ministerio, a pesar de que el contrato lo prohíbe explícitamente. El profesional debe tomar una decisión que demuestre 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'. ¿Cuál es la acción más apropiada?",
-    "opciones": [
-      "A. Ignorar la situación, ya que la subcontratación no afecta el resultado final del proyecto.",
-      "B. Notificar al proveedor y ordenar la finalización del contrato de manera unilateral, lo que previene futuros incumplimientos.",
-      "C. Documentar el hallazgo en el informe de interventoría y notificar al supervisor del contrato para que se inicie el procedimiento sancionatorio establecido en el contrato."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "Un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' se demuestran al seguir el procedimiento establecido en el contrato para un incumplimiento. La acción más apropiada es documentar el hallazgo y notificar al supervisor del contrato para que se inicie el procedimiento sancionatorio, lo que demuestra un conocimiento del 'procedimiento administrativo' y una 'Gestión de Procedimientos' rigurosa."
-  },
-  {
-    "pregunta": "En un escenario de 'juicio situacional', un profesional del Ministerio recibe una 'acción de tutela' interpuesta por un ciudadano que argumenta que la entidad ha vulnerado su 'derecho al habeas data' al no haber respondido a su solicitud de 'rectificación de datos'. El profesional, en su rol, debe responder a la acción. ¿Qué norma de la 'Constitución Política' y qué principio de la 'Función Pública' son los más relevantes para la defensa de la entidad?",
-    "opciones": [
-      "A. El 'derecho de petición' y el principio de 'Eficacia'.",
-      "B. El 'derecho al habeas data' y el principio de 'Legalidad'.",
-      "C. El 'derecho al debido proceso' y el principio de 'Legalidad'."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El 'derecho al habeas data' es la base de la 'acción de tutela'. El profesional debe defender a la entidad argumentando que la 'rectificación de datos' se realizó de acuerdo con el 'principio de legalidad' y la normativa aplicable, lo que demuestra un 'Aporte Técnico-Profesional' y una 'Gestión de Procedimientos' rigurosa."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
-    "opciones": [
-      "A. La Ley 909 de 2004",
-      "B. La Ley 1437 de 2011",
-      "C. La Ley 1712 de 2014"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
-    "opciones": [
-      "A. Negarse a responder a la acción de tutela.",
-      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
-      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
-    "opciones": [
-      "A. Los intereses personales de un amigo o familiar.",
-      "B. Los intereses del partido político de turno.",
-      "C. Los intereses generales de la comunidad y la objetividad."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Celeridad",
-      "B. El principio de Moralidad",
-      "C. El principio de Publicidad"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
-    "opciones": [
-      "A. El principio de Economía",
-      "B. El principio de Celeridad",
-      "C. El principio de Eficacia"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
-  },
-  {
-    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
-    "opciones": [
-      "A. La rama Ejecutiva",
-      "B. La rama Judicial",
-      "C. La rama Legislativa"
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
-  },
-  {
-    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Legalidad",
-      "C. El principio de Moralidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
-    "opciones": [
-      "A. El principio de Imparcialidad",
-      "B. El principio de Moralidad",
-      "C. El principio de Legalidad"
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
-  },
-  {
-    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
-    "opciones": [
-      "A. El principio de Eficacia",
-      "B. El principio de Celeridad",
-      "C. El principio de Economía"
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
-  }
-
-
-]
+    {
+      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha presentado un informe de avances con información inexacta para certificar un hito. Al confrontarlo, el proveedor admite el error, pero argumenta que fue una 'omisión involuntaria'. ¿Cuál es la acción que más se ajusta a los principios de 'Veracidad' y 'Responsabilidad' de la función pública?",
+      "opciones": [
+        "A. Aceptar la justificación del contratista, ya que no se puede demostrar que la 'omisión' fuera intencional, y se debe evitar un conflicto con el proveedor.",
+        "B. Rechazar el informe de avances, notificar al supervisor del contrato y exigir que el contratista subsane la información para que se pueda proceder con la certificación.",
+        "C. Certificar el hito, pero con una anotación en el informe de interventoría sobre la 'omisión involuntaria' para que se tenga en cuenta en futuros pagos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un compromiso con la 'Veracidad' y 'Responsabilidad' al no aceptar información inexacta, lo que podría constituir un daño a la entidad y un incumplimiento al principio de la 'Moralidad' de la gestión pública."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera se entera de que un proyecto de desarrollo de software ha excedido su presupuesto inicial. El líder del proyecto le indica verbalmente que transfiera fondos de otra partida presupuestal para cubrir el excedente. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Legalidad'?",
+      "opciones": [
+        "A. Realizar la transferencia de fondos para agilizar el proyecto, ya que el líder del proyecto ha dado una autorización verbal y la misión del Ministerio es la prioridad.",
+        "B. Negarse a realizar la transferencia de fondos y solicitar una modificación presupuestal formal que cumpla con los procedimientos de la normatividad vigente.",
+        "C. Transferir los fondos y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de negarse a realizar la transferencia de fondos. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la normativa presupuestal, lo que evita un daño a la entidad y garantiza un uso transparente de los recursos."
+    },
+    {
+      "pregunta": "Usted, como responsable de la administración de las bases de datos del Ministerio del Trabajo, recibe una solicitud del área misional para borrar una gran cantidad de registros. La solicitud es verbal y no está debidamente justificada. El líder del área le dice que los registros no son necesarios para la misión del Ministerio. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
+      "opciones": [
+        "A. Proceder con el borrado de los registros, ya que el líder del área misional ha dado una autorización verbal y su decisión es la que prevalece en la entidad.",
+        "B. Negarse a borrar los registros y solicitar una justificación formal y escrita que se alinee a la misión del Ministerio, como lo exige el Manual de Funciones.",
+        "C. Borrar los registros y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de negarse a borrar los registros sin una justificación formal. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la integridad de la información y los datos sensibles, lo que es esencial para la misión del Ministerio."
+    },
+    {
+      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera recibe una solicitud de un ciudadano para que le ayude a obtener una cita en el Ministerio del Trabajo de manera prioritaria. El funcionario sabe que la solicitud de citas debe ser realizada a través de los canales oficiales. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Transparencia' de la función pública?",
+      "opciones": [
+        "A. Ayudar al ciudadano a obtener la cita, ya que la misión del Ministerio es servir a los ciudadanos, y la ayuda de un funcionario es una forma de apoyar la misión.",
+        "B. Negarse a ayudar al ciudadano y explicarle que debe seguir los canales oficiales, lo que garantiza la 'Moralidad' y la igualdad en el acceso a los servicios del Ministerio.",
+        "C. Ayudar al ciudadano a obtener la cita y notificar a las autoridades superiores sobre la situación, para que se tenga en cuenta la importancia de la 'Celeridad' en los procesos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a ayudar al ciudadano y explicarle los canales oficiales. Esto demuestra 'Moralidad' y 'Transparencia' al no dar un trato preferencial, lo que podría constituir una falta grave y un daño a la entidad."
+    },
+    {
+      "pregunta": "Como administrador del Data Center del Ministerio del Trabajo, usted descubre que se ha instalado un software para fines personales en un servidor que es utilizado por el área de Inspección y Vigilancia. El funcionario que lo instaló argumenta que el software es necesario para su trabajo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Dejar el software en el servidor, ya que el funcionario lo necesita para su trabajo, y la Subdirección Administrativa y Financiera debe apoyar a las áreas misionales.",
+        "B. Eliminar el software y notificar al superior sobre la situación, ya que el uso de los recursos tecnológicos del Ministerio debe ser exclusivamente para fines misionales.",
+        "C. Asesorar al funcionario sobre la forma de instalar el software en su computador personal, lo que demuestra un apoyo técnico al área misional sin afectar la infraestructura del Ministerio."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al garantizar que los recursos públicos se utilicen para fines misionales, lo que evita un daño a la entidad."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área misional para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
+        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
+        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
+    },
+    {
+      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha presentado un informe de avances con información inexacta para certificar un hito. Al confrontarlo, el proveedor admite el error, pero argumenta que fue una 'omisión involuntaria'. ¿Cuál es la acción que más se ajusta a los principios de 'Veracidad' y 'Responsabilidad' de la función pública?",
+      "opciones": [
+        "A. Aceptar la justificación del contratista, ya que no se puede demostrar que la 'omisión' fuera intencional, y se debe evitar un conflicto con el proveedor.",
+        "B. Rechazar el informe de avances, notificar al supervisor del contrato y exigir que el contratista subsane la información para que se pueda proceder con la certificación.",
+        "C. Certificar el hito, pero con una anotación en el informe de interventoría sobre la 'omisión involuntaria' para que se tenga en cuenta en futuros pagos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un compromiso con la 'Veracidad' y 'Responsabilidad' al no aceptar información inexacta, lo que podría constituir un daño a la entidad y un incumplimiento al principio de la 'Moralidad' de la gestión pública."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera se entera de que un proyecto de desarrollo de software ha excedido su presupuesto inicial. El líder del proyecto le indica verbalmente que transfiera fondos de otra partida presupuestal para cubrir el excedente. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Legalidad'?",
+      "opciones": [
+        "A. Realizar la transferencia de fondos para agilizar el proyecto, ya que el líder del proyecto ha dado una autorización verbal y la misión del Ministerio es la prioridad.",
+        "B. Negarse a realizar la transferencia de fondos y solicitar una modificación presupuestal formal que cumpla con los procedimientos de la normatividad vigente.",
+        "C. Transferir los fondos y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de negarse a realizar la transferencia de fondos. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la normativa presupuestal, lo que evita un daño a la entidad y garantiza un uso transparente de los recursos."
+    },
+    {
+      "pregunta": "Usted, como responsable de la administración de las bases de datos del Ministerio del Trabajo, recibe una solicitud del área misional para borrar una gran cantidad de registros. La solicitud es verbal y no está debidamente justificada. El líder del área le dice que los registros no son necesarios para la misión del Ministerio. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
+      "opciones": [
+        "A. Proceder con el borrado de los registros, ya que el líder del área misional ha dado una autorización verbal y su decisión es la que prevalece en la entidad.",
+        "B. Negarse a borrar los registros y solicitar una justificación formal y escrita que se alinee a la misión del Ministerio, como lo exige el Manual de Funciones.",
+        "C. Borrar los registros y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de negarse a borrar los registros sin una justificación formal. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la integridad de la información y los datos sensibles, lo que es esencial para la misión del Ministerio."
+    },
+    {
+      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera recibe una solicitud de un ciudadano para que le ayude a obtener una cita en el Ministerio del Trabajo de manera prioritaria. El funcionario sabe que la solicitud de citas debe ser realizada a través de los canales oficiales. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Transparencia' de la función pública?",
+      "opciones": [
+        "A. Ayudar al ciudadano a obtener la cita, ya que la misión del Ministerio es servir a los ciudadanos, y la ayuda de un funcionario es una forma de apoyar la misión.",
+        "B. Negarse a ayudar al ciudadano y explicarle que debe seguir los canales oficiales, lo que garantiza la 'Moralidad' y la igualdad en el acceso a los servicios del Ministerio.",
+        "C. Ayudar al ciudadano a obtener la cita y notificar a las autoridades superiores sobre la situación, para que se tenga en cuenta la importancia de la 'Celeridad' en los procesos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a ayudar al ciudadano y explicarle los canales oficiales. Esto demuestra 'Moralidad' y 'Transparencia' al no dar un trato preferencial, lo que podría constituir una falta grave y un daño a la entidad."
+    },
+    {
+      "pregunta": "Como administrador del Data Center del Ministerio del Trabajo, usted descubre que se ha instalado un software para fines personales en un servidor que es utilizado por el área de Inspección y Vigilancia. El funcionario que lo instaló argumenta que el software es necesario para su trabajo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Dejar el software en el servidor, ya que el funcionario lo necesita para su trabajo, y la Subdirección Administrativa y Financiera debe apoyar a las áreas misionales.",
+        "B. Eliminar el software y notificar al superior sobre la situación, ya que el uso de los recursos tecnológicos del Ministerio debe ser exclusivamente para fines misionales.",
+        "C. Asesorar al funcionario sobre la forma de instalar el software en su computador personal, lo que demuestra un apoyo técnico al área misional sin afectar la infraestructura del Ministerio."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al garantizar que los recursos públicos se utilicen para fines misionales, lo que evita un daño a la entidad."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la gestión de bases de datos, recibe una solicitud del área de Inspección y Vigilancia para acceder a información sensible de los trabajadores. La solicitud está formalmente firmada, pero no especifica el propósito de la consulta, lo que contradice el principio de 'Necesidad'. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
+      "opciones": [
+        "A. Otorgar el acceso a la base de datos, ya que la solicitud está firmada por la autoridad competente, y la Subdirección Administrativa debe apoyar las funciones misionales.",
+        "B. Negarse a otorgar el acceso y solicitar al área de Inspección y Vigilancia que especifique el propósito de la consulta para poder garantizar el cumplimiento del principio de 'Necesidad'.",
+        "C. Otorgar el acceso y notificar a la Oficina de Control Interno sobre la falta de especificación del propósito de la consulta, para que se tome en cuenta en la auditoría."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de negarse a otorgar el acceso. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la información sensible de los trabajadores y garantizar que el acceso a la base de datos se realice con un propósito misional claro, lo que es esencial para la misión del Ministerio."
+    },
+    {
+      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha facturado por un servicio que no ha sido prestado. Al notificar al supervisor, este le indica que se debe aceptar la factura para no generar un conflicto con el contratista. ¿Qué acción se alinea más con la 'Legalidad' y 'Moralidad' de la función administrativa?",
+      "opciones": [
+        "A. Aceptar la factura para no generar un conflicto, ya que el valor de la factura es mínimo y no afecta el presupuesto general del Ministerio del Trabajo.",
+        "B. Rechazar la factura y notificar a la Oficina de Control Interno sobre la situación, argumentando que el pago por un servicio no prestado es una falta grave.",
+        "C. Pagar la factura, pero con una glosa en la que se detalle que el servicio no fue prestado, lo que permite un control posterior y un posible reembolso."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar la factura y notificar a Control Interno. Esto demuestra un compromiso con la 'Legalidad' y 'Moralidad' al no permitir el pago de un servicio que no fue prestado, lo que podría constituir un peculado."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, detecta que un contrato de arrendamiento de equipos de cómputo no ha sido pagado a tiempo debido a un error administrativo. El proveedor amenaza con suspender el servicio. La suspensión del servicio afectaría la operación misional del Ministerio. ¿Qué acción se alinea más con los principios de 'Eficiencia' y 'Celeridad'?",
+      "opciones": [
+        "A. Notificar al área de Pagos y a su superior sobre la situación, argumentando que se debe pagar la factura de inmediato para evitar la suspensión del servicio y no afectar la misión.",
+        "B. Realizar el pago por su cuenta para evitar la suspensión del servicio, y luego solicitar el reembolso al Ministerio del Trabajo para evitar un daño a la misión de la entidad.",
+        "C. Esperar a que el área de Pagos resuelva el problema, aun cuando esto afecte la operación misional, ya que el pago no es una función de la Subdirección Administrativa."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más apropiada es la de notificar y exigir el pago inmediato. Esto demuestra un compromiso con la 'Eficiencia' y 'Celeridad' al evitar que un error administrativo afecte la misión del Ministerio, garantizando la continuidad del servicio."
+    },
+    {
+      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
+      "opciones": [
+        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
+        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
+        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted recibe una solicitud de un contratista para que se le pague una suma adicional por trabajos no previstos en el contrato. El contratista argumenta que los trabajos son necesarios para la correcta ejecución del servicio y que su supervisor le dio una autorización verbal. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Aceptar la solicitud del contratista y autorizar el pago, ya que el supervisor le dio una autorización verbal y los trabajos son necesarios para el correcto funcionamiento.",
+        "B. Rechazar la solicitud del contratista, argumentando que la autorización verbal no es válida para la modificación de un contrato, y que se requiere una justificación formal.",
+        "C. Negociar con el contratista para que realice los trabajos sin un pago adicional, ya que la Subdirección Administrativa y Financiera busca la 'Economía' en la gestión de los recursos."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de rechazar la solicitud. Esto demuestra 'Legalidad' y 'Responsabilidad' al no permitir el pago de trabajos no previstos sin la debida formalidad, lo que podría constituir un peculado."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área de Recursos Humanos para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
+        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
+        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
+    },
+    {
+      "pregunta": "Como administrador del Data Center, usted detecta que un funcionario del Ministerio del Trabajo ha instalado un software ilegal en un servidor para fines personales. El funcionario argumenta que el software no afecta el rendimiento del servidor. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Legalidad'?",
+      "opciones": [
+        "A. Dejar el software ilegal en el servidor, ya que el rendimiento no se ve afectado y el funcionario lo necesita para su trabajo personal, lo que no afecta la misión del Ministerio.",
+        "B. Eliminar el software ilegal y notificar al superior sobre la situación, argumentando que el uso de software sin licencia es una falta grave a la 'Moralidad' de la función pública.",
+        "C. Eliminar el software ilegal y notificar a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, lo que podría generar un daño a la entidad."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
+    },
+    {
+      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha entregado un producto con un defecto que podría afectar la seguridad de los datos. El contratista argumenta que el defecto es menor. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el defecto es menor y no afecta la calidad del servicio, lo que no genera un conflicto.",
+        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, exigiendo la corrección del defecto para garantizar la seguridad de los datos.",
+        "C. Aceptar el informe final con observaciones sobre el defecto, lo que permite un control posterior y un posible reembolso por los daños generados por el defecto."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe y exigir la corrección del defecto. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no permitir que un defecto menor ponga en riesgo la seguridad de los datos sensibles."
+    },
+    {
+      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
+      "opciones": [
+        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
+        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
+        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
+    },
+    {
+      "pregunta": "En su rol como administrador del Data Center del Ministerio del Trabajo, usted recibe una solicitud de la Rama Legislativa para una copia de una base de datos misional. La solicitud no está firmada por la autoridad competente de la Rama Legislativa, y usted sabe que la Ley 909 de 2004 establece que la información de las entidades debe ser protegida. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Suministrar la copia de la base de datos a la Rama Legislativa para evitar un conflicto entre las ramas del poder público, aun cuando la solicitud no esté debidamente formalizada.",
+        "B. Negarse a suministrar la copia de la base de datos y solicitar que la petición sea formalizada por la autoridad competente, lo que demuestra un compromiso con la 'Legalidad'.",
+        "C. Suministrar una copia parcial de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Legislativa sin exponer la información sensible."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a suministrar la información y exigir la formalidad. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Ley 909 de 2004 y proteger la información del Ministerio, lo que garantiza la probidad de la gestión pública."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted recibe una queja de un funcionario sobre un problema técnico en un software que ha sido instalado recientemente. El software está a cargo de un contratista que, al ser contactado, argumenta que el problema es del usuario. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Aceptar la explicación del contratista, ya que él es el experto en el software, y la Subdirección Administrativa y Financiera no tiene la capacidad técnica para contradecirlo.",
+        "B. Realizar un análisis técnico para determinar la causa del problema y notificar al contratista sobre el problema, exigiendo la corrección del software para evitar futuros fallos.",
+        "C. Notificar a las instancias superiores sobre el problema técnico, sin realizar un análisis, para que sean ellos quienes tomen una decisión sobre la situación con el contratista."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de realizar un análisis técnico. Esto demuestra un 'Aporte Técnico-Profesional' al no aceptar la explicación del contratista sin una verificación, y un 'Compromiso con la Organización' al garantizar que los servicios contratados sean de calidad y cumplan con los requisitos."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración de las bases de datos del Ministerio, identifica que se han creado varias bases de datos no oficiales por parte de un área misional. El área misional argumenta que las bases de datos no oficiales son necesarias para la agilidad de los procesos. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
+      "opciones": [
+        "A. Dejar que el área misional siga utilizando las bases de datos no oficiales, ya que son necesarias para la 'Eficiencia' de los procesos y no afectan la misión de la entidad.",
+        "B. Notificar al superior sobre la situación y proponer un plan de acción para integrar las bases de datos no oficiales en la estructura oficial, garantizando la seguridad de la información.",
+        "C. Borrar las bases de datos no oficiales sin notificar al área misional, ya que su uso es una falta grave a la 'Responsabilidad' de la gestión de la información."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más adecuada es la de notificar al superior y proponer un plan de acción. Esto demuestra un 'Aporte Técnico-Profesional' y 'Eficiencia' al buscar la integración de las bases de datos, lo que garantiza la seguridad de la información y la 'Transparencia' de la gestión."
+    },
+    {
+      "pregunta": "Como interventor de contratos, usted detecta que un proveedor ha presentado un informe con información incompleta. Al confrontarlo, el proveedor argumenta que la información faltante es confidencial y no puede ser revelada. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
+      "opciones": [
+        "A. Aceptar el informe con la información incompleta, ya que la Subdirección Administrativa y Financiera no tiene la autoridad para exigir información confidencial del proveedor.",
+        "B. Rechazar el informe y notificar al supervisor del contrato sobre la situación, argumentando que el contrato establece la obligación del contratista de entregar la información completa.",
+        "C. Aceptar el informe con la información incompleta y notificar a la Oficina de Control Interno sobre la situación, para que se tome en cuenta en la próxima auditoría."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al no permitir un incumplimiento del contrato, lo que garantiza la 'Transparencia' de la gestión."
+    },
+    {
+      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado del soporte a la infraestructura tecnológica, recibe una queja de un funcionario sobre la lentitud de un sistema. Al revisar la situación, usted descubre que la causa es una configuración inadecuada del software, realizada por un contratista. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Corregir la configuración del software y notificar al supervisor sobre la situación, argumentando que la 'Eficiencia' es un principio de la función administrativa.",
+        "B. Informar al contratista sobre la configuración inadecuada y exigir la corrección del software, sin notificar al superior, lo que podría agilizar el proceso.",
+        "C. Notificar al supervisor del contrato sobre la configuración inadecuada y exigir la corrección al contratista, para que se tomen las medidas correctivas."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de notificar al supervisor y exigir la corrección al contratista. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no extralimitarse en sus funciones, y al garantizar que el contratista cumpla con sus obligaciones."
+    },
+    {
+      "pregunta": "Usted, como administrador del Data Center del Ministerio del Trabajo, recibe una solicitud del área de Inspección y Vigilancia para acceder a información de un trabajador, para un proceso judicial. La solicitud es verbal, y el funcionario argumenta que el tiempo de espera para una orden judicial formal podría afectar el proceso. ¿Qué acción se alinea más con los principios de 'Legalidad' y 'Responsabilidad'?",
+      "opciones": [
+        "A. Suministrar el acceso a la información, ya que la misión de la Rama Judicial es la de administrar la justicia, y la Subdirección Administrativa debe apoyarla en su misión.",
+        "B. Negarse a suministrar el acceso y solicitar una orden judicial formal, lo que garantiza la 'Legalidad' de la gestión y la protección de los datos sensibles.",
+        "C. Suministrar el acceso a la información, pero con una glosa en la que se detalle que la solicitud fue verbal, lo que permite un control posterior y un posible reembolso por los daños generados."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a suministrar el acceso sin una orden judicial formal. Esto demuestra un compromiso con la 'Legalidad' y 'Responsabilidad' al acatar la Constitución Política y las leyes que protegen la información de los ciudadanos."
+    },
+    {
+      "pregunta": "Un funcionario del Ministerio del Trabajo solicita una copia de una base de datos para una investigación personal. La base de datos es administrada por su dependencia, la Subdirección Administrativa y Financiera. El funcionario argumenta que la información es necesaria para un artículo científico que será publicado. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Moralidad'?",
+      "opciones": [
+        "A. Suministrar la copia de la base de datos al funcionario, ya que la misión del Ministerio es servir a los ciudadanos, y la investigación científica es una forma de apoyar la misión.",
+        "B. Negarse a suministrar la copia de la base de datos, argumentando que el uso de los recursos del Ministerio debe ser exclusivamente para fines misionales, lo que garantiza la 'Moralidad'.",
+        "C. Suministrar una copia de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la investigación científica sin exponer la información sensible."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de negarse a suministrar la copia de la base de datos. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
+    },
+    {
+      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted detecta que un proveedor ha utilizado un software sin licencia. El proveedor argumenta que el software es esencial para el entregable, y que el costo de la licencia no estaba previsto en el contrato. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
+      "opciones": [
+        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el uso del software no afecta la calidad del entregable, y los resultados son beneficiosos para la entidad.",
+        "B. Rechazar el informe final y exigir que el contratista adquiera la licencia del software o que rehaga el trabajo utilizando un software con licencia, de acuerdo con la Ley y las buenas prácticas.",
+        "C. Notificar a su supervisor sobre la situación y proponer una modificación del contrato para cubrir el costo de la licencia, ya que el servicio es necesario para el Ministerio."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al no permitir una infracción a la propiedad intelectual, lo que podría generar pasivos para la entidad."
+    },
+    {
+      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera, encargado de la administración de bases de datos, recibe una solicitud del área misional para compartir información confidencial de trabajadores. La solicitud no especifica el propósito ni el alcance de la información requerida, y no se encuentra debidamente firmada por el director del área. El profesional debe tomar una decisión que demuestre 'Integridad' y 'Responsabilidad' en el manejo de datos. ¿Cuál es la acción que más se ajusta a estos principios?",
+      "opciones": [
+        "A. Suministrar la información confidencial de manera parcial, solicitando al área misional que formalice la petición posteriormente con los requisitos de ley.",
+        "B. Negarse a suministrar la información y exigir que se cumpla con el procedimiento de solicitud establecido, validando que el propósito esté alineado a la misión del Ministerio.",
+        "C. Remitir la información completa a las áreas misionales para facilitar el cumplimiento de sus funciones, dado que se trata de información necesaria para la operación."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "Negarse a suministrar la información sin la debida formalidad y validación es la acción que mejor demuestra 'Integridad' y 'Responsabilidad' en el manejo de información confidencial. Esto protege los derechos de los ciudadanos y asegura que los datos se utilicen solo para fines misionales autorizados."
+    },
+    {
+      "pregunta": "Como administrador de las bases de datos en el Ministerio del Trabajo, usted descubre que un empleado de otra área ha accedido a información sensible sin la debida autorización y ha descargado varios archivos. Aunque el Manual Específico de Funciones no describe este tipo de situaciones de manera detallada, la Constitución Política de 1991 consagra la protección de los datos personales. ¿Cuál es la acción más apropiada?",
+      "opciones": [
+        "A. Notificar al supervisor del empleado involucrado para que se tomen medidas disciplinarias, a la luz de los principios de la Constitución Política y de la función pública.",
+        "B. Ignorar la situación ya que no está explícitamente mencionada en su Manual de Funciones, esperando que el supervisor del otro empleado resuelva el problema.",
+        "C. Restringir inmediatamente el acceso al empleado sin notificar a nadie, para evitar que continúe accediendo a información sensible de manera no autorizada."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más apropiada es la de notificar formalmente a la autoridad competente. Esto demuestra 'Responsabilidad' y 'Legalidad' al seguir el procedimiento para la resolución de conflictos y violaciones a los principios constitucionales de protección de datos, sin extralimitarse en sus funciones."
+    },
+    {
+      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud verbal de su supervisor para que certifique un avance del 80% en un contrato de consultoría, aun cuando usted solo ha verificado un avance del 60%. El supervisor argumenta que es necesario para liberar un pago crucial para el contratista y para el proyecto. ¿Cuál es la acción que más se alinea con la 'Legalidad' y 'Responsabilidad' de la función pública?",
+      "opciones": [
+        "A. Aceptar la solicitud del supervisor y certificar el 80% de avance para no entorpecer la gestión, documentando la situación para evitar futuras reclamaciones por la diferencia.",
+        "B. Certificar el avance real del 60% y notificar al supervisor que no puede certificar el 80%, porque iría en contra de la veracidad y los principios de la función pública.",
+        "C. Certificar el 80% y notificar al supervisor que el contratista debe entregar el restante 20% antes de la fecha de cierre, lo que agiliza el cumplimiento."
+      ],
+      "respuestaCorrecta": "B",
+      "explicacion": "La acción más apropiada es la de certificar el avance real. Esto demuestra 'Legalidad' y 'Responsabilidad' al no certificar información falsa o inexacta, lo que podría constituir una falta grave y vulnera los principios de la función administrativa."
+    },
+    {
+      "pregunta": "Como gestor de las bases de datos del Ministerio, usted recibe una queja de un funcionario del área misional sobre un error en la información que está utilizando para generar un informe. Al revisar la situación, usted descubre que el error no es de la base de datos, sino de un procedimiento incorrecto en la extracción de datos por parte del funcionario. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Informar al funcionario que el error es suyo y no de la base de datos, sin ofrecer una solución, ya que es responsabilidad del funcionario el manejo de los datos.",
+        "B. Ignorar la situación, ya que el error no es responsabilidad de su área y no afecta la misión del Ministerio, y no desea generar un conflicto entre áreas.",
+        "C. Explicar al funcionario la causa del error en el procedimiento y ofrecerle capacitación sobre la forma correcta de extraer los datos, demostrando un compromiso con el buen funcionamiento."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de explicar el error y ofrecer capacitación. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al no limitarse a su función, sino que busca la mejora continua de la gestión."
+    },
+    {
+      "pregunta": "Un profesional de la Subdirección Administrativa y Financiera, encargado de la administración del Data Center del Ministerio, identifica una vulnerabilidad crítica en el sistema que podría comprometer la información de las bases de datos misionales. Informa inmediatamente a su superior, quien le indica que no proceda con la solución de inmediato, ya que no hay presupuesto asignado para una actualización urgente. El profesional conoce la importancia de la información para la misión del Ministerio y los principios de seguridad de la función administrativa. ¿Cuál es la acción más adecuada en este contexto?",
+      "opciones": [
+        "A. Notificar formalmente la situación a las áreas misionales y a la Oficina de Control Interno para que evalúen el riesgo y apoyen la asignación de recursos.",
+        "B. Proceder con la solución de la vulnerabilidad utilizando recursos técnicos no autorizados para resolver el problema sin la aprobación del supervisor.",
+        "C. Acatar la orden del supervisor y documentar la situación, absteniéndose de tomar cualquier acción hasta que se asignen los recursos necesarios para la actualización."
+      ],
+      "respuestaCorrecta": "A",
+      "explicacion": "La acción más adecuada es notificar a las instancias superiores y a Control Interno. Esto demuestra un compromiso con la integridad de la organización y el uso responsable de la información, alineándose con el principio de seguridad de la función administrativa, sin violar la cadena de mando."
+    },
+    {
+      "pregunta": "Como interventor de contratos de servicios informáticos en la Subdirección Administrativa y Financiera, usted recibe una solicitud del contratista para modificar los términos de un contrato con el fin de incluir un servicio adicional no previsto. El supervisor le indica verbalmente que apruebe la modificación con una adenda rápida, argumentando que agilizará el proceso y no afectará el presupuesto. Sin embargo, usted sabe que la Ley 909 de 2004 establece procedimientos rigurosos para la modificación de contratos. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
+      "opciones": [
+        "A. Aceptar la indicación del supervisor y preparar la adenda del contrato para agilizar el servicio, confiando en que se ha seguido el procedimiento de contratación.",
+        "B. Rechazar la solicitud de forma verbal y solicitar al supervisor que se ciña a los términos contractuales y a la normatividad vigente de la contratación pública.",
+        "C. Documentar la solicitud del contratista y del supervisor y solicitar formalmente una justificación técnica y jurídica para la modificación del contrato, acatando la ley."
+      ],
+      "respuestaCorrecta": "C",
+      "explicacion": "La acción más adecuada es la de documentar la situación y requerir la justificación técnica y jurídica, lo que demuestra un conocimiento del marco legal (Ley 909 de 2004) y un compromiso con la rigurosidad en los procedimientos administrativos, salvaguardando el patrimonio público."
+    }
+  ]
