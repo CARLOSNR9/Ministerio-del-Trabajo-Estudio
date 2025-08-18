@@ -1,663 +1,302 @@
 [
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración del Data Center del Ministerio, identifica una vulnerabilidad crítica en el sistema que podría comprometer la información de las bases de datos misionales. Informa inmediatamente a su superior, quien le indica que no proceda con la solución de inmediato, ya que no hay presupuesto asignado para una actualización urgente. El profesional conoce la importancia de la información para la misión del Ministerio y los principios de seguridad de la función administrativa. ¿Cuál es la acción más adecuada en este contexto?",
-      "opciones": [
-        "A. Notificar formalmente la situación a las áreas misionales y a la Oficina de Control Interno para que evalúen el riesgo y apoyen la asignación de recursos.",
-        "B. Proceder con la solución de la vulnerabilidad utilizando recursos técnicos no autorizados para resolver el problema sin la aprobación del supervisor.",
-        "C. Acatar la orden del supervisor y documentar la situación, absteniéndose de tomar cualquier acción hasta que se asignen los recursos necesarios para la actualización."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más adecuada es notificar a las instancias superiores y a Control Interno. Esto demuestra un compromiso con la integridad de la organización y el uso responsable de la información, alineándose con el principio de seguridad de la función administrativa, sin violar la cadena de mando."
-    },
-    {
-      "pregunta": "Como interventor de contratos de servicios informáticos en la Subdirección Administrativa y Financiera, usted recibe una solicitud del contratista para modificar los términos de un contrato con el fin de incluir un servicio adicional no previsto. El supervisor le indica verbalmente que apruebe la modificación con una adenda rápida, argumentando que agilizará el proceso y no afectará el presupuesto. Sin embargo, usted sabe que la Ley 909 de 2004 establece procedimientos rigurosos para la modificación de contratos. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Aceptar la indicación del supervisor y preparar la adenda del contrato para agilizar el servicio, confiando en que se ha seguido el procedimiento de contratación.",
-        "B. Rechazar la solicitud de forma verbal y solicitar al supervisor que se ciña a los términos contractuales y a la normatividad vigente de la contratación pública.",
-        "C. Documentar la solicitud del contratista y del supervisor y solicitar formalmente una justificación técnica y jurídica para la modificación del contrato, acatando la ley."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de documentar la situación y requerir la justificación técnica y jurídica, lo que demuestra un conocimiento del marco legal (Ley 909 de 2004) y un compromiso con la rigurosidad en los procedimientos administrativos, salvaguardando el patrimonio público."
-    },
-    {
-      "pregunta": "Un profesional de la Subdirección Administrativa y Financiera, encargado de la administración de bases de datos, recibe una solicitud del área misional para compartir información confidencial de trabajadores. La solicitud no especifica el propósito ni el alcance de la información requerida, y no se encuentra debidamente firmada por el director del área. El profesional debe tomar una decisión que demuestre 'Integridad' y 'Responsabilidad' en el manejo de datos. ¿Cuál es la acción que más se ajusta a estos principios?",
-      "opciones": [
-        "A. Suministrar la información confidencial de manera parcial, solicitando al área misional que formalice la petición posteriormente con los requisitos de ley.",
-        "B. Negarse a suministrar la información y exigir que se cumpla con el procedimiento de solicitud establecido, validando que el propósito esté alineado a la misión del Ministerio.",
-        "C. Remitir la información completa a las áreas misionales para facilitar el cumplimiento de sus funciones, dado que se trata de información necesaria para la operación."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "Negarse a suministrar la información sin la debida formalidad y validación es la acción que mejor demuestra 'Integridad' y 'Responsabilidad' en el manejo de información confidencial. Esto protege los derechos de los ciudadanos y asegura que los datos se utilicen solo para fines misionales autorizados."
-    },
-    {
-      "pregunta": "Usted, como Profesional Especializado en la Subdirección Administrativa y Financiera, es el encargado de la interventoría de un contrato de consultoría tecnológica. Durante la revisión de los entregables, el contratista le informa que no ha podido completar una de las fases debido a un error de cálculo inicial en el cronograma. El contratista le ofrece una compensación económica personal para que usted certifique el cumplimiento total de la fase. ¿Qué acción demuestra un 'Compromiso con la Organización' y 'Transparencia'?",
-      "opciones": [
-        "A. Aceptar la compensación económica y certificar el cumplimiento de la fase para evitar retrasos en el proyecto y no perjudicar al contratista.",
-        "B. Rechazar la oferta del contratista y notificar a la Oficina de Control Interno sobre el intento de soborno, informando además al supervisor del contrato.",
-        "C. Rechazar la oferta del contratista y darle una segunda oportunidad para que complete la fase en un nuevo cronograma, sin notificar al supervisor del contrato."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "Rechazar el intento de soborno y notificar a las instancias de control es la única acción que demuestra 'Compromiso con la Organización' y 'Transparencia'. Esto garantiza la probidad de la gestión pública y el cumplimiento del principio de probidad en la administración pública."
-    },
-    {
-      "pregunta": "En su rol como responsable del soporte a la infraestructura tecnológica del Ministerio, se presenta una falla en el sistema que afecta la operación del área de Inspección y Vigilancia. El equipo de soporte técnico sugiere una solución temporal que podría resolver el problema de manera rápida, pero que no garantiza la estabilidad a largo plazo del sistema. ¿Qué acción se alinea más con el principio de 'Economía' y 'Celeridad' de la función administrativa?",
-      "opciones": [
-        "A. Implementar la solución temporal para restaurar el servicio inmediatamente y luego documentar un plan para una solución definitiva que garantice la estabilidad del sistema.",
-        "B. Rechazar la solución temporal y esperar a que se apruebe un presupuesto para una solución definitiva y estable, dejando inoperativo el sistema del área misional.",
-        "C. Implementar la solución temporal sin documentar la situación, ya que el objetivo primordial es restaurar el servicio lo más pronto posible para el área misional."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "Implementar una solución temporal y planificar una solución definitiva demuestra un equilibrio entre 'Celeridad' (restaurar el servicio) y 'Economía' (evitar costos futuros por fallas recurrentes), garantizando que los servicios del Ministerio no se vean interrumpidos por largos periodos."
-    },
-    {
-      "pregunta": "Como administrador de las bases de datos en el Ministerio del Trabajo, usted descubre que un empleado de otra área ha accedido a información sensible sin la debida autorización y ha descargado varios archivos. Aunque el Manual Específico de Funciones no describe este tipo de situaciones de manera detallada, la Constitución Política de 1991 consagra la protección de los datos personales. ¿Cuál es la acción más apropiada?",
-      "opciones": [
-        "A. Notificar al supervisor del empleado involucrado para que se tomen medidas disciplinarias, a la luz de los principios de la Constitución Política y de la función pública.",
-        "B. Ignorar la situación ya que no está explícitamente mencionada en su Manual de Funciones, esperando que el supervisor del otro empleado resuelva el problema.",
-        "C. Restringir inmediatamente el acceso al empleado sin notificar a nadie, para evitar que continúe accediendo a información sensible de manera no autorizada."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más apropiada es la de notificar formalmente a la autoridad competente. Esto demuestra 'Responsabilidad' y 'Legalidad' al seguir el procedimiento para la resolución de conflictos y violaciones a los principios constitucionales de protección de datos, sin extralimitarse en sus funciones."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, debe gestionar la contratación de un servicio de mantenimiento de equipos de cómputo. Un posible proveedor, amigo personal suyo, le ofrece un precio significativamente más bajo que la competencia. Sin embargo, su empresa no cumple con todos los requisitos técnicos mínimos establecidos en los pliegos de condiciones. ¿Cuál es la acción que más se ajusta al principio de 'Transparencia' y 'Moralidad' de la función administrativa?",
-      "opciones": [
-        "A. Otorgar el contrato a la empresa de su amigo, ya que el precio más bajo le generaría un ahorro significativo al Ministerio del Trabajo y cumple con el principio de economía.",
-        "B. Descalificar a la empresa de su amigo y adjudicar el contrato a un proveedor que cumpla con todos los requisitos técnicos y legales, aun si el precio es más alto.",
-        "C. Negociar con su amigo para que cumpla con los requisitos técnicos mínimos, sin descalificarlo inmediatamente, para poder adjudicar el contrato a la empresa."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más ajustada a los principios de 'Transparencia' y 'Moralidad' es descalificar al proveedor que no cumple con los requisitos técnicos. Esto asegura que la contratación se realice en estricto cumplimiento de los pliegos y la ley, sin considerar relaciones personales, salvaguardando el interés general y la probidad."
-    },
-    {
-      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos para una investigación académica personal. La base de datos es administrada por su dependencia, la Subdirección Administrativa y Financiera. El Manual Específico de Funciones establece que el acceso a las bases de datos solo se debe permitir con una solicitud formal y una justificación misional. ¿Qué acción demuestra un 'Compromiso con la Organización' y 'Legalidad'?",
-      "opciones": [
-        "A. Suministrar el acceso a la base de datos de manera informal para apoyar la iniciativa académica del funcionario, ya que el conocimiento es esencial para el desarrollo.",
-        "B. Negarse a suministrar el acceso y explicar al funcionario que debe seguir los procedimientos establecidos en el Manual de Funciones, dado que el propósito no es misional.",
-        "C. Suministrar el acceso a una base de datos no crítica para apoyar la iniciativa del funcionario, garantizando que los datos sensibles no sean expuestos al público."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción de negarse a suministrar el acceso y requerir el cumplimiento del procedimiento es la que más se ajusta a la 'Legalidad' y 'Compromiso con la Organización'. Esto refuerza el control interno y el uso de los recursos públicos para fines que están alineados con la misión del Ministerio del Trabajo."
-    },
-    {
-      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que el contratista no está cumpliendo con los estándares de calidad especificados en el contrato para un servicio de soporte informático. La entrega final del servicio está a punto de vencer, y el contratista argumenta que no hay tiempo para corregir los errores. ¿Cuál es la acción más apropiada según los principios de la función administrativa?",
-      "opciones": [
-        "A. Firmar el acta de recibo del servicio con observaciones sobre las deficiencias, con el fin de evitar un conflicto con el contratista y cumplir con el plazo de entrega.",
-        "B. Rechazar el servicio y notificar al supervisor del contrato sobre el incumplimiento, solicitando la apertura de un proceso sancionatorio conforme a la normativa contractual.",
-        "C. Concederle al contratista una extensión en el plazo de entrega para que pueda corregir las deficiencias, sin aplicar penalidades, para asegurar la calidad final."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el servicio y notificar el incumplimiento para iniciar el proceso sancionatorio. Esto demuestra 'Responsabilidad' y 'Legalidad' al aplicar los términos del contrato para garantizar la calidad de los bienes y servicios contratados con recursos públicos."
-    },
-    {
-      "pregunta": "Un Profesional Especializado que apoya la gestión de las bases de datos del Ministerio, identifica que varios registros de una base de datos misional presentan inconsistencias que podrían afectar la toma de decisiones. El área misional a cargo de la base de datos indica que no tiene tiempo para realizar la corrección y pide al profesional que lo haga. ¿Cuál es la acción más apropiada?",
-      "opciones": [
-        "A. Asumir la tarea de corrección de datos para evitar que el proceso misional se detenga, aun cuando no es una función propia de la Subdirección Administrativa.",
-        "B. Explicar al área misional que la corrección de datos es una función misional y que su rol es solo de soporte técnico y de administración de la base de datos.",
-        "C. Documentar las inconsistencias encontradas y solicitar formalmente al área misional que realice la corrección de los registros, siguiendo el Manual de Funciones."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es documentar y solicitar formalmente la corrección a la unidad misional. Esto demuestra un conocimiento de las funciones y responsabilidades de cada área según el Manual de Funciones, contribuyendo a la 'Eficiencia' y 'Responsabilidad' de la gestión pública."
-    },
-    {
-      "pregunta": "Como encargado de la interventoría de un contrato de consultoría, usted recibe el informe final y nota que el contratista ha utilizado un software sin licencia, lo que constituye una infracción a la propiedad intelectual. El contratista argumenta que el software es esencial para el entregable y que el costo de la licencia no estaba previsto en el contrato. ¿Cuál es la acción que más se ajusta a los principios de 'Legalidad' y 'Transparencia'?",
-      "opciones": [
-        "A. Aceptar el informe final para evitar un conflicto, ya que el uso del software no afecta la calidad del entregable, y los resultados son beneficiosos para la entidad.",
-        "B. Requerir al contratista que adquiera la licencia del software o que rehaga el trabajo utilizando un software con licencia, de acuerdo con la Ley y las buenas prácticas.",
-        "C. Notificar a su supervisor sobre la situación y proponer una modificación del contrato para cubrir el costo de la licencia, ya que el servicio es necesario para el Ministerio."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es requerir al contratista que subsane la irregularidad. Esto demuestra un compromiso con la 'Legalidad' y la 'Transparencia' al no permitir una infracción a la propiedad intelectual, lo que podría generar pasivos para la entidad."
-    },
-    {
-      "pregunta": "Durante la administración del Data Center del Ministerio del Trabajo, usted descubre que se ha utilizado un servidor para fines no misionales, como minería de criptomonedas. La actividad no afecta el rendimiento de los servicios, pero consume recursos de energía eléctrica y hardware de manera no autorizada. ¿Cuál es la acción que más se ajusta a los principios de 'Moralidad' y 'Economía'?",
-      "opciones": [
-        "A. Bloquear el proceso no misional en el servidor y documentar la situación internamente para que no vuelva a ocurrir, sin notificar a las autoridades competentes.",
-        "B. Ignorar la situación ya que el rendimiento de los servicios misionales no se ve afectado, evitando la generación de un conflicto con otros funcionarios.",
-        "C. Detener la actividad no autorizada, notificar al superior y a las autoridades pertinentes sobre el uso indebido de los recursos públicos, para que se investigue el hecho."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es detener la actividad y notificar a las autoridades. Esto demuestra 'Moralidad' y 'Economía' al proteger los recursos públicos de un uso indebido, garantizando que el patrimonio del Estado se destine a las funciones misionales del Ministerio."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud verbal de su supervisor para que certifique un avance del 80% en un contrato de consultoría, aun cuando usted solo ha verificado un avance del 60%. El supervisor argumenta que es necesario para liberar un pago crucial para el contratista y para el proyecto. ¿Cuál es la acción que más se alinea con la 'Legalidad' y 'Responsabilidad' de la función pública?",
-      "opciones": [
-        "A. Aceptar la solicitud del supervisor y certificar el 80% de avance para no entorpecer la gestión, documentando la situación para evitar futuras reclamaciones por la diferencia.",
-        "B. Certificar el avance real del 60% y notificar al supervisor que no puede certificar el 80%, porque iría en contra de la veracidad y los principios de la función pública.",
-        "C. Certificar el 80% y notificar al supervisor que el contratista debe entregar el restante 20% antes de la fecha de cierre, lo que agiliza el cumplimiento."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de certificar el avance real. Esto demuestra 'Legalidad' y 'Responsabilidad' al no certificar información falsa o inexacta, lo que podría constituir una falta grave y vulnera los principios de la función administrativa."
-    },
-    {
-      "pregunta": "En su rol como interventor de contratos de servicios informáticos, un contratista le presenta un informe con errores de formato y contenido, pero con datos que considera correctos. El contratista le pide que usted mismo corrija el informe antes de subirlo al sistema, argumentando que no tiene tiempo para hacerlo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Corregir el informe, ya que la Subdirección Administrativa y Financiera se encarga de que los documentos cumplan con los formatos y la calidad requerida.",
-        "B. Rechazar el informe y devolverlo al contratista para que realice las correcciones pertinentes, según lo establecido en el contrato y en la ley.",
-        "C. Subir el informe al sistema tal como está, sin corregirlo, para no generar un conflicto con el contratista y cumplir con el cronograma del contrato."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es rechazar el informe y pedirle al contratista que lo corrija, lo que demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al asegurar que los entregables cumplen con los estándares de calidad y la normatividad."
-    },
-    {
-      "pregunta": "Un funcionario del área misional de Inclusión Laboral solicita un acceso privilegiado a las bases de datos del Ministerio para realizar consultas masivas. El funcionario argumenta que los procedimientos de acceso actuales son lentos y dificultan el cumplimiento de sus funciones misionales. ¿Qué acción demuestra 'Responsabilidad' y 'Eficiencia'?",
-      "opciones": [
-        "A. Conceder el acceso privilegiado al funcionario para agilizar sus funciones misionales, ya que la misión del Ministerio es la prioridad y la razón de ser de la entidad.",
-        "B. Negarse a conceder el acceso y proponer al funcionario una mesa de trabajo para analizar la posibilidad de un nuevo procedimiento que mejore la 'Eficiencia' sin afectar la seguridad de los datos.",
-        "C. Remitir al funcionario a las instancias superiores para que soliciten un acceso privilegiado formal, ya que el profesional no tiene la autoridad para conceder ese tipo de acceso."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a dar el acceso privilegiado y proponer una solución alternativa. Esto demuestra un equilibrio entre 'Responsabilidad' (proteger los datos) y 'Eficiencia' (mejorar los procedimientos), alineándose con la misión del Ministerio."
-    },
-    {
-      "pregunta": "Como gestor de las bases de datos del Ministerio, usted recibe una queja de un funcionario del área misional sobre un error en la información que está utilizando para generar un informe. Al revisar la base de datos, usted descubre que el error no es de la base de datos, sino de un procedimiento incorrecto en la extracción de datos por parte del funcionario. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Informar al funcionario que el error es suyo y no de la base de datos, sin ofrecer una solución, ya que es responsabilidad del funcionario el manejo de los datos.",
-        "B. Ignorar la situación, ya que el error no es responsabilidad de su área y no afecta la misión del Ministerio, y no desea generar un conflicto entre áreas.",
-        "C. Explicar al funcionario la causa del error en el procedimiento y ofrecerle capacitación sobre la forma correcta de extraer los datos, demostrando un compromiso con el buen funcionamiento."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de explicar el error y ofrecer capacitación. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al no limitarse a su función, sino que busca la mejora continua de la gestión."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, se entera de que un servidor del Data Center ha sido comprometido con malware. El servidor es crítico para la operación misional del Ministerio, pero el mantenimiento preventivo no se ha realizado debido a la falta de presupuesto. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Desconectar el servidor de la red para evitar la propagación del malware, aun cuando esto afecte la operación misional, y documentar la situación para justificar su decisión.",
-        "B. Notificar a las autoridades superiores y a la Oficina de Control Interno sobre el ataque y la falta de mantenimiento, sugiriendo un plan de contingencia que se alinee a la 'Moralidad'.",
-        "C. Intentar solucionar el problema de manera independiente para evitar el colapso del servicio, sin notificar a nadie, lo que podría agravar la situación."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "Notificar a las autoridades superiores y a Control Interno es la acción más adecuada. Esto demuestra un compromiso con la 'Moralidad' al evidenciar una falla en la gestión de recursos, y un 'Aporte Técnico-Profesional' al sugerir un plan de contingencia para resolver la situación."
-    },
-    {
-      "pregunta": "Un proveedor de servicios informáticos le ofrece un servicio de almacenamiento en la nube a un costo mucho más bajo que el de la competencia, pero le informa que el servicio no cumple con las regulaciones de seguridad de datos de la Ley 909 de 2004. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
-      "opciones": [
-        "A. Contratar el servicio, ya que el precio más bajo es una oportunidad para ahorrar recursos públicos, y las regulaciones de seguridad de datos pueden ser subsanadas con el tiempo.",
-        "B. Descartar la oferta del proveedor y buscar uno que cumpla con todas las regulaciones de seguridad de datos, aun si el costo es más alto, como lo estipula la ley.",
-        "C. Negociar con el proveedor para que ajuste el servicio y cumpla con las regulaciones de seguridad de datos, con el objetivo de poder adjudicarle el contrato y ahorrar costos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de descartar la oferta. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al asegurar que la contratación se realice en estricto cumplimiento de la normativa, garantizando la seguridad de los datos y el buen uso de los recursos."
-    },
-    {
-      "pregunta": "En su rol como administrador del Data Center, un funcionario de la Rama Judicial solicita acceso a las bases de datos del Ministerio del Trabajo para un proceso judicial. El funcionario le informa que no tiene una orden judicial formal, pero que la información es vital para la resolución del caso. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Suministrar el acceso a la base de datos, ya que la Rama Judicial es parte de la estructura del Estado, y la colaboración entre las ramas es un principio de la función pública.",
-        "B. Negarse a suministrar el acceso y explicar al funcionario que solo puede hacerlo con una orden judicial formal, como lo establece la Constitución Política.",
-        "C. Suministrar acceso a una parte de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Judicial, sin exponer la información sensible."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es negarse a suministrar el acceso sin la orden judicial formal. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Constitución Política y las leyes que protegen la información sensible y el debido proceso."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha utilizado personal no calificado para la ejecución de una parte del contrato. El contratista argumenta que el personal calificado era demasiado costoso. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Moralidad'?",
-      "opciones": [
-        "A. Certificar el cumplimiento del contrato, ya que el entregable final cumple con los requisitos, y el personal utilizado no es un factor determinante para el pago del contrato.",
-        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, sugiriendo la aplicación de las sanciones establecidas por ley.",
-        "C. Certificar el cumplimiento del contrato, pero con observaciones sobre la falta de personal calificado, para que se tenga en cuenta en futuros contratos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es rechazar el informe y notificar el incumplimiento. Esto demuestra un 'Aporte Técnico-Profesional' y 'Moralidad' al no permitir que un contratista incumpla con los términos del contrato, lo que podría afectar la calidad del servicio y el uso de los recursos públicos."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración de las bases de datos del Ministerio, recibe una solicitud del área de Comunicaciones para realizar una copia de seguridad de una base de datos para una campaña informativa. El profesional se da cuenta de que la base de datos contiene información sensible y que no está debidamente cifrada. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Realizar la copia de seguridad y entregarla al área de Comunicaciones, ya que es una solicitud de un área misional y su rol es apoyarla en sus actividades.",
-        "B. Negarse a realizar la copia de seguridad, argumentando que la información no está cifrada y que la Subdirección Administrativa y Financiera no cuenta con los recursos para cifrarla.",
-        "C. Realizar la copia de seguridad y notificar al supervisor sobre la falta de cifrado de la información, recomendando un plan de acción para que la base de datos sea cifrada."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de realizar la copia de seguridad, pero notificar sobre la falta de cifrado. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al identificar un riesgo y proponer una solución para garantizar la seguridad de la información, sin dejar de apoyar la misión del Ministerio."
-    },
-    {
-      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted detecta que un proveedor ha facturado por un servicio que no ha sido prestado. Al notificar al supervisor, este le indica que se debe aceptar la factura para no generar un conflicto con el contratista. ¿Qué acción se alinea más con la 'Legalidad' y 'Moralidad' de la función administrativa?",
-      "opciones": [
-        "A. Aceptar la factura para no generar un conflicto, ya que el valor de la factura es mínimo y no afecta el presupuesto general del Ministerio del Trabajo.",
-        "B. Rechazar la factura y notificar a la Oficina de Control Interno sobre la situación, argumentando que el pago por un servicio no prestado es una falta grave.",
-        "C. Pagar la factura, pero con una glosa en la que se detalle que el servicio no fue prestado, lo que permite un control posterior y un posible reembolso."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar la factura y notificar a Control Interno. Esto demuestra un compromiso con la 'Legalidad' y 'Moralidad' al no permitir el pago de un servicio que no fue prestado, lo que podría constituir un peculado."
-    },
-    {
-      "pregunta": "Un Profesional Especializado en la Subdirección Administrativa y Financiera descubre que un servidor clave para el soporte de la infraestructura tecnológica del Ministerio está operando con un sistema operativo obsoleto, a pesar de que hay un contrato vigente para la actualización de software. El proveedor argumenta que la actualización fue rechazada por el director del área. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Notificar a las instancias superiores sobre la situación y documentar la falta de actualización del sistema operativo, sugiriendo un plan de acción para resolver el problema.",
-        "B. Aceptar la decisión del director del área de no actualizar el sistema operativo, ya que él es el superior jerárquico y su decisión es la que prevalece en la entidad.",
-        "C. Actualizar el sistema operativo sin la aprobación del director del área, ya que es su responsabilidad como Profesional Especializado mantener la infraestructura actualizada y segura."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más apropiada es la de notificar y documentar la situación. Esto demuestra un 'Aporte Técnico-Profesional' al identificar un riesgo y una 'Responsabilidad' al notificar a las instancias superiores, sin extralimitarse en sus funciones."
-    },
-    {
-      "pregunta": "En su rol como administrador del Data Center, usted recibe una queja de un funcionario sobre una falla en el sistema que ha afectado la carga de datos de las bases de datos misionales. Al revisar la situación, usted descubre que el funcionario ha modificado el código de un programa para automatizar la carga de datos, sin tener la debida autorización. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Restaurar la configuración original del sistema, sin notificar al funcionario, para evitar que el problema se agrave, y no generar un conflicto entre áreas.",
-        "B. Informar al superior y a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, argumentando que la modificación no autorizada es una falta grave.",
-        "C. Asesorar al funcionario sobre la forma correcta de automatizar el proceso de carga de datos, lo que demuestra un apoyo técnico al área misional."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de informar a las autoridades sobre el uso indebido. Esto demuestra un 'Aporte Técnico-Profesional' al identificar la causa del problema y una 'Responsabilidad' al notificar el hecho para que se tomen las medidas disciplinarias correspondientes."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, detecta que un contrato de arrendamiento de equipos de cómputo no ha sido pagado a tiempo debido a un error administrativo. El proveedor amenaza con suspender el servicio. La suspensión del servicio afectaría la operación misional del Ministerio. ¿Qué acción se alinea más con los principios de 'Eficiencia' y 'Celeridad'?",
-      "opciones": [
-        "A. Notificar al área de Pagos y a su superior sobre la situación, argumentando que se debe pagar la factura de inmediato para evitar la suspensión del servicio y no afectar la misión.",
-        "B. Realizar el pago por su cuenta para evitar la suspensión del servicio, y luego solicitar el reembolso al Ministerio del Trabajo para evitar un daño a la misión de la entidad.",
-        "C. Esperar a que el área de Pagos resuelva el problema, aun cuando esto afecte la operación misional, ya que el pago no es una función de la Subdirección Administrativa."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más apropiada es la de notificar y exigir el pago inmediato. Esto demuestra un compromiso con la 'Eficiencia' y 'Celeridad' al evitar que un error administrativo afecte la misión del Ministerio, garantizando la continuidad del servicio."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted recibe una solicitud de un contratista para que se le pague una suma adicional por trabajos no previstos en el contrato. El contratista argumenta que los trabajos son necesarios para la correcta ejecución del servicio y que su supervisor le dio una autorización verbal. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Aceptar la solicitud del contratista y autorizar el pago, ya que el supervisor le dio una autorización verbal y los trabajos son necesarios para el correcto funcionamiento.",
-        "B. Rechazar la solicitud del contratista, argumentando que la autorización verbal no es válida para la modificación de un contrato, y que se requiere una justificación formal.",
-        "C. Negociar con el contratista para que realice los trabajos sin un pago adicional, ya que la Subdirección Administrativa y Financiera busca la 'Economía' en la gestión de los recursos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de rechazar la solicitud. Esto demuestra 'Legalidad' y 'Responsabilidad' al no permitir el pago de trabajos no previstos sin la debida formalidad, lo que podría constituir un peculado."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área de Recursos Humanos para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
-        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
-        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
-    },
-    {
-      "pregunta": "Como administrador del Data Center, usted detecta que un funcionario del Ministerio del Trabajo ha instalado un software ilegal en un servidor para fines personales. El funcionario argumenta que el software no afecta el rendimiento del servidor. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Legalidad'?",
-      "opciones": [
-        "A. Dejar el software ilegal en el servidor, ya que el rendimiento no se ve afectado y el funcionario lo necesita para su trabajo personal, lo que no afecta la misión del Ministerio.",
-        "B. Eliminar el software ilegal y notificar al superior sobre la situación, argumentando que el uso de software sin licencia es una falta grave a la 'Moralidad' de la función pública.",
-        "C. Eliminar el software ilegal y notificar a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, lo que podría generar un daño a la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
-    },
-    {
-      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha entregado un producto con un defecto que podría afectar la seguridad de los datos. El contratista argumenta que el defecto es menor. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el defecto es menor y no afecta la calidad del servicio, lo que no genera un conflicto.",
-        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, exigiendo la corrección del defecto para garantizar la seguridad de los datos.",
-        "C. Aceptar el informe final con observaciones sobre el defecto, lo que permite un control posterior y un posible reembolso por los daños generados por el defecto."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe y exigir la corrección del defecto. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no permitir que un defecto menor ponga en riesgo la seguridad de los datos sensibles."
-    },
-    {
-      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
-      "opciones": [
-        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
-        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
-        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
-    },
-    {
-      "pregunta": "En su rol como administrador del Data Center del Ministerio del Trabajo, usted recibe una solicitud de la Rama Legislativa para una copia de una base de datos misional. La solicitud no está firmada por la autoridad competente de la Rama Legislativa, y usted sabe que la Ley 909 de 2004 establece que la información de las entidades debe ser protegida. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Suministrar la copia de la base de datos a la Rama Legislativa para evitar un conflicto entre las ramas del poder público, aun cuando la solicitud no esté debidamente formalizada.",
-        "B. Negarse a suministrar la copia de la base de datos y solicitar que la petición sea formalizada por la autoridad competente, lo que demuestra un compromiso con la 'Legalidad'.",
-        "C. Suministrar una copia parcial de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Legislativa sin exponer la información sensible."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a suministrar la información y exigir la formalidad. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Ley 909 de 2004 y proteger la información del Ministerio, lo que garantiza la probidad de la gestión pública."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted recibe una queja de un funcionario sobre un problema técnico en un software que ha sido instalado recientemente. El software está a cargo de un contratista que, al ser contactado, argumenta que el problema es del usuario. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Aceptar la explicación del contratista, ya que él es el experto en el software, y la Subdirección Administrativa y Financiera no tiene la capacidad técnica para contradecirlo.",
-        "B. Realizar un análisis técnico para determinar la causa del problema y notificar al contratista sobre el problema, exigiendo la corrección del software para evitar futuros fallos.",
-        "C. Notificar a las instancias superiores sobre el problema técnico, sin realizar un análisis, para que sean ellos quienes tomen una decisión sobre la situación con el contratista."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de realizar un análisis técnico. Esto demuestra un 'Aporte Técnico-Profesional' al no aceptar la explicación del contratista sin una verificación, y un 'Compromiso con la Organización' al garantizar que los servicios contratados sean de calidad y cumplan con los requisitos."
-    },
-
-    {
-      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha presentado un informe de avances con información inexacta para certificar un hito. Al confrontarlo, el proveedor admite el error, pero argumenta que fue una 'omisión involuntaria'. ¿Cuál es la acción que más se ajusta a los principios de 'Veracidad' y 'Responsabilidad' de la función pública?",
-      "opciones": [
-        "A. Aceptar la justificación del contratista, ya que no se puede demostrar que la 'omisión' fuera intencional, y se debe evitar un conflicto con el proveedor.",
-        "B. Rechazar el informe de avances, notificar al supervisor del contrato y exigir que el contratista subsane la información para que se pueda proceder con la certificación.",
-        "C. Certificar el hito, pero con una anotación en el informe de interventoría sobre la 'omisión involuntaria' para que se tenga en cuenta en futuros pagos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un compromiso con la 'Veracidad' y 'Responsabilidad' al no aceptar información inexacta, lo que podría constituir un daño a la entidad y un incumplimiento al principio de la 'Moralidad' de la gestión pública."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera se entera de que un proyecto de desarrollo de software ha excedido su presupuesto inicial. El líder del proyecto le indica verbalmente que transfiera fondos de otra partida presupuestal para cubrir el excedente. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Legalidad'?",
-      "opciones": [
-        "A. Realizar la transferencia de fondos para agilizar el proyecto, ya que el líder del proyecto ha dado una autorización verbal y la misión del Ministerio es la prioridad.",
-        "B. Negarse a realizar la transferencia de fondos y solicitar una modificación presupuestal formal que cumpla con los procedimientos de la normatividad vigente.",
-        "C. Transferir los fondos y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de negarse a realizar la transferencia de fondos. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la normativa presupuestal, lo que evita un daño a la entidad y garantiza un uso transparente de los recursos."
-    },
-    {
-      "pregunta": "Usted, como responsable de la administración de las bases de datos del Ministerio del Trabajo, recibe una solicitud del área misional para borrar una gran cantidad de registros. La solicitud es verbal y no está debidamente justificada. El líder del área le dice que los registros no son necesarios para la misión del Ministerio. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
-      "opciones": [
-        "A. Proceder con el borrado de los registros, ya que el líder del área misional ha dado una autorización verbal y su decisión es la que prevalece en la entidad.",
-        "B. Negarse a borrar los registros y solicitar una justificación formal y escrita que se alinee a la misión del Ministerio, como lo exige el Manual de Funciones.",
-        "C. Borrar los registros y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de negarse a borrar los registros sin una justificación formal. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la integridad de la información y los datos sensibles, lo que es esencial para la misión del Ministerio."
-    },
-    {
-      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera recibe una solicitud de un ciudadano para que le ayude a obtener una cita en el Ministerio del Trabajo de manera prioritaria. El funcionario sabe que la solicitud de citas debe ser realizada a través de los canales oficiales. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Transparencia' de la función pública?",
-      "opciones": [
-        "A. Ayudar al ciudadano a obtener la cita, ya que la misión del Ministerio es servir a los ciudadanos, y la ayuda de un funcionario es una forma de apoyar la misión.",
-        "B. Negarse a ayudar al ciudadano y explicarle que debe seguir los canales oficiales, lo que garantiza la 'Moralidad' y la igualdad en el acceso a los servicios del Ministerio.",
-        "C. Ayudar al ciudadano a obtener la cita y notificar a las autoridades superiores sobre la situación, para que se tenga en cuenta la importancia de la 'Celeridad' en los procesos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a ayudar al ciudadano y explicarle los canales oficiales. Esto demuestra 'Moralidad' y 'Transparencia' al no dar un trato preferencial, lo que podría constituir una falta grave y un daño a la entidad."
-    },
-    {
-      "pregunta": "Como administrador del Data Center del Ministerio del Trabajo, usted descubre que se ha instalado un software para fines personales en un servidor que es utilizado por el área de Inspección y Vigilancia. El funcionario que lo instaló argumenta que el software es necesario para su trabajo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Dejar el software en el servidor, ya que el funcionario lo necesita para su trabajo, y la Subdirección Administrativa y Financiera debe apoyar a las áreas misionales.",
-        "B. Eliminar el software y notificar al superior sobre la situación, ya que el uso de los recursos tecnológicos del Ministerio debe ser exclusivamente para fines misionales.",
-        "C. Asesorar al funcionario sobre la forma de instalar el software en su computador personal, lo que demuestra un apoyo técnico al área misional sin afectar la infraestructura del Ministerio."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al garantizar que los recursos públicos se utilicen para fines misionales, lo que evita un daño a la entidad."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área misional para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
-        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
-        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
-    },
-    {
-      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha presentado un informe de avances con información inexacta para certificar un hito. Al confrontarlo, el proveedor admite el error, pero argumenta que fue una 'omisión involuntaria'. ¿Cuál es la acción que más se ajusta a los principios de 'Veracidad' y 'Responsabilidad' de la función pública?",
-      "opciones": [
-        "A. Aceptar la justificación del contratista, ya que no se puede demostrar que la 'omisión' fuera intencional, y se debe evitar un conflicto con el proveedor.",
-        "B. Rechazar el informe de avances, notificar al supervisor del contrato y exigir que el contratista subsane la información para que se pueda proceder con la certificación.",
-        "C. Certificar el hito, pero con una anotación en el informe de interventoría sobre la 'omisión involuntaria' para que se tenga en cuenta en futuros pagos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un compromiso con la 'Veracidad' y 'Responsabilidad' al no aceptar información inexacta, lo que podría constituir un daño a la entidad y un incumplimiento al principio de la 'Moralidad' de la gestión pública."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera se entera de que un proyecto de desarrollo de software ha excedido su presupuesto inicial. El líder del proyecto le indica verbalmente que transfiera fondos de otra partida presupuestal para cubrir el excedente. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Legalidad'?",
-      "opciones": [
-        "A. Realizar la transferencia de fondos para agilizar el proyecto, ya que el líder del proyecto ha dado una autorización verbal y la misión del Ministerio es la prioridad.",
-        "B. Negarse a realizar la transferencia de fondos y solicitar una modificación presupuestal formal que cumpla con los procedimientos de la normatividad vigente.",
-        "C. Transferir los fondos y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de negarse a realizar la transferencia de fondos. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la normativa presupuestal, lo que evita un daño a la entidad y garantiza un uso transparente de los recursos."
-    },
-    {
-      "pregunta": "Usted, como responsable de la administración de las bases de datos del Ministerio del Trabajo, recibe una solicitud del área misional para borrar una gran cantidad de registros. La solicitud es verbal y no está debidamente justificada. El líder del área le dice que los registros no son necesarios para la misión del Ministerio. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
-      "opciones": [
-        "A. Proceder con el borrado de los registros, ya que el líder del área misional ha dado una autorización verbal y su decisión es la que prevalece en la entidad.",
-        "B. Negarse a borrar los registros y solicitar una justificación formal y escrita que se alinee a la misión del Ministerio, como lo exige el Manual de Funciones.",
-        "C. Borrar los registros y notificar a la Oficina de Control Interno sobre la situación, para que se tenga en cuenta en la próxima auditoría de la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de negarse a borrar los registros sin una justificación formal. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la integridad de la información y los datos sensibles, lo que es esencial para la misión del Ministerio."
-    },
-    {
-      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera recibe una solicitud de un ciudadano para que le ayude a obtener una cita en el Ministerio del Trabajo de manera prioritaria. El funcionario sabe que la solicitud de citas debe ser realizada a través de los canales oficiales. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Transparencia' de la función pública?",
-      "opciones": [
-        "A. Ayudar al ciudadano a obtener la cita, ya que la misión del Ministerio es servir a los ciudadanos, y la ayuda de un funcionario es una forma de apoyar la misión.",
-        "B. Negarse a ayudar al ciudadano y explicarle que debe seguir los canales oficiales, lo que garantiza la 'Moralidad' y la igualdad en el acceso a los servicios del Ministerio.",
-        "C. Ayudar al ciudadano a obtener la cita y notificar a las autoridades superiores sobre la situación, para que se tenga en cuenta la importancia de la 'Celeridad' en los procesos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a ayudar al ciudadano y explicarle los canales oficiales. Esto demuestra 'Moralidad' y 'Transparencia' al no dar un trato preferencial, lo que podría constituir una falta grave y un daño a la entidad."
-    },
-    {
-      "pregunta": "Como administrador del Data Center del Ministerio del Trabajo, usted descubre que se ha instalado un software para fines personales en un servidor que es utilizado por el área de Inspección y Vigilancia. El funcionario que lo instaló argumenta que el software es necesario para su trabajo. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Dejar el software en el servidor, ya que el funcionario lo necesita para su trabajo, y la Subdirección Administrativa y Financiera debe apoyar a las áreas misionales.",
-        "B. Eliminar el software y notificar al superior sobre la situación, ya que el uso de los recursos tecnológicos del Ministerio debe ser exclusivamente para fines misionales.",
-        "C. Asesorar al funcionario sobre la forma de instalar el software en su computador personal, lo que demuestra un apoyo técnico al área misional sin afectar la infraestructura del Ministerio."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al garantizar que los recursos públicos se utilicen para fines misionales, lo que evita un daño a la entidad."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la gestión de bases de datos, recibe una solicitud del área de Inspección y Vigilancia para acceder a información sensible de los trabajadores. La solicitud está formalmente firmada, pero no especifica el propósito de la consulta, lo que contradice el principio de 'Necesidad'. ¿Cuál es la acción que más se ajusta a los principios de 'Responsabilidad' y 'Transparencia'?",
-      "opciones": [
-        "A. Otorgar el acceso a la base de datos, ya que la solicitud está firmada por la autoridad competente, y la Subdirección Administrativa debe apoyar las funciones misionales.",
-        "B. Negarse a otorgar el acceso y solicitar al área de Inspección y Vigilancia que especifique el propósito de la consulta para poder garantizar el cumplimiento del principio de 'Necesidad'.",
-        "C. Otorgar el acceso y notificar a la Oficina de Control Interno sobre la falta de especificación del propósito de la consulta, para que se tome en cuenta en la auditoría."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de negarse a otorgar el acceso. Esto demuestra 'Responsabilidad' y 'Transparencia' al proteger la información sensible de los trabajadores y garantizar que el acceso a la base de datos se realice con un propósito misional claro, lo que es esencial para la misión del Ministerio."
-    },
-    {
-      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted descubre que un proveedor ha facturado por un servicio que no ha sido prestado. Al notificar al supervisor, este le indica que se debe aceptar la factura para no generar un conflicto con el contratista. ¿Qué acción se alinea más con la 'Legalidad' y 'Moralidad' de la función administrativa?",
-      "opciones": [
-        "A. Aceptar la factura para no generar un conflicto, ya que el valor de la factura es mínimo y no afecta el presupuesto general del Ministerio del Trabajo.",
-        "B. Rechazar la factura y notificar a la Oficina de Control Interno sobre la situación, argumentando que el pago por un servicio no prestado es una falta grave.",
-        "C. Pagar la factura, pero con una glosa en la que se detalle que el servicio no fue prestado, lo que permite un control posterior y un posible reembolso."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar la factura y notificar a Control Interno. Esto demuestra un compromiso con la 'Legalidad' y 'Moralidad' al no permitir el pago de un servicio que no fue prestado, lo que podría constituir un peculado."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, detecta que un contrato de arrendamiento de equipos de cómputo no ha sido pagado a tiempo debido a un error administrativo. El proveedor amenaza con suspender el servicio. La suspensión del servicio afectaría la operación misional del Ministerio. ¿Qué acción se alinea más con los principios de 'Eficiencia' y 'Celeridad'?",
-      "opciones": [
-        "A. Notificar al área de Pagos y a su superior sobre la situación, argumentando que se debe pagar la factura de inmediato para evitar la suspensión del servicio y no afectar la misión.",
-        "B. Realizar el pago por su cuenta para evitar la suspensión del servicio, y luego solicitar el reembolso al Ministerio del Trabajo para evitar un daño a la misión de la entidad.",
-        "C. Esperar a que el área de Pagos resuelva el problema, aun cuando esto afecte la operación misional, ya que el pago no es una función de la Subdirección Administrativa."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más apropiada es la de notificar y exigir el pago inmediato. Esto demuestra un compromiso con la 'Eficiencia' y 'Celeridad' al evitar que un error administrativo afecte la misión del Ministerio, garantizando la continuidad del servicio."
-    },
-    {
-      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
-      "opciones": [
-        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
-        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
-        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted recibe una solicitud de un contratista para que se le pague una suma adicional por trabajos no previstos en el contrato. El contratista argumenta que los trabajos son necesarios para la correcta ejecución del servicio y que su supervisor le dio una autorización verbal. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Aceptar la solicitud del contratista y autorizar el pago, ya que el supervisor le dio una autorización verbal y los trabajos son necesarios para el correcto funcionamiento.",
-        "B. Rechazar la solicitud del contratista, argumentando que la autorización verbal no es válida para la modificación de un contrato, y que se requiere una justificación formal.",
-        "C. Negociar con el contratista para que realice los trabajos sin un pago adicional, ya que la Subdirección Administrativa y Financiera busca la 'Economía' en la gestión de los recursos."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de rechazar la solicitud. Esto demuestra 'Legalidad' y 'Responsabilidad' al no permitir el pago de trabajos no previstos sin la debida formalidad, lo que podría constituir un peculado."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud del área de Recursos Humanos para que le ayude a resolver un problema técnico con un software que no está a cargo de su dependencia. El director del área le pide que lo haga para no generar un conflicto con otra dependencia. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Asumir la tarea de resolver el problema técnico para evitar el conflicto entre las dependencias, demostrando un compromiso con el trabajo en equipo y la buena gestión del Ministerio.",
-        "B. Negarse a resolver el problema técnico y explicar al director que no es una función de su dependencia, y que la responsabilidad es de la otra área encargada del software.",
-        "C. Notificar a la otra dependencia sobre el problema técnico, ofreciendo su apoyo y conocimiento para resolver el problema, lo que demuestra un trabajo colaborativo en la entidad."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de ofrecer su apoyo. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al buscar la colaboración entre las dependencias, sin extralimitarse en sus funciones y sin generar un conflicto entre áreas."
-    },
-    {
-      "pregunta": "Como administrador del Data Center, usted detecta que un funcionario del Ministerio del Trabajo ha instalado un software ilegal en un servidor para fines personales. El funcionario argumenta que el software no afecta el rendimiento del servidor. ¿Qué acción se alinea más con los principios de 'Moralidad' y 'Legalidad'?",
-      "opciones": [
-        "A. Dejar el software ilegal en el servidor, ya que el rendimiento no se ve afectado y el funcionario lo necesita para su trabajo personal, lo que no afecta la misión del Ministerio.",
-        "B. Eliminar el software ilegal y notificar al superior sobre la situación, argumentando que el uso de software sin licencia es una falta grave a la 'Moralidad' de la función pública.",
-        "C. Eliminar el software ilegal y notificar a las autoridades pertinentes sobre el uso indebido de los recursos tecnológicos, lo que podría generar un daño a la entidad."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de eliminar el software y notificar al superior. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
-    },
-    {
-      "pregunta": "En su rol como interventor de contratos de servicios informáticos, usted recibe un informe final de un contratista que, a pesar de haber cumplido con los entregables, ha entregado un producto con un defecto que podría afectar la seguridad de los datos. El contratista argumenta que el defecto es menor. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el defecto es menor y no afecta la calidad del servicio, lo que no genera un conflicto.",
-        "B. Rechazar el informe y notificar al supervisor del contrato sobre el incumplimiento del contratista, exigiendo la corrección del defecto para garantizar la seguridad de los datos.",
-        "C. Aceptar el informe final con observaciones sobre el defecto, lo que permite un control posterior y un posible reembolso por los daños generados por el defecto."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe y exigir la corrección del defecto. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no permitir que un defecto menor ponga en riesgo la seguridad de los datos sensibles."
-    },
-    {
-      "pregunta": "Un funcionario del Ministerio del Trabajo solicita acceso a una base de datos de manera urgente para resolver un problema misional. La solicitud no se encuentra debidamente formalizada. El funcionario argumenta que el tiempo de espera para la aprobación formal podría generar un grave daño a la entidad. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
-      "opciones": [
-        "A. Negarse a suministrar el acceso y explicar al funcionario que debe seguir el procedimiento de solicitud establecido, sin excepciones, lo que garantiza la 'Legalidad' de la gestión.",
-        "B. Suministrar el acceso al funcionario, ya que el propósito es misional y la 'Eficiencia' es un principio de la función administrativa, lo que evita un daño a la entidad.",
-        "C. Suministrar el acceso al funcionario y solicitarle que formalice la petición posteriormente, lo que demuestra un equilibrio entre la 'Eficiencia' y 'Legalidad'."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más apropiada es la de suministrar el acceso y solicitar la formalización posterior. Esto demuestra un equilibrio entre 'Aporte Técnico-Profesional', 'Eficiencia' y 'Legalidad' al permitir que la misión del Ministerio continúe, sin dejar de lado la formalidad y el control de la gestión."
-    },
-    {
-      "pregunta": "En su rol como administrador del Data Center del Ministerio del Trabajo, usted recibe una solicitud de la Rama Legislativa para una copia de una base de datos misional. La solicitud no está firmada por la autoridad competente de la Rama Legislativa, y usted sabe que la Ley 909 de 2004 establece que la información de las entidades debe ser protegida. ¿Qué acción demuestra 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Suministrar la copia de la base de datos a la Rama Legislativa para evitar un conflicto entre las ramas del poder público, aun cuando la solicitud no esté debidamente formalizada.",
-        "B. Negarse a suministrar la copia de la base de datos y solicitar que la petición sea formalizada por la autoridad competente, lo que demuestra un compromiso con la 'Legalidad'.",
-        "C. Suministrar una copia parcial de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la Rama Legislativa sin exponer la información sensible."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a suministrar la información y exigir la formalidad. Esto demuestra 'Legalidad' y 'Responsabilidad' al acatar la Ley 909 de 2004 y proteger la información del Ministerio, lo que garantiza la probidad de la gestión pública."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted recibe una queja de un funcionario sobre un problema técnico en un software que ha sido instalado recientemente. El software está a cargo de un contratista que, al ser contactado, argumenta que el problema es del usuario. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Aceptar la explicación del contratista, ya que él es el experto en el software, y la Subdirección Administrativa y Financiera no tiene la capacidad técnica para contradecirlo.",
-        "B. Realizar un análisis técnico para determinar la causa del problema y notificar al contratista sobre el problema, exigiendo la corrección del software para evitar futuros fallos.",
-        "C. Notificar a las instancias superiores sobre el problema técnico, sin realizar un análisis, para que sean ellos quienes tomen una decisión sobre la situación con el contratista."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de realizar un análisis técnico. Esto demuestra un 'Aporte Técnico-Profesional' al no aceptar la explicación del contratista sin una verificación, y un 'Compromiso con la Organización' al garantizar que los servicios contratados sean de calidad y cumplan con los requisitos."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado de la administración de las bases de datos del Ministerio, identifica que se han creado varias bases de datos no oficiales por parte de un área misional. El área misional argumenta que las bases de datos no oficiales son necesarias para la agilidad de los procesos. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Eficiencia'?",
-      "opciones": [
-        "A. Dejar que el área misional siga utilizando las bases de datos no oficiales, ya que son necesarias para la 'Eficiencia' de los procesos y no afectan la misión de la entidad.",
-        "B. Notificar al superior sobre la situación y proponer un plan de acción para integrar las bases de datos no oficiales en la estructura oficial, garantizando la seguridad de la información.",
-        "C. Borrar las bases de datos no oficiales sin notificar al área misional, ya que su uso es una falta grave a la 'Responsabilidad' de la gestión de la información."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más adecuada es la de notificar al superior y proponer un plan de acción. Esto demuestra un 'Aporte Técnico-Profesional' y 'Eficiencia' al buscar la integración de las bases de datos, lo que garantiza la seguridad de la información y la 'Transparencia' de la gestión."
-    },
-    {
-      "pregunta": "Como interventor de contratos, usted detecta que un proveedor ha presentado un informe con información incompleta. Al confrontarlo, el proveedor argumenta que la información faltante es confidencial y no puede ser revelada. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
-      "opciones": [
-        "A. Aceptar el informe con la información incompleta, ya que la Subdirección Administrativa y Financiera no tiene la autoridad para exigir información confidencial del proveedor.",
-        "B. Rechazar el informe y notificar al supervisor del contrato sobre la situación, argumentando que el contrato establece la obligación del contratista de entregar la información completa.",
-        "C. Aceptar el informe con la información incompleta y notificar a la Oficina de Control Interno sobre la situación, para que se tome en cuenta en la próxima auditoría."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al no permitir un incumplimiento del contrato, lo que garantiza la 'Transparencia' de la gestión."
-    },
-    {
-      "pregunta": "Un Profesional Especializado de la Subdirección Administrativa y Financiera, encargado del soporte a la infraestructura tecnológica, recibe una queja de un funcionario sobre la lentitud de un sistema. Al revisar la situación, usted descubre que la causa es una configuración inadecuada del software, realizada por un contratista. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Corregir la configuración del software y notificar al supervisor sobre la situación, argumentando que la 'Eficiencia' es un principio de la función administrativa.",
-        "B. Informar al contratista sobre la configuración inadecuada y exigir la corrección del software, sin notificar al superior, lo que podría agilizar el proceso.",
-        "C. Notificar al supervisor del contrato sobre la configuración inadecuada y exigir la corrección al contratista, para que se tomen las medidas correctivas."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de notificar al supervisor y exigir la corrección al contratista. Esto demuestra un 'Aporte Técnico-Profesional' y 'Responsabilidad' al no extralimitarse en sus funciones, y al garantizar que el contratista cumpla con sus obligaciones."
-    },
-    {
-      "pregunta": "Usted, como administrador del Data Center del Ministerio del Trabajo, recibe una solicitud del área de Inspección y Vigilancia para acceder a información de un trabajador, para un proceso judicial. La solicitud es verbal, y el funcionario argumenta que el tiempo de espera para una orden judicial formal podría afectar el proceso. ¿Qué acción se alinea más con los principios de 'Legalidad' y 'Responsabilidad'?",
-      "opciones": [
-        "A. Suministrar el acceso a la información, ya que la misión de la Rama Judicial es la de administrar la justicia, y la Subdirección Administrativa debe apoyarla en su misión.",
-        "B. Negarse a suministrar el acceso y solicitar una orden judicial formal, lo que garantiza la 'Legalidad' de la gestión y la protección de los datos sensibles.",
-        "C. Suministrar el acceso a la información, pero con una glosa en la que se detalle que la solicitud fue verbal, lo que permite un control posterior y un posible reembolso por los daños generados."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a suministrar el acceso sin una orden judicial formal. Esto demuestra un compromiso con la 'Legalidad' y 'Responsabilidad' al acatar la Constitución Política y las leyes que protegen la información de los ciudadanos."
-    },
-    {
-      "pregunta": "Un funcionario del Ministerio del Trabajo solicita una copia de una base de datos para una investigación personal. La base de datos es administrada por su dependencia, la Subdirección Administrativa y Financiera. El funcionario argumenta que la información es necesaria para un artículo científico que será publicado. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Moralidad'?",
-      "opciones": [
-        "A. Suministrar la copia de la base de datos al funcionario, ya que la misión del Ministerio es servir a los ciudadanos, y la investigación científica es una forma de apoyar la misión.",
-        "B. Negarse a suministrar la copia de la base de datos, argumentando que el uso de los recursos del Ministerio debe ser exclusivamente para fines misionales, lo que garantiza la 'Moralidad'.",
-        "C. Suministrar una copia de la base de datos que no contenga información sensible, lo que demuestra un apoyo a la investigación científica sin exponer la información sensible."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de negarse a suministrar la copia de la base de datos. Esto demuestra un compromiso con la 'Moralidad' y 'Legalidad' al no permitir que los recursos públicos se utilicen para fines no misionales y en contra de la ley."
-    },
-    {
-      "pregunta": "Como interventor de contratos en la Subdirección Administrativa y Financiera, usted detecta que un proveedor ha utilizado un software sin licencia. El proveedor argumenta que el software es esencial para el entregable, y que el costo de la licencia no estaba previsto en el contrato. ¿Qué acción demuestra 'Aporte Técnico-Profesional' y 'Legalidad'?",
-      "opciones": [
-        "A. Aceptar el informe final para evitar un conflicto con el contratista, ya que el uso del software no afecta la calidad del entregable, y los resultados son beneficiosos para la entidad.",
-        "B. Rechazar el informe final y exigir que el contratista adquiera la licencia del software o que rehaga el trabajo utilizando un software con licencia, de acuerdo con la Ley y las buenas prácticas.",
-        "C. Notificar a su supervisor sobre la situación y proponer una modificación del contrato para cubrir el costo de la licencia, ya que el servicio es necesario para el Ministerio."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de rechazar el informe. Esto demuestra un 'Aporte Técnico-Profesional' y 'Legalidad' al no permitir una infracción a la propiedad intelectual, lo que podría generar pasivos para la entidad."
-    },
-    {
-      "pregunta": "Un funcionario de la Subdirección Administrativa y Financiera, encargado de la administración de bases de datos, recibe una solicitud del área misional para compartir información confidencial de trabajadores. La solicitud no especifica el propósito ni el alcance de la información requerida, y no se encuentra debidamente firmada por el director del área. El profesional debe tomar una decisión que demuestre 'Integridad' y 'Responsabilidad' en el manejo de datos. ¿Cuál es la acción que más se ajusta a estos principios?",
-      "opciones": [
-        "A. Suministrar la información confidencial de manera parcial, solicitando al área misional que formalice la petición posteriormente con los requisitos de ley.",
-        "B. Negarse a suministrar la información y exigir que se cumpla con el procedimiento de solicitud establecido, validando que el propósito esté alineado a la misión del Ministerio.",
-        "C. Remitir la información completa a las áreas misionales para facilitar el cumplimiento de sus funciones, dado que se trata de información necesaria para la operación."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "Negarse a suministrar la información sin la debida formalidad y validación es la acción que mejor demuestra 'Integridad' y 'Responsabilidad' en el manejo de información confidencial. Esto protege los derechos de los ciudadanos y asegura que los datos se utilicen solo para fines misionales autorizados."
-    },
-    {
-      "pregunta": "Como administrador de las bases de datos en el Ministerio del Trabajo, usted descubre que un empleado de otra área ha accedido a información sensible sin la debida autorización y ha descargado varios archivos. Aunque el Manual Específico de Funciones no describe este tipo de situaciones de manera detallada, la Constitución Política de 1991 consagra la protección de los datos personales. ¿Cuál es la acción más apropiada?",
-      "opciones": [
-        "A. Notificar al supervisor del empleado involucrado para que se tomen medidas disciplinarias, a la luz de los principios de la Constitución Política y de la función pública.",
-        "B. Ignorar la situación ya que no está explícitamente mencionada en su Manual de Funciones, esperando que el supervisor del otro empleado resuelva el problema.",
-        "C. Restringir inmediatamente el acceso al empleado sin notificar a nadie, para evitar que continúe accediendo a información sensible de manera no autorizada."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más apropiada es la de notificar formalmente a la autoridad competente. Esto demuestra 'Responsabilidad' y 'Legalidad' al seguir el procedimiento para la resolución de conflictos y violaciones a los principios constitucionales de protección de datos, sin extralimitarse en sus funciones."
-    },
-    {
-      "pregunta": "Usted, Profesional Especializado de la Subdirección Administrativa y Financiera, recibe una solicitud verbal de su supervisor para que certifique un avance del 80% en un contrato de consultoría, aun cuando usted solo ha verificado un avance del 60%. El supervisor argumenta que es necesario para liberar un pago crucial para el contratista y para el proyecto. ¿Cuál es la acción que más se alinea con la 'Legalidad' y 'Responsabilidad' de la función pública?",
-      "opciones": [
-        "A. Aceptar la solicitud del supervisor y certificar el 80% de avance para no entorpecer la gestión, documentando la situación para evitar futuras reclamaciones por la diferencia.",
-        "B. Certificar el avance real del 60% y notificar al supervisor que no puede certificar el 80%, porque iría en contra de la veracidad y los principios de la función pública.",
-        "C. Certificar el 80% y notificar al supervisor que el contratista debe entregar el restante 20% antes de la fecha de cierre, lo que agiliza el cumplimiento."
-      ],
-      "respuestaCorrecta": "B",
-      "explicacion": "La acción más apropiada es la de certificar el avance real. Esto demuestra 'Legalidad' y 'Responsabilidad' al no certificar información falsa o inexacta, lo que podría constituir una falta grave y vulnera los principios de la función administrativa."
-    },
-    {
-      "pregunta": "Como gestor de las bases de datos del Ministerio, usted recibe una queja de un funcionario del área misional sobre un error en la información que está utilizando para generar un informe. Al revisar la situación, usted descubre que el error no es de la base de datos, sino de un procedimiento incorrecto en la extracción de datos por parte del funcionario. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Informar al funcionario que el error es suyo y no de la base de datos, sin ofrecer una solución, ya que es responsabilidad del funcionario el manejo de los datos.",
-        "B. Ignorar la situación, ya que el error no es responsabilidad de su área y no afecta la misión del Ministerio, y no desea generar un conflicto entre áreas.",
-        "C. Explicar al funcionario la causa del error en el procedimiento y ofrecerle capacitación sobre la forma correcta de extraer los datos, demostrando un compromiso con el buen funcionamiento."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de explicar el error y ofrecer capacitación. Esto demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización' al no limitarse a su función, sino que busca la mejora continua de la gestión."
-    },
-    {
-      "pregunta": "Un profesional de la Subdirección Administrativa y Financiera, encargado de la administración del Data Center del Ministerio, identifica una vulnerabilidad crítica en el sistema que podría comprometer la información de las bases de datos misionales. Informa inmediatamente a su superior, quien le indica que no proceda con la solución de inmediato, ya que no hay presupuesto asignado para una actualización urgente. El profesional conoce la importancia de la información para la misión del Ministerio y los principios de seguridad de la función administrativa. ¿Cuál es la acción más adecuada en este contexto?",
-      "opciones": [
-        "A. Notificar formalmente la situación a las áreas misionales y a la Oficina de Control Interno para que evalúen el riesgo y apoyen la asignación de recursos.",
-        "B. Proceder con la solución de la vulnerabilidad utilizando recursos técnicos no autorizados para resolver el problema sin la aprobación del supervisor.",
-        "C. Acatar la orden del supervisor y documentar la situación, absteniéndose de tomar cualquier acción hasta que se asignen los recursos necesarios para la actualización."
-      ],
-      "respuestaCorrecta": "A",
-      "explicacion": "La acción más adecuada es notificar a las instancias superiores y a Control Interno. Esto demuestra un compromiso con la integridad de la organización y el uso responsable de la información, alineándose con el principio de seguridad de la función administrativa, sin violar la cadena de mando."
-    },
-    {
-      "pregunta": "Como interventor de contratos de servicios informáticos en la Subdirección Administrativa y Financiera, usted recibe una solicitud del contratista para modificar los términos de un contrato con el fin de incluir un servicio adicional no previsto. El supervisor le indica verbalmente que apruebe la modificación con una adenda rápida, argumentando que agilizará el proceso y no afectará el presupuesto. Sin embargo, usted sabe que la Ley 909 de 2004 establece procedimientos rigurosos para la modificación de contratos. ¿Qué acción demuestra un 'Aporte Técnico-Profesional' y 'Compromiso con la Organización'?",
-      "opciones": [
-        "A. Aceptar la indicación del supervisor y preparar la adenda del contrato para agilizar el servicio, confiando en que se ha seguido el procedimiento de contratación.",
-        "B. Rechazar la solicitud de forma verbal y solicitar al supervisor que se ciña a los términos contractuales y a la normatividad vigente de la contratación pública.",
-        "C. Documentar la solicitud del contratista y del supervisor y solicitar formalmente una justificación técnica y jurídica para la modificación del contrato, acatando la ley."
-      ],
-      "respuestaCorrecta": "C",
-      "explicacion": "La acción más adecuada es la de documentar la situación y requerir la justificación técnica y jurídica, lo que demuestra un conocimiento del marco legal (Ley 909 de 2004) y un compromiso con la rigurosidad en los procedimientos administrativos, salvaguardando el patrimonio público."
-    }
-  ]
+  {
+    "pregunta": "Un profesional de la Subdirección Administrativa y Financiera, encargado de la administración de bases de datos, recibe una solicitud del área misional para compartir información confidencial de trabajadores. La solicitud no especifica el propósito ni el alcance de la información requerida, y no se encuentra debidamente firmada por el director del área. El profesional debe tomar una decisión que demuestre 'Integridad' y 'Responsabilidad' en el manejo de datos. ¿Cuál es la acción que más se ajusta a estos principios?",
+    "opciones": [
+      "A. Suministrar la información confidencial de manera parcial, solicitando al área misional que formalice la petición posteriormente con los requisitos de ley.",
+      "B. Negarse a suministrar la información y exigir que se cumpla con el procedimiento de solicitud establecido, validando que el propósito esté alineado a la misión del Ministerio.",
+      "C. Remitir la información completa a las áreas misionales para facilitar el cumplimiento de sus funciones, dado que se trata de información necesaria para la operación."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Negarse a suministrar la información sin la debida formalidad y validación es la acción que mejor demuestra 'Integridad' y 'Responsabilidad' en el manejo de información confidencial. Esto protege los derechos de los ciudadanos y asegura que los datos se utilicen solo para fines misionales autorizados."
+  },
+  {
+    "pregunta": "De acuerdo con la información, el Ministerio del Trabajo es parte integral de la Rama Ejecutiva. ¿Cuál es la función principal de esta rama?",
+    "opciones": [
+      "A. Crear y reformar leyes que regulan el empleo público.",
+      "B. Administrar la justicia en disputas laborales y aplicar la ley.",
+      "C. Ejecutar las leyes, gobernar y administrar el Estado."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La función de la Rama Ejecutiva es gobernar y administrar el Estado, lo que incluye la ejecución de las leyes, planes, programas y proyectos, como los que desarrolla el Ministerio del Trabajo."
+  },
+  {
+    "pregunta": "La interventoría a contratos de servicios informáticos tiene como una de sus finalidades garantizar el uso eficiente de los recursos del Estado. ¿A cuál de los principios de la función administrativa se alinea esta actividad?",
+    "opciones": [
+      "A. Principio de legalidad.",
+      "B. Principio de economía.",
+      "C. Principio de moralidad."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'economía' de la función administrativa busca el uso eficiente de los recursos públicos, lo que se logra al garantizar que los contratos se ejecuten de la mejor manera y sin gastos innecesarios."
+  },
+  {
+    "pregunta": "El empleo de Profesional Especializado se ubica en la Subdirección Administrativa y Financiera. Si bien es un área de soporte, ¿cómo se relaciona la función de 'administración del Data Center' con la misión del Ministerio?",
+    "opciones": [
+      "A. Asegura la continuidad de los servicios tecnológicos para el cumplimiento de las funciones misionales.",
+      "B. Permite al Congreso ejercer control político sobre el gobierno y sus entidades.",
+      "C. Garantiza la creación y reforma de leyes que son necesarias para el Ministerio."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El soporte a la infraestructura tecnológica, como la administración del Data Center, es crucial para que las áreas misionales puedan operar sin interrupciones y cumplir con su labor de garantizar los derechos de los trabajadores."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo consulta el Manual Específico de Funciones y de Competencias Laborales (MEFCL). ¿Cuál es la principal utilidad de este documento para su cargo?",
+    "opciones": [
+      "A. Compilar todas las normas de carrera administrativa a nivel nacional.",
+      "B. Establecer las funciones y competencias específicas que rigen su empleo.",
+      "C. Regular el empleo público y la carrera administrativa en general."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El MEFCL es el documento que detalla las funciones, requisitos y competencias de cada cargo en una entidad pública, siendo el documento más específico y directo para el empleo del profesional."
+  },
+  {
+    "pregunta": "La Constitución Política de Colombia de 1991 define la organización del Estado en Ramas del Poder Público y Órganos Autónomos. ¿Qué busca esta estructura?",
+    "opciones": [
+      "A. Centralizar todo el poder en la Presidencia de la República.",
+      "B. Garantizar un equilibrio de poder y el funcionamiento armónico del Estado.",
+      "C. Otorgar al Congreso la potestad exclusiva para administrar justicia."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La división en ramas y órganos autónomos se crea para evitar la concentración de poder y garantizar un sistema de pesos y contrapesos que permita el funcionamiento equilibrado del Estado."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe decidir entre dos proveedores para un nuevo sistema de gestión de contratos. El primer proveedor es más costoso, pero ofrece un soporte técnico robusto. El segundo proveedor es más barato, pero no incluye soporte. Si el profesional busca alinear su decisión con el principio de 'economía', ¿qué debe considerar?",
+    "opciones": [
+      "A. Elegir el proveedor más barato para cumplir el principio de economía sin importar la calidad del servicio.",
+      "B. Elegir el proveedor más costoso, asumiendo que el mayor precio siempre garantiza la mejor calidad.",
+      "C. Evaluar la relación costo-beneficio, considerando que el soporte técnico puede evitar gastos futuros y asegurar la continuidad del servicio."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de economía no se trata solo del menor precio, sino del uso más eficiente de los recursos. Elegir la opción que previene futuros problemas y costos inesperados (como fallas sin soporte) es una aplicación correcta de este principio."
+  },
+  {
+    "pregunta": "La Rama Legislativa está conformada por el Congreso de la República. ¿Cuál de las siguientes es una de sus funciones principales?",
+    "opciones": [
+      "A. Gobernar y administrar los ministerios.",
+      "B. Ejercer control político sobre el gobierno.",
+      "C. Sancionar a los funcionarios públicos que incumplan la ley."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Además de crear leyes, una de las funciones clave del Congreso (Rama Legislativa) es ejercer control político sobre las acciones del gobierno, incluyendo los ministerios."
+  },
+  {
+    "pregunta": "Un área misional solicita al Profesional Especializado encargado de bases de datos un informe sobre la inclusión laboral de jóvenes, un tema crucial para la misión del Ministerio. ¿Cómo la función de administración de bases de datos facilita directamente esta labor?",
+    "opciones": [
+      "A. Permite que el informe sea presentado directamente a la Corte Constitucional para su aprobación.",
+      "B. Proporciona la información estructurada y confiable necesaria para que el área misional formule políticas públicas.",
+      "C. Habilita la creación de nuevas leyes en materia de inclusión laboral."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La función de administración de bases de datos facilita la misión al proporcionar a las áreas encargadas de la formulación de políticas la información necesaria para sustentar y ejecutar sus proyectos de manera efectiva."
+  },
+  {
+    "pregunta": "El Decreto 1083 de 2015 es una norma clave mencionada en el texto. ¿Cuál es su propósito principal en relación con el empleo público?",
+    "opciones": [
+      "A. Regular los contratos de servicios informáticos del Estado.",
+      "B. Compilar las normas de carrera administrativa y la organización de entidades públicas.",
+      "C. Definir la estructura de las Ramas del Poder Público."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El Decreto 1083 de 2015 es conocido como el Decreto Único Reglamentario del Sector de la Función Pública, y su propósito es compilar y unificar las normas de carrera administrativa y la organización del sector."
+  },
+  {
+    "pregunta": "Si la Corte Constitucional decide que una ley creada por el Congreso es contraria a la Constitución, ¿qué rama del poder público estaría ejerciendo su función?",
+    "opciones": [
+      "A. Rama Ejecutiva.",
+      "B. Rama Judicial.",
+      "C. Rama Legislativa."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Corte Constitucional es parte de la Rama Judicial, y su función es velar por la supremacía de la Constitución, lo que incluye revisar y anular leyes que la contraríen."
+  },
+  {
+    "pregunta": "La misión del Ministerio del Trabajo es garantizar los derechos de los trabajadores. Si la Subdirección Administrativa y Financiera compra equipos tecnológicos obsoletos y más costosos de lo necesario, ¿qué principio de la función administrativa estaría incumpliendo?",
+    "opciones": [
+      "A. El principio de economía.",
+      "B. El principio de eficacia.",
+      "C. El principio de legalidad."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "Comprar equipos ineficientes o a un precio no competitivo va directamente en contra del principio de economía, que exige el uso óptimo y eficiente de los recursos públicos."
+  },
+  {
+    "pregunta": "Un Profesional Especializado está realizando la interventoría de un contrato de servicios informáticos. Durante la revisión, detecta que una de las licencias de software no cumple con los requisitos técnicos especificados. ¿Qué acción debe tomar en su rol?",
+    "opciones": [
+      "A. Aprobar el servicio, ya que el software funciona, a pesar de no cumplir con la especificación contractual.",
+      "B. Negarse a dar el visto bueno al servicio y exigir al contratista la corrección para que se cumpla la especificación.",
+      "C. Informar a la Rama Legislativa para que sancione al contratista."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La función de interventoría es verificar el cumplimiento de los términos del contrato. Si no se cumplen los requisitos, el profesional debe exigir la corrección para proteger los intereses de la entidad y garantizar el cumplimiento contractual."
+  },
+  {
+    "pregunta": "Según la estructura del Estado, ¿quién lidera la Rama Ejecutiva y es responsable de su funcionamiento?",
+    "opciones": [
+      "A. El Congreso de la República.",
+      "B. El Presidente de la República.",
+      "C. La Corte Suprema de Justicia."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El Presidente de la República es el líder de la Rama Ejecutiva y es el máximo responsable de la administración y el gobierno del Estado."
+  },
+  {
+    "pregunta": "El empleo de Profesional Especializado, aunque tiene funciones de soporte, contribuye a la misión del Ministerio del Trabajo. ¿Cómo contribuye la función de 'interventoría a contratos'?",
+    "opciones": [
+      "A. Asegurando que los recursos se usen de manera eficiente, lo que libera fondos para programas misionales.",
+      "B. Formulando directamente las políticas públicas sobre empleo y trabajo.",
+      "C. Resolviendo las disputas entre trabajadores y empleadores."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La interventoría asegura que los contratos se ejecuten correctamente y sin sobrecostos, lo que garantiza el uso eficiente de los recursos del Estado, un principio de economía que es vital para la operación de la entidad."
+  },
+  {
+    "pregunta": "Si el Consejo de Estado debe resolver un conflicto administrativo entre el Ministerio del Trabajo y un contratista, ¿a qué rama del poder público pertenece esta función?",
+    "opciones": [
+      "A. Rama Ejecutiva.",
+      "B. Rama Judicial.",
+      "C. Órgano Autónomo e Independiente."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El Consejo de Estado es un órgano que forma parte de la Rama Judicial, cuya función es resolver las controversias administrativas, como las que surgen de los contratos públicos."
+  },
+  {
+    "pregunta": "La Ley 909 de 2004 regula el empleo público. Si el Ministerio del Trabajo implementa un proceso de selección por mérito para un cargo, ¿qué principio de esta ley está aplicando?",
+    "opciones": [
+      "A. El principio de la libre remoción.",
+      "B. El principio de la carrera administrativa.",
+      "C. El principio de la discrecionalidad."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley 909 de 2004 establece la carrera administrativa como el mecanismo para acceder y permanecer en el empleo público con base en el mérito, a través de procesos de selección y concurso."
+  },
+  {
+    "pregunta": "La misión del Ministerio del Trabajo es 'garantizar los derechos de los trabajadores y promover la inclusión laboral en Colombia'. ¿Cuál de las siguientes acciones del Ministerio se relaciona directamente con esta misión?",
+    "opciones": [
+      "A. Construir una nueva sede para el Congreso de la República.",
+      "B. Formular planes para la formalización del empleo y la protección de los trabajadores.",
+      "C. Dirigir la Fiscalía General de la Nación para investigar casos de corrupción."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Formular planes para la formalización y protección del empleo está directamente alineado con la misión de garantizar los derechos de los trabajadores y promover su inclusión laboral."
+  },
+  {
+    "pregunta": "El Presidente de la República es el líder de la Rama Ejecutiva. ¿Cuál de las siguientes entidades no forma parte de esta rama?",
+    "opciones": [
+      "A. El Ministerio del Trabajo.",
+      "B. Una superintendencia.",
+      "C. La Corte Constitucional."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La Corte Constitucional es parte de la Rama Judicial, mientras que los ministerios y superintendencias forman parte de la Rama Ejecutiva."
+  },
+  {
+    "pregunta": "Un Profesional Especializado tiene la función de administrar las bases de datos. Durante una revisión, descubre que hay información incorrecta que afecta la calidad de los datos usados para un informe. ¿Qué acción es fundamental para asegurar el cumplimiento de la misión del Ministerio?",
+    "opciones": [
+      "A. Publicar el informe tal como está, ya que el área misional lo necesita con urgencia.",
+      "B. Ocultar la información incorrecta para evitar retrasos en la publicación del informe.",
+      "C. Corregir la información y notificar al área misional para que el informe se base en datos confiables."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La confiabilidad de la información es vital para la formulación de políticas públicas. Corregir los datos asegura que las decisiones del Ministerio se basen en información precisa, lo que es fundamental para el cumplimiento de su misión."
+  },
+  {
+    "pregunta": "¿Qué rama del Poder Público tiene la función de administrar la justicia y está compuesta, entre otros, por la Corte Suprema de Justicia?",
+    "opciones": [
+      "A. Rama Legislativa.",
+      "B. Rama Ejecutiva.",
+      "C. Rama Judicial."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La Rama Judicial es la encargada de administrar justicia y está conformada por diversas altas cortes, incluida la Corte Suprema de Justicia."
+  },
+  {
+    "pregunta": "El 'Manual Específico de Funciones y de Competencias Laborales (MEFCL)' es un documento clave para el empleo del profesional. Si sus funciones no están contempladas en él, ¿qué debe hacer?",
+    "opciones": [
+      "A. Realizar la función de todas maneras para agilizar los procesos.",
+      "B. Negarse a realizar la función, ya que no está en el Manual.",
+      "C. Informar a su superior y solicitar que la función sea incluida en una actualización del Manual si es necesaria para la misión."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La acción correcta es seguir los conductos regulares para formalizar una función. Realizarla sin la debida autorización y documentación puede generar problemas legales, y negarse sin un proceso de comunicación impide el funcionamiento de la entidad."
+  },
+  {
+    "pregunta": "La interventoría a un contrato de servicios informáticos garantiza el 'uso eficiente de los recursos'. ¿Qué se logra con esta actividad?",
+    "opciones": [
+      "A. Asegurar que los recursos tecnológicos se compren a un precio competitivo y se usen de manera óptima.",
+      "B. Ejercer el control político sobre el gobierno.",
+      "C. Reformar las leyes de contratación pública."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El uso eficiente de los recursos (principio de economía) se logra a través de la interventoría que asegura que los términos de calidad, precio y alcance se cumplan sin sobrecostos para el Estado."
+  },
+  {
+    "pregunta": "El Ministerio del Trabajo, como parte de la Rama Ejecutiva, tiene la misión de formular y adoptar políticas, planes y programas. ¿Qué tipo de entidad le ayuda en la gestión administrativa, financiera y de contratación?",
+    "opciones": [
+      "A. La Corte Constitucional.",
+      "B. La Subdirección Administrativa y Financiera.",
+      "C. El Congreso de la República."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Subdirección Administrativa y Financiera es la responsable de la gestión de soporte administrativo que permite a las áreas misionales llevar a cabo su labor."
+  },
+  {
+    "pregunta": "Un Profesional Especializado en el Ministerio del Trabajo debe interactuar con el Congreso de la República para presentar un informe. ¿Con qué fin lo hace?",
+    "opciones": [
+      "A. Para que el Congreso ejerza el control político sobre el gobierno.",
+      "B. Para que el Congreso reforme la Constitución.",
+      "C. Para que el Congreso administre la justicia en un caso particular."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "Una de las funciones de la Rama Legislativa (Congreso) es el control político sobre el gobierno. Presentar informes es parte de la rendición de cuentas del Ejecutivo al Legislativo."
+  },
+  {
+    "pregunta": "¿Qué documento legal compila las normas de carrera administrativa y la organización de entidades públicas, de acuerdo con la información?",
+    "opciones": [
+      "A. Ley 909 de 2004.",
+      "B. Decreto 1083 de 2015.",
+      "C. Constitución Política de Colombia de 1991."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El Decreto 1083 de 2015 es un decreto único que compila las normas vigentes en materia de la función pública y la carrera administrativa."
+  },
+  {
+    "pregunta": "La Rama Judicial está compuesta, entre otros, por la Fiscalía General de la Nación. ¿Qué función cumple esta entidad en el marco de la justicia?",
+    "opciones": [
+      "A. Crear nuevas leyes penales.",
+      "B. Investigar y acusar a quienes se presuma que han cometido un delito.",
+      "C. Administrar los recursos financieros de la Rama Judicial."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Fiscalía es el ente encargado de la investigación de los delitos y de acusar a los presuntos responsables ante los jueces y tribunales."
+  },
+  {
+    "pregunta": "La Subdirección Administrativa y Financiera tiene la responsabilidad de la gestión administrativa, financiera y de contratación. ¿Cuál de las siguientes funciones se enmarca en esta dependencia?",
+    "opciones": [
+      "A. Promover programas de inclusión laboral para personas con discapacidad.",
+      "B. La gestión de las bases de datos para el soporte técnico.",
+      "C. Negociar la reforma pensional con los sindicatos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La gestión de bases de datos es una función técnica que hace parte del soporte administrativo y tecnológico de la Subdirección Administrativa y Financiera."
+  },
+  {
+    "pregunta": "El soporte a la infraestructura tecnológica asegura la continuidad de los servicios básicos del Ministerio. ¿Cuál de las siguientes situaciones demuestra un incumplimiento de este objetivo?",
+    "opciones": [
+      "A. La página web del Ministerio se cae por falta de mantenimiento del Data Center, impidiendo que los ciudadanos accedan a servicios en línea.",
+      "B. Se aprueba una nueva ley que afecta las funciones del Ministerio.",
+      "C. El Ministerio lanza un nuevo programa de empleo juvenil."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La caída de los servicios en línea por falta de soporte tecnológico es un ejemplo directo de la falta de continuidad en los servicios, lo cual es una responsabilidad del soporte a la infraestructura."
+  },
+  {
+    "pregunta": "Un Profesional Especializado está realizando la interventoría a un contrato de desarrollo de software. Si el contratista entrega un producto que no cumple con los requisitos técnicos, ¿cómo afecta esto la misión del Ministerio del Trabajo?",
+    "opciones": [
+      "A. No afecta la misión, ya que la interventoría es solo una función administrativa.",
+      "B. Afecta directamente la misión, pues la tecnología es fundamental para la ejecución de políticas públicas y servicios a los ciudadanos.",
+      "C. Afecta solo a la Rama Judicial, ya que el conflicto debe resolverse en los tribunales."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Aunque la interventoría es una función administrativa, su correcta ejecución es crucial para el cumplimiento de la misión. Un software defectuoso puede impedir la ejecución de políticas o la prestación de servicios a los ciudadanos."
+  }
+]
