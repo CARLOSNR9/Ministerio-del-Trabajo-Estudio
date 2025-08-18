@@ -1,37 +1,55 @@
 [
-    {
-        "pregunta": "¿Qué tipo de base de datos es ideal para datos estructurados que requieren alta consistencia?",
-        "opciones": ["A. No Relacionales (NoSQL)", "B. Jerárquicas", "C. Relacionales (SQL)"],
-        "respuestaCorrecta": "C",
-        "explicacion": "Las bases de datos relacionales son la opción ideal para datos estructurados debido a su modelo de tablas y la alta consistencia que ofrecen a través del lenguaje SQL."
-    },
-    {
-        "pregunta": "¿Cuál de los siguientes no es un componente fundamental de una base de datos?",
-        "opciones": ["A. Hardware", "B. Usuarios", "C. Lenguaje de programación"],
-        "respuestaCorrecta": "C",
-        "explicacion": "Aunque la programación puede interactuar con una base de datos, los componentes fundamentales son el hardware, el software (DBMS), los datos, el lenguaje de acceso y los usuarios. El lenguaje de programación no es un componente esencial de la base de datos en sí."
-    },
-    {
-        "pregunta": "¿Cuál es la función principal de la 'gestión' en el contexto de las bases de datos?",
-        "opciones": ["A. Planificación del diseño de la base de datos", "B. Tareas diarias como la optimización del rendimiento", "C. Instalar el software (DBMS)"],
-        "respuestaCorrecta": "B",
-        "explicacion": "La gestión se refiere a las tareas diarias para asegurar que la base de datos funcione eficientemente. La planificación y la instalación son parte de la administración."
-    },
-    {
-        "pregunta": "Según la normativa colombiana, ¿qué ley es la principal sobre la protección de datos personales?",
-        "opciones": ["A. Ley 1712 de 2014", "B. Ley 1581 de 2012", "C. Decreto 1078 de 2015"],
-        "respuestaCorrecta": "B",
-        "explicacion": "La Ley 1581 de 2012 es la ley colombiana que establece el régimen general de protección de datos personales."
-    },
-    {
-        "pregunta": "Un ciudadano solicita información sobre el tratamiento de sus datos personales. Al mismo tiempo, el sistema de copias de seguridad está fallando. ¿Qué acción debe priorizar el profesional?",
-        "opciones": ["A. Informar al ciudadano que la información no está disponible debido a la falla.", "B. Priorizar la corrección de la falla del sistema de copias de seguridad.", "C. Realizar una copia de seguridad manual de los datos relevantes y luego atender la solicitud."],
-        "respuestaCorrecta": "C",
-        "explicacion": "La respuesta correcta es la C. Un profesional debe demostrar capacidad para resolver un problema crítico de salvaguarda de datos sin descuidar su deber de atender las solicitudes ciudadanas, lo que se alinea con los principios de orientación al usuario y al resultado."
-    },
-
-
-    {
+  {
+    "pregunta": "¿Qué tipo de base de datos es ideal para datos estructurados que requieren alta consistencia?",
+    "opciones": [
+      "A. No Relacionales (NoSQL)",
+      "B. Jerárquicas",
+      "C. Relacionales (SQL)"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "Las bases de datos relacionales son la opción ideal para datos estructurados debido a su modelo de tablas y la alta consistencia que ofrecen a través del lenguaje SQL."
+  },
+  {
+    "pregunta": "¿Cuál de los siguientes no es un componente fundamental de una base de datos?",
+    "opciones": [
+      "A. Hardware",
+      "B. Usuarios",
+      "C. Lenguaje de programación"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "Aunque la programación puede interactuar con una base de datos, los componentes fundamentales son el hardware, el software (DBMS), los datos, el lenguaje de acceso y los usuarios. El lenguaje de programación no es un componente esencial de la base de datos en sí."
+  },
+  {
+    "pregunta": "¿Cuál es la función principal de la 'gestión' en el contexto de las bases de datos?",
+    "opciones": [
+      "A. Planificación del diseño de la base de datos",
+      "B. Tareas diarias como la optimización del rendimiento",
+      "C. Instalar el software (DBMS)"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La gestión se refiere a las tareas diarias para asegurar que la base de datos funcione eficientemente. La planificación y la instalación son parte de la administración."
+  },
+  {
+    "pregunta": "Según la normativa colombiana, ¿qué ley es la principal sobre la protección de datos personales?",
+    "opciones": [
+      "A. Ley 1712 de 2014",
+      "B. Ley 1581 de 2012",
+      "C. Decreto 1078 de 2015"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley 1581 de 2012 es la ley colombiana que establece el régimen general de protección de datos personales."
+  },
+  {
+    "pregunta": "Un ciudadano solicita información sobre el tratamiento de sus datos personales. Al mismo tiempo, el sistema de copias de seguridad está fallando. ¿Qué acción debe priorizar el profesional?",
+    "opciones": [
+      "A. Informar al ciudadano que la información no está disponible debido a la falla.",
+      "B. Priorizar la corrección de la falla del sistema de copias de seguridad.",
+      "C. Realizar una copia de seguridad manual de los datos relevantes y luego atender la solicitud."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La respuesta correcta es la C. Un profesional debe demostrar capacidad para resolver un problema crítico de salvaguarda de datos sin descuidar su deber de atender las solicitudes ciudadanas, lo que se alinea con los principios de orientación al usuario y al resultado."
+  },
+  {
     "pregunta": "En el contexto de la Subdirección Administrativa y Financiera, ¿cuál es la principal función de un sistema de gestión de bases de datos (DBMS)?",
     "opciones": [
       "A. Administrar el hardware y el cableado de red de la entidad.",
@@ -40,16 +58,6 @@
     ],
     "respuestaCorrecta": "B",
     "explicacion": "La función principal de un DBMS es permitir la gestión de las bases de datos, incluyendo la creación, modificación, consulta y administración de los datos almacenados. El empleo postulado implica administrar, gestionar y operar estos recursos."
-  },
-  {
-    "pregunta": "¿Qué tipo de base de datos se basa en el lenguaje SQL y es ideal para datos altamente estructurados?",
-    "opciones": [
-      "A. Bases de Datos No Relacionales (NoSQL).",
-      "B. Bases de Datos Jerárquicas.",
-      "C. Bases de Datos Relacionales (SQL)."
-    ],
-    "respuestaCorrecta": "C",
-    "explicacion": "Las bases de datos relacionales utilizan el lenguaje SQL y organizan los datos en tablas con relaciones predefinidas, lo que las hace adecuadas para datos estructurados como los registros de una entidad gubernamental."
   },
   {
     "pregunta": "Para garantizar la **disponibilidad** de las bases de datos del Ministerio del Trabajo, ¿qué actividad es la más relevante para el profesional?",
@@ -131,7 +139,6 @@
     "respuestaCorrecta": "B",
     "explicacion": "La formulación de un proyecto informático requiere una planificación integral que incluya aspectos técnicos (diseño de la base de datos), administrativos (presupuesto y cronograma) y legales (normatividad vigente) para asegurar su viabilidad y éxito."
   },
-
   {
     "pregunta": "Un profesional debe realizar una migración de la base de datos misional de la entidad. El proceso requiere garantizar la consistencia y la integridad referencial de la información entre la base de datos de origen y la de destino. ¿Cuál es el principal desafío que el profesional debe abordar?",
     "opciones": [
@@ -331,6 +338,176 @@
     ],
     "respuestaCorrecta": "B",
     "explicacion": "Un diccionario de datos es un metadato fundamental. Es un documento que describe la estructura y el contenido de una base de datos. Contiene información esencial para la comprensión, el mantenimiento y la gestión de la base de datos, como los nombres de las tablas, las columnas, los tipos de datos, etc. Su falta representa una omisión grave en la documentación."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio recibe un requerimiento de un juez de la República para acceder a datos sensibles de una base de datos misional. La solicitud exige la entrega de un conjunto de datos anonimizados para un estudio estadístico. Sin embargo, el protocolo de la entidad solo contempla la entrega de datos directamente a la Rama Judicial con un requerimiento oficial. ¿Cuál es la acción más apropiada para el profesional, considerando la 'Gestión de Procedimientos' y el 'Compromiso con la Organización'?",
+    "opciones": [
+      "A. Entregar los datos anonimizados sin un requerimiento formal, ya que el juez es la máxima autoridad en este caso.",
+      "B. Informar al juez que el protocolo interno de la entidad no permite la entrega directa, solicitando que el requerimiento sea enviado por los canales oficiales a la Subdirección Jurídica para su validación.",
+      "C. Anonimizar los datos según la solicitud y remitirlos directamente al despacho del juez para agilizar el proceso, sin pasar por los canales regulares."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La 'Gestión de Procedimientos' exige el cumplimiento de los protocolos internos. El profesional demuestra 'Compromiso con la Organización' al seguir el conducto regular y proteger a la entidad, garantizando que el requerimiento legal se atienda a través de los canales oficiales y con la debida validación jurídica, lo que previene posibles riesgos legales y de seguridad."
+  },
+  {
+    "pregunta": "En el marco de la 'Supervisión e Interventoría de Contratos', usted detecta que un proveedor de servicios de base de datos está almacenando copias de seguridad de la base de datos misional en servidores de un tercero que no ha sido auditado ni aprobado por la entidad. Esta práctica no está explícitamente prohibida en el contrato, pero representa un riesgo de seguridad de la información. ¿Cuál es su acción inmediata más adecuada para el 'Aporte Técnico - Profesional' y la 'Orientación al Resultado'?",
+    "opciones": [
+      "A. Informar al jefe inmediato sin tomar ninguna otra acción, ya que la responsabilidad de la seguridad recae en el proveedor.",
+      "B. Solicitar formalmente la corrección del procedimiento, exigiendo que las copias se almacenen en los servidores de la entidad o en un proveedor autorizado, y documentar el hallazgo en el informe de interventoría.",
+      "C. Desconectar los servicios del proveedor de manera unilateral para evitar un incidente de seguridad, informando al proveedor y al jefe inmediato posteriormente."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'Aporte Técnico-Profesional' se evidencia al identificar el riesgo de seguridad no explícitamente detallado en el contrato. La 'Orientación al Resultado' requiere que el profesional tome medidas proactivas para corregir la situación. La acción más adecuada es documentar el hallazgo y solicitar formalmente la corrección, utilizando los mecanismos contractuales para mitigar el riesgo de manera efectiva y profesional, en lugar de tomar una acción drástica que podría tener consecuencias legales."
+  },
+  {
+    "pregunta": "El Ministerio del Trabajo ha implementado un nuevo 'Sistema de Información Institucional' para la gestión de trámites. A pocos días de la puesta en producción, la base de datos experimenta un cuello de botella de rendimiento que afecta la 'Orientación al Usuario y el Ciudadano'. La causa es un conjunto de consultas ('queries') mal optimizadas. Para solucionar el problema de manera oportuna, ¿qué estrategia técnica es la más efectiva para aplicar?",
+    "opciones": [
+      "A. Escalar horizontalmente el servidor de base de datos, agregando más máquinas para distribuir la carga.",
+      "B. Escalar verticalmente el servidor de base de datos, aumentando la memoria RAM y la capacidad de procesamiento.",
+      "C. Analizar y reescribir las consultas SQL problemáticas, creando índices adecuados para acelerar las operaciones y así resolver el problema de raíz."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "A nivel difícil, la solución no es solo de hardware. Aunque escalar (A o B) podría ofrecer una solución temporal, el problema de fondo es la ineficiencia de las consultas. Analizar y reescribir las consultas (Query Tuning) es la solución más técnica y profesional que ataca la causa raíz del problema de rendimiento y garantiza una 'Orientación al Usuario y el Ciudadano' efectiva y sostenible a largo plazo."
+  },
+  {
+    "pregunta": "Se le asigna la tarea de implementar una solución de 'alta disponibilidad' para la base de datos principal de la entidad, con el objetivo de minimizar el tiempo de inactividad a menos de cinco minutos en caso de un fallo catastrófico. Su 'Aporte Técnico-Profesional' debe reflejarse en la elección de la tecnología. ¿Cuál de las siguientes es la más apropiada para cumplir con el 'RTO' (Tiempo Objetivo de Recuperación) exigente de la entidad?",
+    "opciones": [
+      "A. Configurar un servidor de réplica de respaldo que se actualice una vez al día con un proceso de 'batch' de datos.",
+      "B. Implementar una solución de 'clustering' activa-activa con replicación síncrona, que mantenga una copia idéntica de la base de datos en un segundo servidor.",
+      "C. Almacenar copias de seguridad en cinta magnética y enviarlas a un centro de almacenamiento externo."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Para un RTO de menos de cinco minutos, las soluciones de copias de seguridad o réplicas diarias (A y C) no son suficientes. El 'clustering' activo-activa con replicación síncrona es la solución más técnica y robusta para alta disponibilidad, ya que los datos se replican en tiempo real entre servidores, permitiendo una conmutación por error casi instantánea en caso de fallo."
+  },
+  {
+    "pregunta": "Un incidente de 'Seguridad de la Información' ha comprometido una tabla de la base de datos que contiene información confidencial de los empleados. La base de datos no fue encriptada. Para mitigar el daño y evitar futuros incidentes, ¿qué acción debe priorizar el profesional con 'Aporte Técnico-Profesional' y 'Aprendizaje Continuo'?",
+    "opciones": [
+      "A. Desconectar la base de datos de la red y restaurarla desde la última copia de seguridad antes del incidente, e implementar encriptación de los datos en reposo y en tránsito.",
+      "B. Denunciar al atacante ante las autoridades y esperar la resolución del caso sin tomar ninguna acción inmediata.",
+      "C. Borrar la información comprometida de la base de datos y ocultar el incidente a los funcionarios."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El 'Aporte Técnico-Profesional' se demuestra al ejecutar una respuesta de incidentes que incluye contención (desconectar la base de datos), recuperación (restaurar la copia de seguridad) y prevención (implementar la encriptación). El 'Aprendizaje Continuo' se refleja en la acción de implementar la encriptación, una medida que no se tenía pero que es vital para la protección de la información sensible y para evitar futuros incidentes."
+  },
+  {
+    "pregunta": "En un proyecto de desarrollo, el profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para la modernización de la base de datos. Se propone una nueva arquitectura basada en 'microservicios' que requiere una base de datos desacoplada para cada servicio. ¿Cuál es el principal desafío técnico que este nuevo diseño presenta y que debe incluirse en la planificación del proyecto?",
+    "opciones": [
+      "A. El costo de las licencias de software, que se duplica en cada microservicio.",
+      "B. La necesidad de implementar una estrategia de consistencia de datos distribuida, como el patrón 'saga', para gestionar transacciones que abarcan múltiples bases de datos.",
+      "C. La dificultad de encontrar desarrolladores que sepan trabajar con microservicios en el sector público."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "A diferencia de la consistencia transaccional en una base de datos monolítica, la arquitectura de microservicios introduce el desafío de la consistencia de datos distribuida. El patrón 'saga' es una solución técnica avanzada para manejar transacciones que involucran múltiples bases de datos, y su planificación es crucial para el éxito del proyecto. Esta es una consideración de alta complejidad técnica que demuestra un conocimiento profundo."
+  },
+  {
+    "pregunta": "La 'Estructura del Estado' exige que el Ministerio del Trabajo tenga un sistema de rendición de cuentas. Un funcionario de alto nivel solicita un reporte consolidado de datos de diversas bases de datos misionales. El profesional, en 'Trabajo en Equipo', debe colaborar con otras áreas para obtener la información. El principal problema es que las bases de datos utilizan diferentes tecnologías y tienen esquemas incompatibles. ¿Cuál es la estrategia técnica más efectiva para resolver este problema y producir el reporte?",
+    "opciones": [
+      "A. Exigir a las otras áreas que migren sus bases de datos a la misma tecnología que la suya para facilitar el proceso.",
+      "B. Escribir un script manual para extraer y combinar los datos de cada base de datos, resolviendo las inconsistencias de forma manual.",
+      "C. Implementar un proceso de ETL ('Extract, Transform, Load') que extraiga los datos de las diferentes fuentes, los transforme a un formato común y los cargue en un 'Data Warehouse' para el análisis y la generación de reportes."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La implementación de un proceso ETL es la solución técnica estándar y más robusta para consolidar datos de múltiples fuentes heterogéneas. Demuestra 'Trabajo en Equipo' al colaborar con otras áreas y 'Aporte Técnico-Profesional' al aplicar una metodología de 'Business Intelligence' para resolver el problema de la rendición de cuentas de forma escalable y eficiente, en lugar de soluciones manuales o poco prácticas."
+  },
+  {
+    "pregunta": "La función del cargo es 'administrar, gestionar y operar los recursos de las bases de datos'. Una de las tareas más complejas es la optimización del rendimiento de consultas en bases de datos con millones de registros. Se identifica una consulta muy lenta que realiza una búsqueda de texto. ¿Qué tecnología o técnica avanzada es la más adecuada para optimizar esta consulta?",
+    "opciones": [
+      "A. La creación de un índice b-tree tradicional en el campo de texto.",
+      "B. La instalación de un nuevo disco duro de estado sólido (SSD) en el servidor de base de datos.",
+      "C. La implementación de un motor de búsqueda de texto completo ('Full-Text Search') o un índice especializado para búsquedas de texto."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "A nivel difícil, la solución no es un índice básico o una mejora de hardware genérica. La búsqueda de texto en campos de texto extensos es notoriamente lenta con índices b-tree. La solución más técnica y profesional es la implementación de un motor de búsqueda de texto completo, que está diseñado específicamente para manejar este tipo de búsquedas de manera eficiente y escalable."
+  },
+  {
+    "pregunta": "En un entorno de 'Soporte Técnico en Redes y Telecomunicaciones', una de las bases de datos de la red LAN de la entidad se ve comprometida debido a un ataque de 'Denegación de Servicio Distribuido' (DDoS). La base de datos se vuelve inaccesible. Para solucionar el problema y prevenir futuros ataques, ¿qué acción debe tomar el profesional que demuestre 'Creatividad e Innovación'?",
+    "opciones": [
+      "A. Contactar al proveedor de internet de la entidad para que aumente el ancho de banda para absorber el ataque.",
+      "B. Implementar una solución de 'balanceo de carga' y 'filtrado de tráfico' en la infraestructura de red para detectar y bloquear el tráfico malicioso del ataque.",
+      "C. Desconectar la base de datos de la red, ya que no hay nada más que se pueda hacer."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Una respuesta innovadora y técnica a un ataque DDoS no es solo aumentar el ancho de banda, sino implementar soluciones de balanceo de carga y filtrado de tráfico que distribuyan las solicitudes legítimas y bloqueen las maliciosas. Esto protege la base de datos a nivel de red y demuestra proactividad y conocimiento técnico avanzado en un entorno de 'Soporte Técnico en Redes'."
+  },
+  {
+    "pregunta": "El profesional debe aplicar 'Instrumentación de Decisiones' para la adquisición de un sistema de bases de datos para un nuevo 'Sistema de Información Institucional'. La decisión debe basarse en la 'Orientación a Resultados' y en la escalabilidad a largo plazo. ¿Qué métrica es la más importante para la toma de decisiones?",
+    "opciones": [
+      "A. El costo de las licencias de software y el hardware inicial.",
+      "B. El 'TCO' (Costo Total de Propiedad), que incluye costos de licenciamiento, hardware, mantenimiento, capacitación y costos operativos a lo largo del tiempo.",
+      "C. El número de bases de datos similares que otras entidades públicas han implementado."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Una decisión de compra basada en 'Orientación a Resultados' y en una perspectiva de largo plazo debe considerar el Costo Total de Propiedad (TCO), no solo el costo inicial. El TCO es una métrica avanzada que incluye todos los costos asociados a la adquisición, implementación y operación del sistema durante su ciclo de vida útil, lo que demuestra una gestión financiera y técnica estratégica."
+  },
+  {
+    "pregunta": "En el contexto de la 'Gestión de Procedimientos', usted debe diseñar un protocolo para la restauración de las bases de datos en caso de un desastre. ¿Qué elemento de la 'Seguridad de la Información' es fundamental incluir en este protocolo para garantizar la 'Integridad' de los datos recuperados?",
+    "opciones": [
+      "A. Una lista de contactos de emergencia para notificar a los funcionarios sobre el desastre.",
+      "B. Un paso que valide que los datos restaurados son idénticos a los de la última copia de seguridad a través de la comparación de 'checksums' o 'hashes' de los archivos.",
+      "C. La ubicación física de la sala de servidores para que el personal pueda acceder a los servidores."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Para garantizar la 'Integridad' de los datos después de una restauración, el protocolo debe incluir un paso de validación. La comparación de 'checksums' o 'hashes' es una técnica de seguridad avanzada que verifica que los archivos de la base de datos no fueron alterados durante el proceso de respaldo y recuperación, lo que es crucial para la confiabilidad de la información."
+  },
+  {
+    "pregunta": "El profesional, en su rol de 'Trabajo en Equipo', debe colaborar con el área de seguridad para fortalecer la protección de las bases de datos. Se ha identificado que las contraseñas de los usuarios no cumplen con las políticas de complejidad. ¿Qué solución técnica, que demuestre 'Comunicación Efectiva', es la más apropiada para resolver este problema?",
+    "opciones": [
+      "A. Obligar a todos los usuarios a cambiar sus contraseñas inmediatamente, sin previo aviso.",
+      "B. Implementar una política de contraseñas con un 'hash' más fuerte y un proceso de expiración regular, y comunicar a los usuarios la nueva política y las razones de seguridad detrás de ella.",
+      "C. Eliminar las cuentas de los usuarios que no cumplan con la política y exigirles que las creen de nuevo."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La 'Comunicación Efectiva' es crucial para el cambio de políticas. La solución técnica más adecuada implica el uso de 'hashes' más fuertes para almacenar contraseñas de forma segura y establecer una política de expiración. La comunicación a los usuarios sobre los cambios y la justificación de seguridad detrás de ellos es un paso fundamental para el éxito de la implementación."
+  },
+  {
+    "pregunta": "La 'Orientación a Resultados' exige que el profesional minimice las interrupciones en el servicio de bases de datos. En un sistema que maneja un alto volumen de transacciones de lectura y escritura, se observa una degradación del rendimiento. Para mitigar esta situación de forma proactiva, ¿qué estrategia de bases de datos es la más adecuada para implementar?",
+    "opciones": [
+      "A. Implementar 'replicación' de la base de datos para distribuir la carga de lectura en servidores dedicados ('read replicas').",
+      "B. Realizar un 'backup' completo de la base de datos durante el horario laboral de mayor tráfico.",
+      "C. Reemplazar todos los servidores por hardware más potente."
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "A nivel difícil, la solución no es solo de hardware (C) y no debe impactar la operación (B). La replicación para cargas de lectura ('read replicas') es una estrategia de rendimiento avanzada que permite separar las operaciones de lectura de las de escritura, distribuyendo la carga y mejorando el rendimiento general de un sistema con alto tráfico."
+  },
+  {
+    "pregunta": "El profesional debe realizar un 'Análisis Forense' en una base de datos después de un incidente de seguridad. Se sospecha que un empleado interno extrajo datos confidenciales. ¿Qué herramienta o técnica es la más adecuada para reconstruir la secuencia de eventos y determinar qué ocurrió?",
+    "opciones": [
+      "A. Utilizar el historial de búsquedas de internet del empleado en su computador.",
+      "B. Analizar los 'logs' de transacciones de la base de datos, los registros de auditoría y los 'logs' del sistema operativo para identificar las consultas ejecutadas y las conexiones establecidas por el empleado.",
+      "C. Interrogar a los compañeros de trabajo del empleado para obtener información."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El análisis forense digital en bases de datos se basa en el examen de los registros de la actividad del sistema. Analizar los 'logs' de transacciones, los registros de auditoría de seguridad y los 'logs' del sistema operativo es la forma más técnica y objetiva de reconstruir la línea de tiempo de un incidente y determinar las acciones tomadas por un usuario."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio, en su función de 'administrar, gestionar y operar' las bases de datos de 'áreas misionales', debe aplicar un plan de mejora continua. Se identifica una brecha en la 'disponibilidad' de los datos. Para corregir esta situación, ¿qué estrategia técnica es la más efectiva para implementar, considerando un 'Aprendizaje Continuo'?",
+    "opciones": [
+      "A. Delegar la responsabilidad de la base de datos a un equipo de contratistas externos.",
+      "B. Realizar simulacros de recuperación de desastres periódicamente, midiendo el 'RTO' y el 'RPO', y capacitando al equipo en los procedimientos de restauración.",
+      "C. Comprar una nueva base de datos y un servidor más rápido."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La mejora continua de la disponibilidad no se logra solo con nuevas tecnologías, sino con la mejora de los procesos. Realizar simulacros de recuperación de desastres periódicos es una práctica avanzada que permite al profesional medir la efectividad de sus procedimientos, identificar debilidades y capacitar al equipo, lo que demuestra un 'Aprendizaje Continuo' y una gestión proactiva."
+  },
+  {
+    "pregunta": "El Ministerio del Trabajo está implementando un sistema de 'Big Data' para analizar las tendencias de empleo. El profesional debe seleccionar una tecnología de base de datos para almacenar y procesar grandes volúmenes de datos no estructurados. ¿Cuál de los siguientes modelos de base de datos es el más apropiado para este proyecto?",
+    "opciones": [
+      "A. Bases de datos relacionales (SQL).",
+      "B. Bases de datos de documentos o de grafos (NoSQL).",
+      "C. Bases de datos jerárquicas."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "Las bases de datos NoSQL, como las bases de datos de documentos (MongoDB) o de grafos (Neo4j), están diseñadas para manejar grandes volúmenes de datos no estructurados o semiestructurados, lo que las hace ideales para proyectos de 'Big Data'. Su flexibilidad de esquema y su capacidad para escalar horizontalmente las hacen más apropiadas que las bases de datos relacionales para este tipo de escenarios."
+  },
+  {
+    "pregunta": "En el marco de la 'Supervisión e Interventoría de Contratos' de servicios informáticos, el profesional debe verificar que el proveedor cumpla con los estándares de 'Tecnologías de la Información y Comunicaciones (TIC)' del Ministerio. ¿Cuál de los siguientes aspectos técnicos es el más crítico para evaluar en una base de datos?",
+    "opciones": [
+      "A. La marca del servidor y el tipo de sistema operativo que utiliza.",
+      "B. El diseño del esquema de la base de datos, la normalización de las tablas y la integridad de los datos.",
+      "C. El color del gabinete del servidor y la temperatura de la sala."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El diseño del esquema de la base de datos, la normalización y la integridad de los datos son aspectos técnicos fundamentales para la salud y la sostenibilidad de un sistema de información. Evaluar estos aspectos garantiza que la base de datos no solo funcione, sino que cumpla con los estándares técnicos más altos y proporcione una base sólida para el desarrollo futuro, lo que es un hallazgo crítico en una interventoría."
   },
 
   {
@@ -713,7 +890,6 @@
     "respuestaCorrecta": "B",
     "explicacion": "Para identificar al responsable de una modificación no autorizada, la 'auditoría de accesos y transacciones' es la medida de seguridad más importante. Esta funcionalidad de la base de datos crea un registro inmutable de las operaciones realizadas, lo que es esencial para la 'investigación forense' y la rendición de cuentas en un entorno de servicio público."
   },
-
   {
     "pregunta": "Un profesional del Ministerio detecta una alta latencia en la base de datos de atención al ciudadano. El equipo de desarrollo ha implementado una nueva característica que genera múltiples consultas de actualización ('UPDATE') en una misma transacción. Para mejorar el rendimiento, el profesional propone utilizar el concepto de 'ACID' de las bases de datos. ¿Cuál es el componente de 'ACID' que el profesional debe priorizar para resolver el problema de latencia?",
     "opciones": [
@@ -903,287 +1079,5 @@
     ],
     "respuestaCorrecta": "B",
     "explicacion": "La 'Orientación al Usuario y el Ciudadano' exige un procedimiento transparente. El profesional debe rectificar los datos en la base de datos y notificar al ciudadano, lo que cumple con el derecho de rectificación y demuestra 'compromiso con el usuario' y 'transparencia' en el tratamiento de los datos personales."
-  },
-  {
-    "pregunta": "El profesional debe 'administrar, gestionar y operar' las bases de datos de las áreas misionales. Se ha observado que el rendimiento de la base de datos está degradado debido a un alto volumen de transacciones de lectura. ¿Qué estrategia de bases de datos es la más adecuada para escalar el sistema de manera horizontal y mejorar el rendimiento?",
-    "opciones": [
-      "A. La implementación de un sistema de 'master-slave' donde las lecturas se distribuyan entre los 'slaves' y las escrituras se mantengan en el 'master'.",
-      "B. La implementación de un sistema de 'sharding' para distribuir las transacciones entre varios servidores.",
-      "C. La implementación de una base de datos de 'columnas' para que las transacciones sean más rápidas."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La implementación de un sistema de 'master-slave' o de 'lectura/escritura' es una estrategia de escalabilidad horizontal que permite distribuir las transacciones de lectura entre varios servidores, lo que reduce la carga en el servidor principal y mejora el rendimiento general del sistema. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "En un incidente de seguridad, una base de datos de una aplicación web ha sido comprometida a través de una 'inyección SQL'. Para prevenir futuros ataques, el profesional debe implementar un 'firewall de aplicación web' (WAF). ¿Cuál es la principal función del 'WAF' en este caso?",
-    "opciones": [
-      "A. Analizar el tráfico de la red para detectar los ataques de 'inyección SQL' y bloquear las peticiones maliciosas antes de que lleguen a la aplicación y a la base de datos.",
-      "B. Encriptar los datos en la base de datos para que no puedan ser leídos por los atacantes.",
-      "C. Analizar el 'logs' del servidor web para detectar los ataques."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Un 'WAF' es una medida de seguridad que protege las aplicaciones web de los ataques. Su principal función es analizar el tráfico de la red y detectar las peticiones maliciosas, como las de 'inyección SQL', para bloquearlas antes de que lleguen a la aplicación y a la base de datos. Esta es una medida de 'Seguridad de la Información' avanzada y proactiva."
-  },
-  {
-    "pregunta": "El profesional debe 'Dar soporte a la infraestructura de servidores y sistemas de almacenamiento SAN del Ministerio'. Se ha detectado un problema de rendimiento en el servidor de la base de datos. Para diagnosticar el problema de manera efectiva, el profesional debe: ",
-    "opciones": [
-      "A. Llamar a la 'mesa de ayuda' para que le ayuden a resolver el problema.",
-      "B. Analizar los contadores de rendimiento de la base de datos, como el 'hit ratio' del 'cache' de datos y el 'cache' de sentencias, para identificar si el problema está en la memoria o en el disco.",
-      "C. Desconectar el servidor y restaurarlo desde una copia de seguridad."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "Para diagnosticar un problema de rendimiento en una base de datos, el profesional debe utilizar métricas y contadores de rendimiento. Analizar el 'hit ratio' del 'cache' de datos y el 'cache' de sentencias es una práctica técnica avanzada que permite identificar si el problema está en la memoria, en el disco o en la optimización de las consultas. Esta es una práctica de 'Análisis de Datos' y 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "En el marco de la 'Supervisión e Interventoría de Contratos', el profesional debe validar que el proveedor cumpla con el 'Acuerdo de Nivel de Servicio' (SLA) en cuanto a la 'integridad' de los datos. ¿Qué métrica es la más importante para evaluar el cumplimiento del 'SLA'?",
-    "opciones": [
-      "A. La latencia de la base de datos y el tiempo de respuesta de las consultas.",
-      "B. La consistencia de los datos entre los servidores de réplica y el servidor principal, y la ausencia de anomalías o errores en la base de datos.",
-      "C. El número de 'backups' que se han realizado en el último mes."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'integridad' de los datos es la consistencia y la ausencia de errores o anomalías. Para validar el cumplimiento de la 'integridad' en un 'SLA', el profesional debe solicitar métricas que demuestren la consistencia de los datos y la ausencia de errores en la base de datos. Esta es una evaluación de alta complejidad técnica que demuestra 'Aporte Técnico-Profesional' y 'Gestión de Procedimientos'."
-  },
-  {
-    "pregunta": "El profesional, en su rol de 'Orientación al Resultado', debe participar en el diseño de un nuevo 'Sistema de Información Institucional' para el Ministerio del Trabajo. El sistema debe gestionar el 'historial de empleo' de los ciudadanos. ¿Qué modelo de base de datos es el más adecuado para gestionar la 'trazabilidad' de los cambios en el historial de empleo?",
-    "opciones": [
-      "A. Un modelo relacional con una tabla de historial que registre los cambios en cada registro, incluyendo la fecha, la hora y el tipo de operación realizada.",
-      "B. Un modelo de base de datos de documentos para almacenar cada registro de empleo como un documento JSON.",
-      "C. Un modelo de base de datos de clave-valor para almacenar cada registro de empleo."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "El modelo relacional, con una tabla de historial, es el modelo más adecuado para gestionar la 'trazabilidad' de los cambios. Permite registrar cada modificación en un registro separado, lo que garantiza la 'inalterabilidad' del historial y el cumplimiento de la normatividad de 'trazabilidad' en el sector público."
-  },
-  {
-    "pregunta": "En un entorno de 'Aprendizaje Continuo', el profesional se enfrenta al reto de optimizar un 'procedimiento almacenado' que se ha vuelto lento debido al crecimiento de los datos. ¿Qué técnica de optimización es la más avanzada para aplicar?",
-    "opciones": [
-      "A. La adición de más memoria RAM al servidor de la base de datos.",
-      "B. La reescritura del procedimiento almacenado para que utilice 'índices' de manera más eficiente, y que evite 'joins' innecesarios o subconsultas costosas.",
-      "C. La partición de la base de datos para distribuir la carga entre varios servidores."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La optimización de un 'procedimiento almacenado' es una tarea técnica que requiere un conocimiento profundo de SQL. La reescritura del código para que utilice 'índices' de manera más eficiente, evite 'joins' innecesarios y subconsultas costosas es la técnica de optimización más avanzada que demuestra 'Aprendizaje Continuo' y 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "El profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para un nuevo sistema de trámites. El plan debe incluir una estrategia de 'alta disponibilidad'. ¿Cuál de las siguientes estrategias de 'alta disponibilidad' es la más adecuada para un sistema transaccional con alto volumen de operaciones de escritura?",
-    "opciones": [
-      "A. La implementación de un sistema de 'clustering' activa-pasiva que permite que el servidor de reserva tome el control si el servidor principal falla.",
-      "B. La implementación de un sistema de 'clustering' activa-activa que permite que los servidores procesen las transacciones de escritura de manera concurrente, lo que aumenta el rendimiento.",
-      "C. La implementación de un sistema de 'master-slave' donde las escrituras se distribuyan entre los 'slaves' y las lecturas se mantengan en el 'master'."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Para un sistema transaccional con alto volumen de operaciones de escritura, la estrategia más adecuada es un 'clustering' activa-pasiva. Esto permite que el servidor principal maneje las operaciones de escritura y que el servidor de reserva esté listo para tomar el control si el principal falla, lo que minimiza el riesgo de inconsistencia de los datos y el tiempo de inactividad."
-  },
-  {
-    "pregunta": "En un entorno de 'Tecnologías de la Información y Comunicaciones TICS' del Ministerio, el profesional debe 'administrar, gestionar y operar' las bases de datos. Se ha observado que el rendimiento de una consulta de un reporte crítico es muy lento. El profesional debe optimizar la consulta. ¿Qué técnica de optimización es la más adecuada para utilizar?",
-    "opciones": [
-      "A. La reescritura de la consulta para que utilice 'índices' de manera más eficiente, y que evite 'joins' innecesarios o subconsultas costosas.",
-      "B. La adición de más memoria RAM al servidor de la base de datos.",
-      "C. La partición de la base de datos para distribuir la carga entre varios servidores."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La reescritura de la consulta es la técnica de optimización más adecuada. Permite al profesional mejorar el rendimiento de la consulta sin tener que invertir en hardware o en un nuevo diseño de la base de datos. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "El profesional debe 'Dar soporte a la infraestructura de servidores y sistemas de almacenamiento SAN del Ministerio'. Se ha detectado un problema de rendimiento en el servidor de la base de datos. Para diagnosticar el problema de manera efectiva, ¿qué herramienta o técnica es la más adecuada para utilizar?",
-    "opciones": [
-      "A. La revisión de los 'logs' del sistema operativo y los 'logs' de la base de datos para identificar los cuellos de botella y los errores de configuración.",
-      "B. La compra de un nuevo servidor para que el problema no se repita.",
-      "C. La adición de más memoria RAM al servidor."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La revisión de los 'logs' es la forma más profesional y efectiva de diagnosticar problemas de rendimiento. Permite al profesional identificar la causa raíz del problema y tomar decisiones informadas sobre cómo resolverlo, en lugar de invertir en hardware sin un análisis previo."
-  },
-  {
-    "pregunta": "En el marco de la 'Seguridad de la Información', el profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para un nuevo sistema de trámites. El plan debe incluir una estrategia de 'autenticación' y 'autorización' de los usuarios. ¿Qué técnica es la más adecuada para la 'autenticación' de los usuarios?",
-    "opciones": [
-      "A. La autenticación con un usuario y una contraseña que se guarden en el código de la aplicación.",
-      "B. La autenticación con un 'token' de acceso que se genere en el servidor y que expire después de un tiempo, lo que evita que las credenciales se almacenen en el cliente.",
-      "C. La autenticación con un usuario y una contraseña que se guarden en el navegador del usuario."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La autenticación con 'tokens' de acceso es una técnica de seguridad moderna y robusta. Al generar un 'token' en el servidor, las credenciales del usuario no se exponen al cliente, lo que minimiza el riesgo de que sean robadas. Esta es una práctica de 'Seguridad de la Información' que demuestra 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio, en su rol de 'Orientación al Usuario y el Ciudadano', debe garantizar que los datos personales de los ciudadanos se traten de manera adecuada. Un ciudadano solicita la rectificación de sus datos personales. ¿Cuál es el procedimiento técnico más apropiado para el profesional?",
-    "opciones": [
-      "A. Actualizar el registro de la base de datos sin notificar al ciudadano sobre la rectificación.",
-      "B. Rectificar los datos en la base de datos y notificar al ciudadano sobre la rectificación, lo que demuestra 'transparencia' y 'compromiso con el ciudadano'.",
-      "C. Eliminar el registro de la base de datos para evitar que los datos personales se usen indebidamente."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Orientación al Usuario y el Ciudadano' exige un procedimiento transparente. El profesional debe rectificar los datos en la base de datos y notificar al ciudadano, lo que cumple con el derecho de rectificación y demuestra 'compromiso con el usuario' y 'transparencia' en el tratamiento de los datos personales."
-  },
-  {
-    "pregunta": "El profesional debe 'administrar, gestionar y operar' las bases de datos de las áreas misionales. Se ha observado que el rendimiento de la base de datos está degradado debido a un alto volumen de transacciones de lectura. ¿Qué estrategia de bases de datos es la más adecuada para escalar el sistema de manera horizontal y mejorar el rendimiento?",
-    "opciones": [
-      "A. La implementación de un sistema de 'master-slave' donde las lecturas se distribuyan entre los 'slaves' y las escrituras se mantengan en el 'master'.",
-      "B. La implementación de un sistema de 'sharding' para distribuir las transacciones entre varios servidores.",
-      "C. La implementación de una base de datos de 'columnas' para que las transacciones sean más rápidas."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La implementación de un sistema de 'master-slave' o de 'lectura/escritura' es una estrategia de escalabilidad horizontal que permite distribuir las transacciones de lectura entre varios servidores, lo que reduce la carga en el servidor principal y mejora el rendimiento general del sistema. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "En un incidente de seguridad, una base de datos de una aplicación web ha sido comprometida a través de una 'inyección SQL'. Para prevenir futuros ataques, el profesional debe implementar un 'firewall de aplicación web' (WAF). ¿Cuál es la principal función del 'WAF' en este caso?",
-    "opciones": [
-      "A. Analizar el tráfico de la red para detectar los ataques de 'inyección SQL' y bloquear las peticiones maliciosas antes de que lleguen a la aplicación y a la base de datos.",
-      "B. Encriptar los datos en la base de datos para que no puedan ser leídos por los atacantes.",
-      "C. Analizar el 'logs' del servidor web para detectar los ataques."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Un 'WAF' es una medida de seguridad que protege las aplicaciones web de los ataques. Su principal función es analizar el tráfico de la red y detectar las peticiones maliciosas, como las de 'inyección SQL', para bloquearlas antes de que lleguen a la aplicación y a la base de datos. Esta es una medida de 'Seguridad de la Información' avanzada y proactiva."
-  },
-  {
-    "pregunta": "El profesional debe 'Dar soporte a la infraestructura de servidores y sistemas de almacenamiento SAN del Ministerio'. Se ha detectado un problema de rendimiento en el servidor de la base de datos. Para diagnosticar el problema de manera efectiva, ¿qué herramienta o técnica es la más adecuada para utilizar?",
-    "opciones": [
-      "A. La revisión de los 'logs' del sistema operativo y los 'logs' de la base de datos para identificar los cuellos de botella y los errores de configuración.",
-      "B. La compra de un nuevo servidor para que el problema no se repita.",
-      "C. La adición de más memoria RAM al servidor."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La revisión de los 'logs' es la forma más profesional y efectiva de diagnosticar problemas de rendimiento. Permite al profesional identificar la causa raíz del problema y tomar decisiones informadas sobre cómo resolverlo, en lugar de invertir en hardware sin un análisis previo."
-  },
-  {
-    "pregunta": "En el marco de la 'Seguridad de la Información', el profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para un nuevo sistema de trámites. El plan debe incluir una estrategia de 'autenticación' y 'autorización' de los usuarios. ¿Qué técnica es la más adecuada para la 'autenticación' de los usuarios?",
-    "opciones": [
-      "A. La autenticación con un usuario y una contraseña que se guarden en el código de la aplicación.",
-      "B. La autenticación con un 'token' de acceso que se genere en el servidor y que expire después de un tiempo, lo que evita que las credenciales se almacenen en el cliente.",
-      "C. La autenticación con un usuario y una contraseña que se guarden en el navegador del usuario."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La autenticación con 'tokens' de acceso es una técnica de seguridad moderna y robusta. Al generar un 'token' en el servidor, las credenciales del usuario no se exponen al cliente, lo que minimiza el riesgo de que sean robadas. Esta es una práctica de 'Seguridad de la Información' que demuestra 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio, en su rol de 'Orientación al Usuario y el Ciudadano', debe garantizar que los datos personales de los ciudadanos se traten de manera adecuada. Un ciudadano solicita la rectificación de sus datos personales. ¿Cuál es el procedimiento técnico más apropiado para el profesional?",
-    "opciones": [
-      "A. Actualizar el registro de la base de datos sin notificar al ciudadano sobre la rectificación.",
-      "B. Rectificar los datos en la base de datos y notificar al ciudadano sobre la rectificación, lo que demuestra 'transparencia' y 'compromiso con el ciudadano'.",
-      "C. Eliminar el registro de la base de datos para evitar que los datos personales se usen indebidamente."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Orientación al Usuario y el Ciudadano' exige un procedimiento transparente. El profesional debe rectificar los datos en la base de datos y notificar al ciudadano, lo que cumple con el derecho de rectificación y demuestra 'compromiso con el usuario' y 'transparencia' en el tratamiento de los datos personales."
-  },
-  {
-    "pregunta": "El profesional debe 'administrar, gestionar y operar' las bases de datos de las áreas misionales. Se ha observado que el rendimiento de la base de datos está degradado debido a un alto volumen de transacciones de lectura. ¿Qué estrategia de bases de datos es la más adecuada para escalar el sistema de manera horizontal y mejorar el rendimiento?",
-    "opciones": [
-      "A. La implementación de un sistema de 'master-slave' donde las lecturas se distribuyan entre los 'slaves' y las escrituras se mantengan en el 'master'.",
-      "B. La implementación de un sistema de 'sharding' para distribuir las transacciones entre varios servidores.",
-      "C. La implementación de una base de datos de 'columnas' para que las transacciones sean más rápidas."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La implementación de un sistema de 'master-slave' o de 'lectura/escritura' es una estrategia de escalabilidad horizontal que permite distribuir las transacciones de lectura entre varios servidores, lo que reduce la carga en el servidor principal y mejora el rendimiento general del sistema. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "En un incidente de seguridad, una base de datos de una aplicación web ha sido comprometida a través de una 'inyección SQL'. Para prevenir futuros ataques, el profesional debe implementar un 'firewall de aplicación web' (WAF). ¿Cuál es la principal función del 'WAF' en este caso?",
-    "opciones": [
-      "A. Analizar el tráfico de la red para detectar los ataques de 'inyección SQL' y bloquear las peticiones maliciosas antes de que lleguen a la aplicación y a la base de datos.",
-      "B. Encriptar los datos en la base de datos para que no puedan ser leídos por los atacantes.",
-      "C. Analizar el 'logs' del servidor web para detectar los ataques."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Un 'WAF' es una medida de seguridad que protege las aplicaciones web de los ataques. Su principal función es analizar el tráfico de la red y detectar las peticiones maliciosas, como las de 'inyección SQL', para bloquearlas antes de que lleguen a la aplicación y a la base de datos. Esta es una medida de 'Seguridad de la Información' avanzada y proactiva."
-  },
-  {
-    "pregunta": "El profesional debe 'Dar soporte a la infraestructura de servidores y sistemas de almacenamiento SAN del Ministerio'. Se ha detectado un problema de rendimiento en el servidor de la base de datos. Para diagnosticar el problema de manera efectiva, ¿qué herramienta o técnica es la más adecuada para utilizar?",
-    "opciones": [
-      "A. La revisión de los 'logs' del sistema operativo y los 'logs' de la base de datos para identificar los cuellos de botella y los errores de configuración.",
-      "B. La compra de un nuevo servidor para que el problema no se repita.",
-      "C. La adición de más memoria RAM al servidor."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La revisión de los 'logs' es la forma más profesional y efectiva de diagnosticar problemas de rendimiento. Permite al profesional identificar la causa raíz del problema y tomar decisiones informadas sobre cómo resolverlo, en lugar de invertir en hardware sin un análisis previo."
-  },
-  {
-    "pregunta": "En el marco de la 'Seguridad de la Información', el profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para un nuevo sistema de trámites. El plan debe incluir una estrategia de 'autenticación' y 'autorización' de los usuarios. ¿Qué técnica es la más adecuada para la 'autenticación' de los usuarios?",
-    "opciones": [
-      "A. La autenticación con un usuario y una contraseña que se guarden en el código de la aplicación.",
-      "B. La autenticación con un 'token' de acceso que se genere en el servidor y que expire después de un tiempo, lo que evita que las credenciales se almacenen en el cliente.",
-      "C. La autenticación con un usuario y una contraseña que se guarden en el navegador del usuario."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La autenticación con 'tokens' de acceso es una técnica de seguridad moderna y robusta. Al generar un 'token' en el servidor, las credenciales del usuario no se exponen al cliente, lo que minimiza el riesgo de que sean robadas. Esta es una práctica de 'Seguridad de la Información' que demuestra 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio, en su rol de 'Orientación al Usuario y el Ciudadano', debe garantizar que los datos personales de los ciudadanos se traten de manera adecuada. Un ciudadano solicita la rectificación de sus datos personales. ¿Cuál es el procedimiento técnico más apropiado para el profesional?",
-    "opciones": [
-      "A. Actualizar el registro de la base de datos sin notificar al ciudadano sobre la rectificación.",
-      "B. Rectificar los datos en la base de datos y notificar al ciudadano sobre la rectificación, lo que demuestra 'transparencia' y 'compromiso con el ciudadano'.",
-      "C. Eliminar el registro de la base de datos para evitar que los datos personales se usen indebidamente."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Orientación al Usuario y el Ciudadano' exige un procedimiento transparente. El profesional debe rectificar los datos en la base de datos y notificar al ciudadano, lo que cumple con el derecho de rectificación y demuestra 'compromiso con el usuario' y 'transparencia' en el tratamiento de los datos personales."
-  },
-  {
-    "pregunta": "El profesional debe 'administrar, gestionar y operar' las bases de datos de las áreas misionales. Se ha observado que el rendimiento de la base de datos está degradado debido a un alto volumen de transacciones de lectura. ¿Qué estrategia de bases de datos es la más adecuada para escalar el sistema de manera horizontal y mejorar el rendimiento?",
-    "opciones": [
-      "A. La implementación de un sistema de 'master-slave' donde las lecturas se distribuyan entre los 'slaves' y las escrituras se mantengan en el 'master'.",
-      "B. La implementación de un sistema de 'sharding' para distribuir las transacciones entre varios servidores.",
-      "C. La implementación de una base de datos de 'columnas' para que las transacciones sean más rápidas."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La implementación de un sistema de 'master-slave' o de 'lectura/escritura' es una estrategia de escalabilidad horizontal que permite distribuir las transacciones de lectura entre varios servidores, lo que reduce la carga en el servidor principal y mejora el rendimiento general del sistema. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "En un incidente de seguridad, una base de datos de una aplicación web ha sido comprometida a través de una 'inyección SQL'. Para prevenir futuros ataques, el profesional debe implementar un 'firewall de aplicación web' (WAF). ¿Cuál es la principal función del 'WAF' en este caso?",
-    "opciones": [
-      "A. Analizar el tráfico de la red para detectar los ataques de 'inyección SQL' y bloquear las peticiones maliciosas antes de que lleguen a la aplicación y a la base de datos.",
-      "B. Encriptar los datos en la base de datos para que no puedan ser leídos por los atacantes.",
-      "C. Analizar el 'logs' del servidor web para detectar los ataques."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Un 'WAF' es una medida de seguridad que protege las aplicaciones web de los ataques. Su principal función es analizar el tráfico de la red y detectar las peticiones maliciosas, como las de 'inyección SQL', para bloquearlas antes de que lleguen a la aplicación y a la base de datos. Esta es una medida de 'Seguridad de la Información' avanzada y proactiva."
-  },
-  {
-    "pregunta": "El profesional debe 'Dar soporte a la infraestructura de servidores y sistemas de almacenamiento SAN del Ministerio'. Se ha detectado un problema de rendimiento en el servidor de la base de datos. Para diagnosticar el problema de manera efectiva, ¿qué herramienta o técnica es la más adecuada para utilizar?",
-    "opciones": [
-      "A. La revisión de los 'logs' del sistema operativo y los 'logs' de la base de datos para identificar los cuellos de botella y los errores de configuración.",
-      "B. La compra de un nuevo servidor para que el problema no se repita.",
-      "C. La adición de más memoria RAM al servidor."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La revisión de los 'logs' es la forma más profesional y efectiva de diagnosticar problemas de rendimiento. Permite al profesional identificar la causa raíz del problema y tomar decisiones informadas sobre cómo resolverlo, en lugar de invertir en hardware sin un análisis previo."
-  },
-  {
-    "pregunta": "En el marco de la 'Seguridad de la Información', el profesional debe participar en la 'Formulación de Planes, Programas y Proyectos Informáticos' para un nuevo sistema de trámites. El plan debe incluir una estrategia de 'autenticación' y 'autorización' de los usuarios. ¿Qué técnica es la más adecuada para la 'autenticación' de los usuarios?",
-    "opciones": [
-      "A. La autenticación con un usuario y una contraseña que se guarden en el código de la aplicación.",
-      "B. La autenticación con un 'token' de acceso que se genere en el servidor y que expire después de un tiempo, lo que evita que las credenciales se almacenen en el cliente.",
-      "C. La autenticación con un usuario y una contraseña que se guarden en el navegador del usuario."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La autenticación con 'tokens' de acceso es una técnica de seguridad moderna y robusta. Al generar un 'token' en el servidor, las credenciales del usuario no se exponen al cliente, lo que minimiza el riesgo de que sean robadas. Esta es una práctica de 'Seguridad de la Información' que demuestra 'Aporte Técnico-Profesional'."
-  },
-  {
-    "pregunta": "Un profesional del Ministerio, en su rol de 'Orientación al Usuario y el Ciudadano', debe garantizar que los datos personales de los ciudadanos se traten de manera adecuada. Un ciudadano solicita la rectificación de sus datos personales. ¿Cuál es el procedimiento técnico más apropiado para el profesional?",
-    "opciones": [
-      "A. Actualizar el registro de la base de datos sin notificar al ciudadano sobre la rectificación.",
-      "B. Rectificar los datos en la base de datos y notificar al ciudadano sobre la rectificación, lo que demuestra 'transparencia' y 'compromiso con el ciudadano'.",
-      "C. Eliminar el registro de la base de datos para evitar que los datos personales se usen indebidamente."
-    ],
-    "respuestaCorrecta": "B",
-    "explicacion": "La 'Orientación al Usuario y el Ciudadano' exige un procedimiento transparente. El profesional debe rectificar los datos en la base de datos y notificar al ciudadano, lo que cumple con el derecho de rectificación y demuestra 'compromiso con el usuario' y 'transparencia' en el tratamiento de los datos personales."
-  },
-  {
-    "pregunta": "El profesional debe 'administrar, gestionar y operar' las bases de datos de las áreas misionales. Se ha observado que el rendimiento de la base de datos está degradado debido a un alto volumen de transacciones de lectura. ¿Qué estrategia de bases de datos es la más adecuada para escalar el sistema de manera horizontal y mejorar el rendimiento?",
-    "opciones": [
-      "A. La implementación de un sistema de 'master-slave' donde las lecturas se distribuyan entre los 'slaves' y las escrituras se mantengan en el 'master'.",
-      "B. La implementación de un sistema de 'sharding' para distribuir las transacciones entre varios servidores.",
-      "C. La implementación de una base de datos de 'columnas' para que las transacciones sean más rápidas."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "La implementación de un sistema de 'master-slave' o de 'lectura/escritura' es una estrategia de escalabilidad horizontal que permite distribuir las transacciones de lectura entre varios servidores, lo que reduce la carga en el servidor principal y mejora el rendimiento general del sistema. Esta es una práctica de 'Aporte Técnico-Profesional' que demuestra 'Orientación a Resultados'."
-  },
-  {
-    "pregunta": "En un incidente de seguridad, una base de datos de una aplicación web ha sido comprometida a través de una 'inyección SQL'. Para prevenir futuros ataques, el profesional debe implementar un 'firewall de aplicación web' (WAF). ¿Cuál es la principal función del 'WAF' en este caso?",
-    "opciones": [
-      "A. Analizar el tráfico de la red para detectar los ataques de 'inyección SQL' y bloquear las peticiones maliciosas antes de que lleguen a la aplicación y a la base de datos.",
-      "B. Encriptar los datos en la base de datos para que no puedan ser leídos por los atacantes.",
-      "C. Analizar el 'logs' del servidor web para detectar los ataques."
-    ],
-    "respuestaCorrecta": "A",
-    "explicacion": "Un 'WAF' es una medida de seguridad que protege las aplicaciones web de los ataques. Su principal función es analizar el tráfico de la red y detectar las peticiones maliciosas, como las de 'inyección SQL', para bloquearlas antes de que lleguen a la aplicación y a la base de datos. Esta es una medida de 'Seguridad de la Información' avanzada y proactiva."
   }
-
-
 ]

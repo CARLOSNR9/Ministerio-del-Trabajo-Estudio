@@ -1,0 +1,1276 @@
+[
+    {
+        "pregunta": "¿Cuál es la rama del poder público que se encarga de ejecutar y hacer cumplir las leyes en Colombia?",
+        "opciones": ["A. Rama Legislativa", "B. Rama Ejecutiva", "C. Rama Judicial"],
+        "respuestaCorrecta": "B",
+        "explicacion": "La Rama Ejecutiva, liderada por el Presidente, se encarga de ejecutar las leyes y está conformada por los ministerios."
+    },
+    {
+        "pregunta": "¿Qué principio de la función administrativa establece que la gestión pública debe ser justa, equitativa y sin favoritismos?",
+        "opciones": ["A. Eficacia", "B. Celeridad", "C. Imparcialidad"],
+        "respuestaCorrecta": "C",
+        "explicacion": "El principio de imparcialidad implica que la administración pública debe actuar de manera objetiva y sin sesgos al tomar decisiones."
+    },
+    {
+        "pregunta": "Un ciudadano solicita una copia de un informe de gestión del Ministerio del Trabajo. ¿Qué derecho fundamental lo respalda?",
+        "opciones": ["A. Derecho de Petición", "B. Derecho al Habeas Data", "C. Acción de Tutela"],
+        "respuestaCorrecta": "A",
+        "explicacion": "El derecho de petición permite a los ciudadanos presentar solicitudes a las autoridades, como la de acceso a documentos públicos."
+    },
+    {
+        "pregunta": "Según la Constitución Política, ¿cuál es el mecanismo para la protección de los derechos fundamentales de los ciudadanos?",
+        "opciones": ["A. Derecho de Petición", "B. Habeas Data", "C. Acción de Tutela"],
+        "respuestaCorrecta": "C",
+        "explicacion": "La Acción de Tutela es un mecanismo constitucional diseñado específicamente para la protección de los derechos fundamentales cuando estos son vulnerados por una autoridad pública."
+    },
+    {
+        "pregunta": "Un aspirante a un cargo público de carrera es excluido del proceso de selección por un motivo no reglamentado. ¿Qué principio de la función pública se está vulnerando?",
+        "opciones": ["A. Celeridad", "B. Legalidad", "C. Publicidad"],
+        "respuestaCorrecta": "B",
+        "explicacion": "El principio de legalidad establece que las actuaciones de la administración pública deben estar basadas en lo que la ley permite o exige. Excluir a un aspirante sin fundamento legal violenta este principio."
+    },
+
+    {
+    "pregunta": "La Constitución Política de Colombia establece la división de los poderes públicos. ¿Cuál de las siguientes ramas se encarga de crear las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La rama Legislativa, representada por el Congreso de la República, es la encargada de crear y modificar las leyes de Colombia."
+  },
+  {
+    "pregunta": "En el marco de la función administrativa en Colombia, ¿qué principio garantiza que las actuaciones de las entidades públicas sean transparentes y puedan ser conocidas por los ciudadanos?",
+    "opciones": [
+      "A. El principio de Moralidad",
+      "B. El principio de Publicidad",
+      "C. El principio de Celeridad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de publicidad busca la transparencia en la gestión pública, asegurando que las actuaciones de la administración sean conocidas por los ciudadanos."
+  },
+  {
+    "pregunta": "Según la Constitución Política de Colombia, ¿quién es la entidad encargada de organizar los concursos de méritos para el ingreso a la carrera administrativa?",
+    "opciones": [
+      "A. El Ministerio del Trabajo",
+      "B. La Comisión Nacional del Servicio Civil (CNSC)",
+      "C. La Presidencia de la República"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Comisión Nacional del Servicio Civil (CNSC) es la entidad encargada de organizar y vigilar los concursos de méritos para la carrera administrativa en Colombia."
+  },
+  {
+    "pregunta": "Un ciudadano presenta un escrito ante el Ministerio del Trabajo para solicitar información sobre un programa. ¿Qué derecho fundamental está ejerciendo?",
+    "opciones": [
+      "A. El derecho a la igualdad",
+      "B. El derecho al habeas data",
+      "C. El derecho de petición"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El derecho de petición es un derecho fundamental que permite a toda persona presentar solicitudes respetuosas a las autoridades por motivos de interés particular o general."
+  },
+  {
+    "pregunta": "¿Qué principio de la función administrativa establece que la gestión pública debe buscar el cumplimiento de los fines del Estado de la manera más efectiva posible?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Economía",
+      "C. El principio de Imparcialidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de eficacia se centra en la capacidad de la administración para lograr los objetivos del Estado de manera oportuna y efectiva."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "¿Qué mecanismo constitucional se utiliza para la protección de los derechos fundamentales de los ciudadanos cuando estos han sido vulnerados por una autoridad pública?",
+    "opciones": [
+      "A. La acción de tutela",
+      "B. El derecho de petición",
+      "C. La acción popular"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "La acción de tutela es un mecanismo judicial diseñado para la protección inmediata de los derechos fundamentales de los ciudadanos que se encuentren amenazados o vulnerados."
+  },
+  {
+    "pregunta": "Un ciudadano solicita a la Subdirección Administrativa y Financiera una corrección de sus datos personales. ¿Qué derecho fundamental está ejerciendo el ciudadano?",
+    "opciones": [
+      "A. El derecho a la igualdad",
+      "B. El derecho de petición",
+      "C. El derecho al habeas data"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El derecho al habeas data le da a toda persona la facultad de conocer, actualizar y rectificar la información que se haya recogido sobre ella en bases de datos o archivos."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un ciudadano presenta un escrito de queja a una entidad pública. Para que el 'derecho de petición' se cumpla, ¿qué debe hacer la entidad?",
+    "opciones": [
+      "A. Archivar la petición sin darle respuesta.",
+      "B. Dar una respuesta al ciudadano en el menor tiempo posible.",
+      "C. Rechazar la petición por no ser un trámite del Ministerio."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El derecho de petición exige que las autoridades den una respuesta pronta y completa al peticionario."
+  },
+  {
+    "pregunta": "La 'Ley de Transparencia y del Derecho de Acceso a la Información Pública' (Ley 1712 de 2014) es crucial para el cargo. ¿Qué derecho fundamental se relaciona directamente con esta ley?",
+    "opciones": [
+      "A. El derecho al habeas data",
+      "B. El derecho a la información",
+      "C. El derecho a la intimidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley de Transparencia se relaciona directamente con el derecho de acceso a la información pública, un derecho fundamental que le da a los ciudadanos la facultad de conocer y solicitar la información que las entidades públicas gestionan."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio se niega a entregar información a un ciudadano argumentando que la información es confidencial. ¿Qué principio de la función pública se está vulnerando si la información no es realmente confidencial?",
+    "opciones": [
+      "A. El principio de Legalidad",
+      "B. El principio de Publicidad",
+      "C. El principio de Imparcialidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de publicidad exige que las actuaciones de la administración pública sean transparentes y que la información pública pueda ser conocida por los ciudadanos."
+  },
+  {
+    "pregunta": "¿Qué norma regula el 'Empleo Público' y la 'Carrera Administrativa' en Colombia?",
+    "opciones": [
+      "A. La Ley 100 de 1993",
+      "B. La Ley 909 de 2004",
+      "C. La Ley 1437 de 2011"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La Ley 909 de 2004 es la norma que regula el empleo público, la carrera administrativa y la gerencia pública en Colombia."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+{
+    "pregunta": "El Ministerio del Trabajo recibe un derecho de petición por parte de un ciudadano que solicita información sobre un caso confidencial de otro particular. El profesional debe garantizar la 'Orientación al Usuario y el Ciudadano' y, al mismo tiempo, proteger la 'confidencialidad' de los datos. ¿Cuál es el procedimiento técnico más apropiado para el profesional?",
+    "opciones": [
+      "A. Entregar la información solicitada sin ningún análisis, ya que es un derecho del ciudadano.",
+      "B. Informar al peticionario que la información no puede ser entregada, ya que su divulgación está prohibida por la ley, citando la ley de protección de datos personales.",
+      "C. Ocultar la información y no darle ninguna respuesta al ciudadano."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El profesional debe equilibrar el derecho de petición con la protección de datos personales. La acción más apropiada es informar al ciudadano que la información no puede ser entregada debido a la ley de protección de datos, lo que cumple con el principio de 'Publicidad' y 'Legalidad' al citar la ley aplicable y proteger la 'confidencialidad' de los datos de un tercero."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano argumentando que la solicitud no es de su área, a pesar de que está claramente relacionada con sus funciones. El ciudadano presenta una acción de tutela. ¿Qué principio de la 'Función Administrativa' y derecho constitucional está vulnerando el profesional?",
+    "opciones": [
+      "A. El principio de Moralidad y el derecho de petición.",
+      "B. El principio de Imparcialidad y el derecho de petición.",
+      "C. El principio de Eficacia y el derecho de petición."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El profesional está vulnerando el principio de 'Eficacia', que exige que la administración pública cumpla con sus fines y responsabilidades de manera efectiva y sin dilaciones. Al negarse a tramitar la solicitud, también está violando el derecho de petición del ciudadano, que exige una respuesta pronta y de fondo."
+  },
+  {
+    "pregunta": "En el marco de un concurso de méritos para el ingreso a la carrera administrativa, un aspirante es excluido del proceso de selección por un motivo no contemplado en la ley o en el reglamento del concurso. ¿Qué principio de la función pública se está vulnerando?",
+    "opciones": [
+      "A. El principio de Legalidad",
+      "B. El principio de Publicidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de legalidad establece que las actuaciones de la administración pública deben estar basadas en lo que la ley y el reglamento permiten o exigen. Excluir a un aspirante sin fundamento legal violenta este principio y la normativa del concurso de méritos."
+  },
+  {
+    "pregunta": "Un ciudadano presenta un 'derecho de petición' ante el Ministerio del Trabajo para solicitar la rectificación de sus datos personales. Para cumplir con la ley y el 'derecho al habeas data', ¿cuál es el procedimiento más apropiado para el profesional?",
+    "opciones": [
+      "A. Actualizar el registro en la base de datos sin notificar al ciudadano sobre la rectificación.",
+      "B. Rectificar los datos en la base de datos, notificar al ciudadano sobre la rectificación, y documentar el proceso.",
+      "C. Eliminar el registro del ciudadano de la base de datos para evitar futuros reclamos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'derecho al habeas data' exige que el titular de la información pueda rectificar sus datos. El profesional debe rectificar la información, notificar al ciudadano y documentar el proceso, lo que demuestra 'transparencia' y 'compromiso con el ciudadano', dos principios de la función administrativa."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo está supervisando un contrato de servicios informáticos. El proveedor ha entregado un software que no cumple con los principios de transparencia. ¿Qué principio de la 'Función Administrativa' y derecho constitucional se vulnera?",
+    "opciones": [
+      "A. El principio de Eficacia y el derecho de petición.",
+      "B. El principio de Publicidad y el derecho a la información.",
+      "C. El principio de Moralidad y el derecho al habeas data."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Publicidad' exige que las actuaciones de la administración sean transparentes. Al no cumplir con este principio, el software vulnera el derecho de acceso a la información pública de los ciudadanos, lo que es un hallazgo crítico en una 'interventoría'."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', un profesional del Ministerio recibe una solicitud de un ciudadano que requiere información. Para cumplir con el principio de 'Celeridad', ¿cuál es la acción más apropiada?",
+    "opciones": [
+      "A. Tramitar la solicitud a través de varios funcionarios para que el ciudadano tenga que esperar más.",
+      "B. Atender la solicitud en el menor tiempo posible y de forma efectiva, sin demoras injustificadas.",
+      "C. Responder al ciudadano que el Ministerio está muy ocupado y que la solicitud será atendida en unos meses."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Celeridad' exige que la administración pública realice sus actuaciones de manera rápida y sin demoras injustificadas, lo que es una obligación de todos los servidores públicos."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es designado para un cargo que no está directamente relacionado con su profesión, pero que es un requisito de la ley. ¿Qué principio de la 'Función Pública' permite que esto sea legal?",
+    "opciones": [
+      "A. El principio de Legalidad",
+      "B. El principio de Imparcialidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Legalidad' establece que las actuaciones de la administración pública deben estar basadas en lo que la ley permite. Si la ley exige que el profesional sea designado a un cargo, aunque no esté relacionado con su profesión, la designación es legal."
+  },
+  {
+    "pregunta": "Un ciudadano presenta un 'derecho de petición' al Ministerio del Trabajo para solicitar información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Orientación al Usuario y el Ciudadano' y la 'Publicidad' de la información. ¿Cuál es la acción más apropiada?",
+    "opciones": [
+      "A. Entregar una versión incompleta del contrato para evitar que el ciudadano se entere de los detalles.",
+      "B. Entregar el contrato completo y sin ningún tipo de reserva, ya que es información pública.",
+      "C. Rechazar la petición, ya que el contrato contiene información sensible del proveedor."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La 'Ley de Transparencia y del Derecho de Acceso a la Información Pública' (Ley 1712 de 2014) establece que la información de los contratos públicos es de carácter público. El profesional debe entregar el contrato completo, lo que cumple con el principio de 'Publicidad' y la 'Orientación al Usuario y el Ciudadano'."
+  },
+  {
+    "pregunta": "La 'Carrera Administrativa' en Colombia es un sistema que busca garantizar la 'Moralidad' en la función pública. ¿Qué se entiende por 'Moralidad' en este contexto?",
+    "opciones": [
+      "A. La rapidez con la que se realizan los trámites.",
+      "B. El manejo honesto y transparente de los recursos públicos.",
+      "C. La capacidad de los funcionarios para tomar decisiones imparciales."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Moralidad' se relaciona directamente con la honestidad y la rectitud en la gestión pública. Se espera que los servidores públicos actúen de manera ética y transparente en el manejo de los recursos públicos."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano. Para cumplir con el principio de 'Celeridad' y 'Eficacia', ¿qué debe hacer?",
+    "opciones": [
+      "A. Ignorar la notificación, ya que las acciones de tutela son para los jueces, no para el Ministerio.",
+      "B. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo.",
+      "C. Oponerse a la acción de tutela sin un fundamento legal."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La acción de tutela es un mecanismo constitucional que exige una respuesta inmediata y de fondo por parte de la autoridad pública. Para cumplir con el principio de 'Celeridad' y 'Eficacia', el profesional debe responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "El Ministerio del Trabajo ha implementado un nuevo 'Sistema de Información Institucional' para la gestión de trámites. El sistema permite que los ciudadanos accedan a su información personal. ¿Qué derecho fundamental se está garantizando?",
+    "opciones": [
+      "A. El derecho de petición",
+      "B. El derecho a la igualdad",
+      "C. El derecho al habeas data"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'derecho al habeas data' permite a los ciudadanos acceder a la información que se haya recogido sobre ellos en bases de datos. Al permitir que los ciudadanos accedan a su información personal, el Ministerio está garantizando este derecho."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre el software utilizado para la gestión de trámites. El profesional, en su rol, sabe que la información es confidencial por motivos de seguridad informática, pero el ciudadano se ampara en la 'Ley de Transparencia' y el 'derecho a la información'. El profesional, para cumplir con el principio de 'Legalidad', debe tomar una decisión. ¿Cuál es el procedimiento técnico y legal más apropiado?",
+    "opciones": [
+      "A. Negarse a entregar la información, argumentando que la ley de protección de datos personales prohíbe su divulgación.",
+      "B. Remitir la solicitud a la Oficina Jurídica del Ministerio para que emita un concepto legal sobre la posibilidad de entregar la información sin comprometer la seguridad de la entidad.",
+      "C. Entregar la información solicitada al ciudadano, ya que el 'derecho a la información' prevalece sobre la seguridad de la entidad."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Legalidad' exige que el profesional actúe de acuerdo con la ley. En un escenario donde el 'derecho a la información' y la 'Seguridad de la Información' están en tensión, la acción más apropiada es remitir la solicitud a la Oficina Jurídica del Ministerio para que emita un concepto legal. Esto protege a la entidad de posibles litigios y demuestra un 'Aporte Técnico-Profesional' y una 'Gestión de Procedimientos' rigurosa."
+  },
+  {
+    "pregunta": "Un aspirante a un cargo de carrera en el Ministerio del Trabajo presenta un recurso de reposición contra su exclusión del proceso de selección, argumentando que el acto administrativo de exclusión no está debidamente motivado, lo que vulnera su derecho al debido proceso. El profesional, en su rol, debe revisar el caso. ¿Qué principio de la 'Función Administrativa' y norma de la 'Ley 1437 de 2011' se está vulnerando si el acto no está motivado?",
+    "opciones": [
+      "A. El principio de Publicidad y el derecho de petición.",
+      "B. El principio de Eficacia y el derecho de igualdad.",
+      "C. El principio de Legalidad y la motivación de los actos administrativos."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Legalidad' exige que los actos administrativos estén debidamente motivados, lo que es un requisito de la 'Ley 1437 de 2011' (CPACA) y garantiza el derecho al debido proceso. Un acto administrativo sin motivación no está basado en la ley y es vulnerable a una anulación judicial."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio recibe una solicitud de un ciudadano para que se elimine su registro completo de la base de datos misional. El ciudadano argumenta su 'derecho al olvido'. Sin embargo, el profesional sabe que la ley exige que el Ministerio conserve los registros por un período de tiempo específico para la 'trazabilidad' de los trámites. ¿Qué principios de la 'Función Pública' entran en conflicto, y cuál debe prevalecer?",
+    "opciones": [
+      "A. El 'derecho al olvido' y el principio de 'Publicidad'; el derecho al olvido prevalece.",
+      "B. El 'derecho al habeas data' y el principio de 'Trazabilidad' y 'Legalidad'; la trazabilidad y la legalidad prevalecen.",
+      "C. El 'derecho de petición' y el principio de 'Imparcialidad'; el derecho de petición prevalece."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "En este caso, el 'derecho al habeas data' entra en conflicto con los principios de 'Trazabilidad' y 'Legalidad'. Si la ley exige que el Ministerio conserve los registros por un período de tiempo específico, el profesional debe aplicar la 'Legalidad' y la 'Trazabilidad' de los trámites, lo que prevalece sobre el 'derecho al olvido'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo está supervisando un contrato de desarrollo de software. El proveedor ha entregado el software sin la documentación técnica completa, lo que impide que el Ministerio pueda realizar un mantenimiento adecuado del sistema. El profesional, para cumplir con el principio de 'Eficacia', debe tomar una decisión. ¿Qué norma de la 'Ley 1437 de 2011' le permite al profesional exigir el cumplimiento del contrato?",
+    "opciones": [
+      "A. La norma sobre el 'derecho de petición'.",
+      "B. La norma sobre los 'actos administrativos' y el cumplimiento de las obligaciones contractuales.",
+      "C. La norma sobre los 'recursos' contra los actos administrativos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La 'Ley 1437 de 2011' establece que los 'actos administrativos' tienen fuerza ejecutoria y que la administración pública puede exigir su cumplimiento. El profesional puede exigir al proveedor que cumpla con el contrato, lo que se alinea con el principio de 'Eficacia' y 'Aporte Técnico-Profesional'."
+  },
+  {
+    "pregunta": "En un entorno de 'Trabajo en Equipo', el profesional debe colaborar con el área de 'auditoría interna' para evaluar el cumplimiento de las políticas de seguridad de un sistema de información. Se ha detectado una vulnerabilidad de 'inyección SQL' en el código. ¿Qué principio de la 'Función Pública' se está vulnerando si la vulnerabilidad no se corrige de manera oportuna?",
+    "opciones": [
+      "A. El principio de Celeridad y el derecho de petición.",
+      "B. El principio de Eficacia y el derecho a la información.",
+      "C. El principio de Legalidad y el derecho al habeas data."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'inyección SQL' es una vulnerabilidad que puede exponer datos personales. Si la vulnerabilidad no se corrige de manera oportuna, se está vulnerando el principio de 'Legalidad' y el 'derecho al habeas data', ya que la entidad está obligada por ley a proteger la información personal."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre la 'adquisición de software'. Se le presenta una propuesta de un proveedor con el que un familiar del profesional tiene un contrato. Para cumplir con el principio de 'Moralidad' y la 'Función Administrativa', ¿qué debe hacer?",
+    "opciones": [
+      "A. Aceptar la propuesta, ya que el profesional confía en el proveedor.",
+      "B. Abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato, citando el conflicto de interés.",
+      "C. Oponerse a la propuesta para evitar que se piense que hay un conflicto de interés."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Moralidad' exige que los servidores públicos actúen con honestidad y rectitud, sin conflictos de interés. La acción más apropiada es abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato. Esto demuestra 'Compromiso con la Organización' y 'Gestión de Procedimientos'."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una 'acción de tutela' contra el Ministerio del Trabajo, argumentando que la entidad ha vulnerado su derecho de petición al no responder a su solicitud en el tiempo establecido por la ley. El profesional, en su rol, debe responder a la acción de tutela. ¿Qué norma del 'Código de Procedimiento Administrativo y de lo Contencioso Administrativo' (CPACA) le permite al profesional defenderse de la acción?",
+    "opciones": [
+      "A. La norma que regula la 'acción de tutela'.",
+      "B. La norma que regula el 'derecho de petición' y los plazos para responder.",
+      "C. La norma que regula los 'medios de control' de los actos administrativos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'CPACA' establece los plazos para responder a un 'derecho de petición'. El profesional puede defenderse de la 'acción de tutela' argumentando que el Ministerio cumplió con los plazos establecidos por la ley. Esta es una defensa técnica y legal."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe un derecho de petición en el que un ciudadano solicita el 'historial de empleo' de un tercero para un proceso de contratación. El profesional, en su rol, sabe que la información es de carácter público por un período de tiempo, pero que el resto de la información es de carácter reservado. El profesional, para cumplir con el 'principio de legalidad' y la 'Orientación al Usuario', debe tomar una decisión. ¿Cuál es el procedimiento legal y administrativo más apropiado?",
+    "opciones": [
+      "A. Negarse a entregar la información, argumentando que la información de los empleados es confidencial.",
+      "B. Entregar solo la información de carácter público, y motivar la decisión de no entregar la información reservada citando la 'Ley de Transparencia' y el 'derecho a la intimidad' de terceros.",
+      "C. Entregar toda la información solicitada, ya que la 'Ley de Transparencia' prevalece sobre la 'privacidad' de los empleados."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'principio de legalidad' exige que el profesional actúe de acuerdo con la ley. La 'Ley de Transparencia' establece que la información de carácter público debe ser entregada, pero que la información reservada no. La acción más apropiada es entregar solo la información de carácter público y motivar la decisión de no entregar la reservada, lo que demuestra 'Orientación al Usuario' y 'Aporte Técnico-Profesional' al citar la ley aplicable y proteger la 'intimidad' de terceros."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que la entidad ha vulnerado su 'derecho al habeas data' al no haber respondido a su solicitud de 'rectificación de datos'. El profesional, en su rol, debe responder a la acción. ¿Qué norma de la 'Constitución Política' y qué principio de la 'Función Pública' son los más relevantes para la defensa de la entidad?",
+    "opciones": [
+      "A. El 'derecho de petición' y el principio de 'Eficacia'.",
+      "B. El 'derecho al habeas data' y el principio de 'Legalidad'.",
+      "C. El 'derecho al debido proceso' y el principio de 'Legalidad'."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'derecho al habeas data' es la base de la 'acción de tutela'. El profesional debe defender a la entidad argumentando que la 'rectificación de datos' se realizó de acuerdo con el 'principio de legalidad' y la normativa aplicable, lo que demuestra un 'Aporte Técnico-Profesional' y una 'Gestión de Procedimientos' rigurosa."
+  },
+  {
+    "pregunta": "Un aspirante a un cargo de carrera presenta un recurso de reposición contra su exclusión del concurso. Argumenta que la entidad ha violado el principio de 'Publicidad' al no haber publicado la lista de admitidos a tiempo, lo que impidió que él se preparara para la prueba. El profesional debe revisar el caso. ¿Qué norma del 'Decreto 1083 de 2015' le permite al profesional rechazar el recurso?",
+    "opciones": [
+      "A. La norma sobre los 'medios de control' de los actos administrativos.",
+      "B. La norma sobre la 'oportunidad de la publicación' de los actos administrativos, que establece que la entidad no está obligada a publicar los actos de manera inmediata.",
+      "C. La norma sobre el 'derecho al debido proceso', que le da al aspirante el derecho a defenderse de la exclusión."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La norma del 'Decreto 1083 de 2015' sobre la 'oportunidad de la publicación' de los actos administrativos establece que la entidad no está obligada a publicar los actos de manera inmediata, pero sí de manera oportuna. Si la entidad cumplió con el plazo de publicación, el recurso puede ser rechazado. Esta es una defensa técnica y legal que demuestra 'Aporte Técnico-Profesional'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe 'supervisar e interventoría' un contrato de servicios informáticos. El contrato establece que el proveedor debe entregar el software con 'código fuente' y 'documentación técnica' completa. El proveedor ha entregado el software con 'código fuente', pero sin la documentación completa. El profesional, para cumplir con el 'principio de Legalidad', debe tomar una decisión. ¿Qué norma de la 'Ley 1437 de 2011' le permite al profesional exigir el cumplimiento del contrato?",
+    "opciones": [
+      "A. La norma sobre el 'derecho de petición'.",
+      "B. La norma sobre los 'actos administrativos' y el cumplimiento de las obligaciones contractuales.",
+      "C. La norma sobre los 'recursos' contra los actos administrativos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La 'Ley 1437 de 2011' (CPACA) establece que los 'actos administrativos' tienen fuerza ejecutoria y que la administración pública puede exigir su cumplimiento. El profesional puede exigir al proveedor que cumpla con el contrato, lo que se alinea con el 'principio de Legalidad' y 'Aporte Técnico-Profesional'."
+  },
+  {
+    "pregunta": "En un entorno de 'Trabajo en Equipo', el profesional debe colaborar con el área de 'auditoría interna' para evaluar el cumplimiento de las políticas de seguridad de un sistema de información. Se ha detectado una vulnerabilidad de 'inyección SQL' en el código. ¿Qué principio de la 'Función Pública' se está vulnerando si la vulnerabilidad no se corrige de manera oportuna?",
+    "opciones": [
+      "A. El principio de Celeridad y el derecho de petición.",
+      "B. El principio de Eficacia y el derecho a la información.",
+      "C. El principio de Legalidad y el derecho al habeas data."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'inyección SQL' es una vulnerabilidad que puede exponer datos personales. Si la vulnerabilidad no se corrige de manera oportuna, se está vulnerando el principio de 'Legalidad' y el 'derecho al habeas data', ya que la entidad está obligada por ley a proteger la información personal."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre la 'adquisición de software'. Se le presenta una propuesta de un proveedor con el que un familiar del profesional tiene un contrato. Para cumplir con el principio de 'Moralidad' y la 'Función Administrativa', ¿qué debe hacer?",
+    "opciones": [
+      "A. Aceptar la propuesta, ya que el profesional confía en el proveedor.",
+      "B. Abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato, citando el conflicto de interés.",
+      "C. Oponerse a la propuesta para evitar que se piense que hay un conflicto de interés."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de 'Moralidad' exige que los servidores públicos actúen con honestidad y rectitud, sin conflictos de interés. La acción más apropiada es abstenerse de participar en la toma de decisiones y reportar la situación a su jefe inmediato. Esto demuestra 'Compromiso con la Organización' y 'Gestión de Procedimientos'."
+  },
+  {
+    "pregunta": "Un ciudadano presenta una 'acción de tutela' contra el Ministerio del Trabajo, argumentando que la entidad ha vulnerado su derecho de petición al no responder a su solicitud en el tiempo establecido por la ley. El profesional, en su rol, debe responder a la acción de tutela. ¿Qué norma del 'Código de Procedimiento Administrativo y de lo Contencioso Administrativo' (CPACA) le permite al profesional defenderse de la acción?",
+    "opciones": [
+      "A. La norma que regula la 'acción de tutela'.",
+      "B. La norma que regula el 'derecho de petición' y los plazos para responder.",
+      "C. La norma que regula los 'medios de control' de los actos administrativos."
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El 'CPACA' establece los plazos para responder a un 'derecho de petición'. El profesional puede defenderse de la 'acción de tutela' argumentando que el Ministerio cumplió con los plazos establecidos por la ley. Esta es una defensa técnica y legal."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  },
+  {
+    "pregunta": "Según la Constitución, el ingreso a los cargos públicos se debe realizar a través de un concurso de méritos. ¿Qué principio de la función pública se busca garantizar con este mecanismo?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Legalidad",
+      "C. El principio de Moralidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El concurso de méritos busca garantizar la imparcialidad y la igualdad en el ingreso a la carrera administrativa, priorizando los méritos y la idoneidad de los aspirantes sobre los intereses particulares."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo se niega a tramitar una solicitud de un ciudadano, argumentando que el ciudadano no es un 'amigo del Ministro'. ¿Qué principio de la 'Función Administrativa' está violando?",
+    "opciones": [
+      "A. El principio de Imparcialidad",
+      "B. El principio de Moralidad",
+      "C. El principio de Legalidad"
+    ],
+    "respuestaCorrecta": "A",
+    "explicacion": "El principio de 'Imparcialidad' exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', el profesional debe garantizar que los recursos del Ministerio se utilicen de manera eficiente y sin derroches. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Eficacia",
+      "B. El principio de Celeridad",
+      "C. El principio de Economía"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de 'Economía' exige que la administración pública utilice los recursos de manera eficiente y sin derroches, buscando el mayor beneficio con el menor costo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo recibe una solicitud de un ciudadano que requiere información sobre un contrato de servicios informáticos. El profesional debe garantizar la 'Publicidad' de la información. ¿Qué ley debe tener en cuenta?",
+    "opciones": [
+      "A. La Ley 909 de 2004",
+      "B. La Ley 1437 de 2011",
+      "C. La Ley 1712 de 2014"
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "La 'Ley 1712 de 2014', conocida como la Ley de Transparencia, regula el derecho de acceso a la información pública, que es un principio fundamental en la 'Función Administrativa'."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo es notificado de una 'acción de tutela' interpuesta por un ciudadano que considera que sus derechos han sido vulnerados. Para cumplir con la ley, ¿qué debe hacer?",
+    "opciones": [
+      "A. Negarse a responder a la acción de tutela.",
+      "B. Notificar a la rama Judicial sobre la acción de tutela y esperar a que ellos tomen una decisión.",
+      "C. Responder a la acción de tutela en el tiempo establecido por la ley y con un argumento legal y de fondo."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El 'procedimiento administrativo' establece que las autoridades públicas deben responder a las 'acciones de tutela' en el tiempo establecido por la ley y con un argumento legal y de fondo."
+  },
+  {
+    "pregunta": "Un profesional del Ministerio del Trabajo debe tomar una decisión sobre un trámite. Según el principio de imparcialidad, ¿qué debe priorizar?",
+    "opciones": [
+      "A. Los intereses personales de un amigo o familiar.",
+      "B. Los intereses del partido político de turno.",
+      "C. Los intereses generales de la comunidad y la objetividad."
+    ],
+    "respuestaCorrecta": "C",
+    "explicacion": "El principio de imparcialidad exige que los servidores públicos actúen con objetividad y sin favoritismos, priorizando los intereses generales de la comunidad sobre los particulares."
+  },
+  {
+    "pregunta": "Un servidor público del Ministerio del Trabajo actúa de forma honesta y digna en el ejercicio de sus funciones. ¿Qué principio de la función administrativa está cumpliendo?",
+    "opciones": [
+      "A. El principio de Celeridad",
+      "B. El principio de Moralidad",
+      "C. El principio de Publicidad"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de moralidad exige que los servidores públicos actúen con honestidad y rectitud, en el marco de la ética pública."
+  },
+  {
+    "pregunta": "En el marco de la 'Función Administrativa', ¿qué principio busca que los trámites y las actuaciones de la administración pública se realicen de manera rápida y sin demoras injustificadas?",
+    "opciones": [
+      "A. El principio de Economía",
+      "B. El principio de Celeridad",
+      "C. El principio de Eficacia"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "El principio de celeridad busca que las actuaciones de la administración se realicen en el menor tiempo posible, sin dilaciones o demoras injustificadas."
+  },
+  {
+    "pregunta": "¿Qué rama del poder público se encarga de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes?",
+    "opciones": [
+      "A. La rama Ejecutiva",
+      "B. La rama Judicial",
+      "C. La rama Legislativa"
+    ],
+    "respuestaCorrecta": "B",
+    "explicacion": "La rama Judicial, conformada por los jueces y las cortes, es la encargada de administrar la justicia y de velar por el cumplimiento de la Constitución y las leyes."
+  }
+
+]

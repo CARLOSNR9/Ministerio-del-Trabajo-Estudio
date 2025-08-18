@@ -19,4 +19,5 @@ document.addEventListener('DOMContentLoaded', () => {
     // Llamar a la función para cada tema que tenga historial
     mostrarHistorial('historial_bases_de_datos', 'historial-bases-de-datos');
     mostrarHistorial('historial_conceptos_de_software', 'historial-conceptos-de-software');
+    mostrarHistorial('historial_derecho_constitucional', 'historial-derecho-constitucional');
 });

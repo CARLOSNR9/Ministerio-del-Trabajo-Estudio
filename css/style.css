@@ -54,3 +54,14 @@ footer {
     border-top: 1px solid #ccc;
     margin-top: 2rem;
 }
+
+/* Estilos para dispositivos móviles */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5em; /* Reduce el tamaño del título en pantallas pequeñas */
+    }
+
+    header h1 a {
+        padding: 0.5rem; /* Ajusta el padding para que el área de clic sea más manejable */
+    }
+}
